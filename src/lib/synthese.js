@@ -1,5 +1,5 @@
 import { decalerJour } from './dates.js';
-import { distanceKm } from './geo.js';
+import { distanceKm } from '../../site/js/geo.js';
 import { serieMoyenne } from './stockage.js';
 import { calculerVerdict } from './verdict.js';
 

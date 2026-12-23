@@ -2,7 +2,7 @@ import assert from 'node:assert/strict';
 import { test } from 'node:test';
 import { decalerJour, heureParis, joursEntre, lireHeureSource } from '../src/lib/dates.js';
 import { filtrerReleves } from '../src/lib/filtre.js';
-import { distanceKm } from '../src/lib/geo.js';
+import { distanceKm, situerStations } from '../site/js/geo.js';
 import { calculerVerdict, quantile } from '../src/lib/verdict.js';
 import { validerConfig } from '../src/lib/config.js';
 
@@ -14,6 +14,18 @@ test('distance : Paris-Lyon, et zéro sur place', () => {
   const paris = { latitude: 48.8566, longitude: 2.3522 };
   assert.ok(Math.abs(distanceKm(paris, { latitude: 45.764, longitude: 4.8357 }) - 391.5) < 1);
   assert.equal(distanceKm(paris, paris), 0);
+});
+
+test('position : distances recalculées, tri par prix puis distance, sans modifier l’original', () => {
+  const stations = [
+    { id: 'loin', prix: 1.9, latitude: 48.9, longitude: 2.3, distanceKm: 0 },
+    { id: 'pres', prix: 1.9, latitude: 48.81, longitude: 2.3, distanceKm: 9 },
+    { id: 'cher', prix: 2, latitude: 48.8, longitude: 2.3, distanceKm: 9 },
+  ];
+  const situees = situerStations(stations, { latitude: 48.8, longitude: 2.3 });
+  assert.deepEqual(situees.map((s) => s.id), ['pres', 'loin', 'cher']);
+  assert.equal(situees[2].distanceKm, 0);
+  assert.equal(stations[0].distanceKm, 0);
 });
 
 test('dates : le faux décalage +00:00 de la source est ignoré', () => {

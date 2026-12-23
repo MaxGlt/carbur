@@ -1,4 +1,5 @@
 import { calculerEconomie, meilleureStation } from './calcul.js';
+import { distanceKm, situerStations } from './geo.js';
 /* global L, Chart */
 
 const $ = (id) => document.getElementById(id);
@@ -47,7 +48,7 @@ function afficherVerdict({ verdict, moyenne, jour, config }) {
 }
 
 function creerCarte({ stations, config }) {
-  const { latitude, longitude, commune } = config.coordonnees;
+  const { latitude, longitude } = config.coordonnees;
   const carte = L.map('carte', { scrollWheelZoom: false });
   carte.attributionControl.setPrefix('<a href="https://leafletjs.com">Leaflet</a>');
   L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
@@ -68,23 +69,31 @@ function creerCarte({ stations, config }) {
     );
     marqueurs.set(s.id, marqueur.addTo(carte));
   });
-  L.marker([latitude, longitude], {
-    icon: L.divIcon({ className: 'domicile', iconSize: [16, 16] }), alt: `Centre : ${commune}`, title: `Centre : ${commune}`,
+  const repere = L.marker([latitude, longitude], {
+    icon: L.divIcon({ className: 'domicile', iconSize: [16, 16] }), keyboard: false,
   }).addTo(carte);
-  carte.fitBounds(L.latLngBounds([[latitude, longitude], ...stations.map((s) => [s.latitude, s.longitude])]).pad(0.05));
+  const placerDepart = (depart) => {
+    repere.setLatLng([depart.latitude, depart.longitude]);
+    carte.fitBounds(L.latLngBounds(
+      [[depart.latitude, depart.longitude], ...stations.map((s) => [s.latitude, s.longitude])]).pad(0.05));
+    // Le marqueur n'est créé dans la page qu'une fois la carte cadrée.
+    repere.getElement().title = `Départ : ${depart.nom}`;
+  };
 
   const doux = !matchMedia('(prefers-reduced-motion: reduce)').matches;
-  return (id) => {
+  const montrer = (id) => {
     const marqueur = marqueurs.get(id);
     carte.setView(marqueur.getLatLng(), Math.max(carte.getZoom(), 14), { animate: doux });
     marqueur.openPopup();
     $('carte').scrollIntoView({ block: 'nearest', behavior: doux ? 'smooth' : 'auto' });
   };
+  return { montrer, placerDepart };
 }
 
-function afficherClassement({ stations }, montrer) {
+function creerClassement(montrer) {
   const COURT = 10;
-  const lignes = stations.map((s, i) => {
+  let lignes = [];
+  const creerLignes = (stations) => stations.map((s, i) => {
     const bouton = el('button', { type: 'button', class: 'lien' }, s.adresse || 'Adresse inconnue');
     bouton.addEventListener('click', () => montrer(s.id));
     return el('tr', {},
@@ -96,12 +105,16 @@ function afficherClassement({ stations }, montrer) {
   });
   const afficher = (tout) => {
     $('classement').replaceChildren(...(tout ? lignes : lignes.slice(0, COURT)));
-    $('tout').textContent = tout ? 'Réduire la liste' : `Afficher les ${stations.length} stations`;
+    $('tout').textContent = tout ? 'Réduire la liste' : `Afficher les ${lignes.length} stations`;
     $('tout').setAttribute('aria-expanded', String(tout));
   };
-  $('tout').hidden = stations.length <= COURT;
-  $('tout').addEventListener('click', () => afficher($('tout').getAttribute('aria-expanded') !== 'true'));
-  afficher(false);
+  const deplie = () => $('tout').getAttribute('aria-expanded') === 'true';
+  $('tout').addEventListener('click', () => afficher(!deplie()));
+  return (stations) => {
+    lignes = creerLignes(stations);
+    $('tout').hidden = lignes.length <= COURT;
+    afficher(deplie());
+  };
 }
 
 /** Trait vertical sous le curseur, et seuils du verdict nommés sur la courbe. */
@@ -203,26 +216,19 @@ function creerCourbe({ serie, verdict, jour }) {
 }
 
 function creerCalculateur({ stations, config }) {
-  const parId = new Map(stations.map((s) => [s.id, s]));
+  let parId = new Map();
   const options = () => stations.map((s) => el('option', { value: s.id }, `${nombre(s.prix, 3)} € · ${s.ville}, ${s.adresse}`));
   $('reference').append(...options());
   $('cible').append(...options());
   $('volume').value = config.volumePleinL;
   $('conso').value = config.consommationL100;
-  $('detour-aide').textContent =
-    `Le détour est estimé à vol d’oiseau depuis le centre de ${config.coordonnees.commune} : le trajet réel est plus long. Corrige-le si tu le connais.`;
-
-  const proche = stations.reduce((a, b) => (b.distanceKm < a.distanceKm ? b : a));
-  let memorisee;
-  try { memorisee = localStorage.getItem('reference'); } catch { /* stockage indisponible */ }
-  $('reference').value = parId.has(memorisee) ? memorisee : proche.id;
 
   const reglerDetour = () => {
     const km = $('cible').value === $('reference').value ? 0 : 2 * parId.get($('cible').value).distanceKm;
     $('detour').value = km.toFixed(1);
   };
   const proposer = () => {
-    const { station } = meilleureStation(stations, parId.get($('reference').value), {
+    const { station } = meilleureStation(parId.values(), parId.get($('reference').value), {
       volumeL: $('volume').valueAsNumber || config.volumePleinL,
       consommationL100: $('conso').valueAsNumber || config.consommationL100,
     });
@@ -256,8 +262,59 @@ function creerCalculateur({ stations, config }) {
   $('calcul').addEventListener('input', calculer);
   $('calcul').addEventListener('change', calculer);
   $('calcul').addEventListener('submit', (e) => e.preventDefault());
-  proposer();
-  calculer();
+
+  return (situees, depart) => {
+    parId = new Map(situees.map((s) => [s.id, s]));
+    $('detour-aide').textContent =
+      `Le détour est estimé à vol d’oiseau depuis ${depart.nom} : le trajet réel est plus long. Corrige-le si tu le connais.`;
+    let memorisee;
+    try { memorisee = localStorage.getItem('reference'); } catch { /* stockage indisponible */ }
+    const proche = situees.reduce((a, b) => (b.distanceKm < a.distanceKm ? b : a));
+    $('reference').value = parId.has(memorisee) ? memorisee : proche.id;
+    proposer();
+    calculer();
+  };
+}
+
+/** La position n'est demandée qu'au clic. Elle reste dans la page : ni envoyée, ni enregistrée. */
+function gererPosition({ config }, situer) {
+  const { coordonnees, rayonKm } = config;
+  const centre = { ...coordonnees, nom: `le centre de ${coordonnees.commune}` };
+  const bouton = $('position');
+  const etat = $('position-etat');
+  let localise = false;
+
+  const revenir = () => {
+    localise = false;
+    bouton.textContent = 'Utiliser ma position';
+    etat.textContent = `Distances depuis ${centre.nom}. Ta position reste dans ton navigateur.`;
+    situer(centre);
+  };
+  const reussite = ({ coords: { latitude, longitude } }) => {
+    localise = true;
+    bouton.disabled = false;
+    bouton.textContent = 'Ne plus utiliser ma position';
+    const ecart = distanceKm(centre, { latitude, longitude });
+    etat.textContent = ecart > rayonKm
+      ? `Tu es à ${nombre(ecart, 0)} km du centre de la zone suivie : les stations proches de toi n’y figurent pas forcément.`
+      : 'Distances depuis ta position. Le prix moyen et le verdict restent ceux de toute la zone.';
+    situer({ latitude, longitude, nom: 'ta position' });
+  };
+  const echec = ({ code }) => {
+    bouton.disabled = false;
+    etat.textContent = code === 1
+      ? `Position non autorisée. Distances depuis ${centre.nom}.`
+      : `Position introuvable pour le moment. Distances depuis ${centre.nom}.`;
+  };
+
+  bouton.hidden = !navigator.geolocation;
+  bouton.addEventListener('click', () => {
+    if (localise) return revenir();
+    bouton.disabled = true;
+    etat.textContent = 'Recherche de ta position…';
+    navigator.geolocation.getCurrentPosition(reussite, echec, { timeout: 15_000, maximumAge: 300_000 });
+  });
+  revenir();
 }
 
 function gererTheme(redessiner) {
@@ -283,8 +340,15 @@ try {
   const donnees = await reponse.json();
   $('page').hidden = false;
   afficherVerdict(donnees);
-  afficherClassement(donnees, creerCarte(donnees));
-  creerCalculateur(donnees);
+  const { montrer, placerDepart } = creerCarte(donnees);
+  const classer = creerClassement(montrer);
+  const recalculer = creerCalculateur(donnees);
+  gererPosition(donnees, (depart) => {
+    const situees = situerStations(donnees.stations, depart);
+    placerDepart(depart);
+    classer(situees);
+    recalculer(situees, depart);
+  });
   gererTheme(creerCourbe(donnees));
 } catch (e) {
   console.error(e);

@@ -1,6 +1,6 @@
 import { StringDecoder } from 'node:string_decoder';
 import { decalerJour, lireHeureSource } from './dates.js';
-import { distanceKm } from './geo.js';
+import { distanceKm } from '../../site/js/geo.js';
 import { nettoyer } from './source.js';
 
 /** Heure de Paris à laquelle on reconstitue chaque jour : proche de celle de la collecte. */

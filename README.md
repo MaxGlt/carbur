@@ -68,7 +68,7 @@ Modifie `config.json` :
 - Le verdict est une comparaison avec le passé, pas une prévision.
 - La moyenne porte sur les stations ayant mis à jour leur prix depuis moins de 7 jours. Cette liste change un peu chaque jour, ce qui peut déplacer la moyenne d'environ un centime sans vraie variation des prix.
 - La source ne donne pas le nom des enseignes.
-- Les distances sont à vol d'oiseau, depuis le centre du code postal.
+- Les distances sont à vol d'oiseau, depuis le centre du code postal ou, si le visiteur l'accepte, depuis sa position. Celle-ci reste dans son navigateur : elle n'est ni envoyée ni enregistrée. Les stations suivies et le verdict restent ceux de la zone configurée.
 - Les dates du flux instantané portent un décalage `+00:00` erroné : elles sont à l'heure de Paris, et lues ainsi.
 
 ### Si les mises à jour s'arrêtent

@@ -54,6 +54,8 @@ dd { font-size: 1.25rem; font-weight: 600; }
 [data-code="plein"] .pastille { background: #006c10; }
 [data-code="attends"] .pastille { background: #c02f30; }
 
+.position { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem 1rem; }
+.position p { flex: 1 1 16rem; }
 .colonnes { display: grid; gap: 1rem; }
 #carte { height: 24rem; margin-top: .5rem; border-radius: .5rem; background: var(--grille); z-index: 0; }
 .legende { display: flex; flex-wrap: wrap; gap: .25rem 1rem; padding: 0; list-style: none; font-size: .875rem; }
