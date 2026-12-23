@@ -7,6 +7,14 @@
   "longitude": 2.341,
   "autoroute": false
  },
+ "75007003": {
+  "adresse": "15 Avenue Duquesne",
+  "ville": "PARIS",
+  "cp": "75007",
+  "latitude": 48.853,
+  "longitude": 2.308,
+  "autoroute": false
+ },
  "75007004": {
   "adresse": "37 RUE FABERT ET EN FACE DU 23 RUE CONSTANTINE",
   "ville": "Paris",
@@ -37,6 +45,14 @@
   "cp": "75008",
   "latitude": 48.873,
   "longitude": 2.311,
+  "autoroute": false
+ },
+ "75010002": {
+  "adresse": "1 Boulevard de la Chapelle",
+  "ville": "Paris",
+  "cp": "75010",
+  "latitude": 48.884,
+  "longitude": 2.364,
   "autoroute": false
  },
  "75010003": {
@@ -167,6 +183,14 @@
   "longitude": 2.272,
   "autoroute": false
  },
+ "75015025": {
+  "adresse": "34 BOULEVARD DE GRENELLE",
+  "ville": "Paris",
+  "cp": "75015",
+  "latitude": 48.852,
+  "longitude": 2.29,
+  "autoroute": false
+ },
  "75015026": {
   "adresse": "QUAI D'ISSY LES MOULINEAUX",
   "ville": "Paris",
@@ -189,6 +213,14 @@
   "cp": "75015",
   "latitude": 48.834,
   "longitude": 2.285,
+  "autoroute": false
+ },
+ "75015034": {
+  "adresse": "11 BOULEVARD GARIBALDI",
+  "ville": "Paris",
+  "cp": "75015",
+  "latitude": 48.848,
+  "longitude": 2.303,
   "autoroute": false
  },
  "75015036": {
@@ -239,6 +271,14 @@
   "longitude": 2.259,
   "autoroute": false
  },
+ "75016026": {
+  "adresse": "4 AVENUE FOCH",
+  "ville": "Paris",
+  "cp": "75016",
+  "latitude": 48.87366,
+  "longitude": 2.292015,
+  "autoroute": false
+ },
  "75016029": {
   "adresse": "99 AVENUE DE VERSAILLES",
   "ville": "Paris",
@@ -255,6 +295,14 @@
   "longitude": 2.3154,
   "autoroute": false
  },
+ "75017019": {
+  "adresse": "3-5 AVENUE DE LA PORTE D'ASNIERES",
+  "ville": "PARIS",
+  "cp": "75017",
+  "latitude": 48.890454894335,
+  "longitude": 2.3033190283505998,
+  "autoroute": false
+ },
  "75018013": {
   "adresse": "30 AV PTE CLIGNANCOURT",
   "ville": "Paris",
@@ -265,7 +313,7 @@
  },
  "75018014": {
   "adresse": "32 AVENUE DE LA PORTE DE ST OUEN",
-  "ville": "PARIS",
+  "ville": "Paris",
   "cp": "75018",
   "latitude": 48.899525999474,
   "longitude": 2.3298743609466,
@@ -343,6 +391,14 @@
   "longitude": 2.222,
   "autoroute": false
  },
+ "92100010": {
+  "adresse": "16 Avenue André Morizet",
+  "ville": "Boulogne-Billancourt",
+  "cp": "92100",
+  "latitude": 48.83468,
+  "longitude": 2.24193,
+  "autoroute": false
+ },
  "92100014": {
   "adresse": "29-31 AVENUE MORIZET",
   "ville": "Boulogne-Billancourt",
@@ -373,6 +429,14 @@
   "cp": "92110",
   "latitude": 48.907,
   "longitude": 2.301,
+  "autoroute": false
+ },
+ "92110011": {
+  "adresse": "10 BLD DU GENERAL LECLERC",
+  "ville": "Clichy",
+  "cp": "92110",
+  "latitude": 48.9,
+  "longitude": 2.317,
   "autoroute": false
  },
  "92120002": {
@@ -461,6 +525,14 @@
   "cp": "92200",
   "latitude": 48.8836134,
   "longitude": 2.2725178,
+  "autoroute": false
+ },
+ "92200006": {
+  "adresse": "31 AVENUE DU ROULE",
+  "ville": "Neuilly-sur-Seine",
+  "cp": "92200",
+  "latitude": 48.882,
+  "longitude": 2.28,
   "autoroute": false
  },
  "92210008": {
@@ -905,7 +977,7 @@
  },
  "93700004": {
   "adresse": "35-39 AVENUE HENRI BARBUSSE",
-  "ville": "DRANCY",
+  "ville": "Drancy",
   "cp": "93700",
   "latitude": 48.916,
   "longitude": 2.444,

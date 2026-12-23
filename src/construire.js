@@ -10,6 +10,9 @@ try {
   const config = await lireConfig();
   const donnees = synthetiser(config, await lireDonnees(chemin('data/'), config));
 
+  const resume = Object.entries(donnees.carburants)
+    .map(([c, d]) => `${c} ${d.verdict.libelle} (${d.releves.length} stations)`).join(', ');
+
   await rm(chemin('dist/'), { recursive: true, force: true });
   await cp(chemin('site/'), chemin('dist/'), { recursive: true });
   await mkdir(chemin('dist/vendor/'), { recursive: true });
@@ -23,7 +26,7 @@ try {
     await cp(chemin(`node_modules/${source}`), chemin(`dist/vendor/${cible}`));
   }
   await writeFile(chemin('dist/data.json'), JSON.stringify(donnees));
-  console.log(`Site construit dans dist/ : ${donnees.verdict.libelle}, ${donnees.stations.length} stations, ${donnees.jour}.`);
+  console.log(`Site construit dans dist/ (${donnees.jour}) : ${resume}.`);
 } catch (e) {
   console.error(`Échec de la construction : ${e.message}`);
   process.exitCode = 1;

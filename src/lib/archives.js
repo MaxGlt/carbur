@@ -1,6 +1,7 @@
 import { StringDecoder } from 'node:string_decoder';
 import { decalerJour, lireHeureSource } from './dates.js';
 import { distanceKm } from '../../site/js/geo.js';
+import { CARBURANTS } from './filtre.js';
 import { nettoyer } from './source.js';
 
 /** Heure de Paris à laquelle on reconstitue chaque jour : proche de celle de la collecte. */
@@ -19,7 +20,7 @@ const contenu = (bloc, balise) =>
   nettoyer(decoderEntites(new RegExp(`<${balise}>([^<]*)</${balise}>`).exec(bloc)?.[1] ?? ''));
 
 /** Lit un bloc <pdv> : null si la station est hors zone ou sans coordonnées. */
-export function lireStation(bloc, { coordonnees, rayonKm, carburant }) {
+export function lireStation(bloc, { coordonnees, rayonKm }) {
   const a = attributs(/<pdv [^>]*>/.exec(bloc)?.[0] ?? '');
   // Coordonnées en degrés × 100 000.
   const latitude = Number(a.latitude) / 1e5;
@@ -27,21 +28,26 @@ export function lireStation(bloc, { coordonnees, rayonKm, carburant }) {
   if (!a.id || !latitude || !a.longitude) return null;
   if (distanceKm(coordonnees, { latitude, longitude }) > rayonKm) return null;
 
-  const deCeCarburant = (balise) =>
-    [...bloc.matchAll(new RegExp(`<${balise} [^>]*>`, 'g'))]
-      .map(([b]) => attributs(b))
-      .filter((x) => x.nom === carburant);
+  const balises = (nom) =>
+    [...bloc.matchAll(new RegExp(`<${nom} [^>]*>`, 'g'))].map(([b]) => attributs(b));
+  const prix = balises('prix')
+    .map((p) => ({ carburant: p.nom, prix: Number(p.valeur), maj: lireHeureSource(p.maj) }))
+    .filter((p) => p.maj);
+  const ruptures = balises('rupture')
+    .map((r) => ({ carburant: r.nom, debut: lireHeureSource(r.debut), fin: lireHeureSource(r.fin) }))
+    .filter((r) => r.debut);
   return {
     station: {
       id: a.id, adresse: contenu(bloc, 'adresse'), ville: contenu(bloc, 'ville'), cp: a.cp,
       latitude, longitude, autoroute: a.pop === 'A',
     },
-    prix: deCeCarburant('prix')
-      .map((p) => ({ prix: Number(p.valeur), maj: lireHeureSource(p.maj) }))
-      .filter((p) => p.maj),
-    ruptures: deCeCarburant('rupture')
-      .map((r) => ({ debut: lireHeureSource(r.debut), fin: lireHeureSource(r.fin) }))
-      .filter((r) => r.debut),
+    carburants: CARBURANTS
+      .map((carburant) => ({
+        carburant,
+        prix: prix.filter((p) => p.carburant === carburant),
+        ruptures: ruptures.filter((r) => r.carburant === carburant),
+      }))
+      .filter((c) => c.prix.length || c.ruptures.length),
   };
 }
 

@@ -1,30 +1,29 @@
 import { decalerJour } from './dates.js';
-import { distanceKm } from '../../site/js/geo.js';
+import { CARBURANTS } from './filtre.js';
 import { serieMoyenne } from './stockage.js';
 import { calculerVerdict } from './verdict.js';
 
-const arrondir = (n, d) => Number(n.toFixed(d));
+const arrondir = (n) => Number(n.toFixed(4));
 
-/** Prépare tout ce que le site affiche. */
+/** Prépare tout ce que le site affiche, pour chaque carburant vendu le dernier jour. */
 export function synthetiser(config, { stations, jours }) {
-  const serie = serieMoyenne(jours);
-  const dernier = serie.at(-1);
-  if (!dernier) throw new Error('Aucune donnée : lance « npm run import » ou « npm run collecte ».');
-  const debut = decalerJour(dernier.date, -365);
+  const jour = Object.keys(jours).sort().at(-1);
+  if (!jour) throw new Error('Aucune donnée : lance « npm run import » ou « npm run collecte ».');
+  const debut = decalerJour(jour, -365);
 
+  const carburants = {};
+  for (const carburant of CARBURANTS.filter((c) => jours[jour][c])) {
+    const serie = serieMoyenne(jours, carburant);
+    carburants[carburant] = {
+      moyenne: arrondir(serie.at(-1).moyenne),
+      verdict: calculerVerdict(serie),
+      releves: Object.entries(jours[jour][carburant]).map(([id, releve]) => ({ id, ...releve })),
+      serie: serie.filter((p) => p.date > debut).map((p) => ({ ...p, moyenne: arrondir(p.moyenne) })),
+    };
+  }
+  const utiles = new Set(Object.values(carburants).flatMap((c) => c.releves.map((r) => r.id)));
   return {
-    config,
-    jour: dernier.date,
-    moyenne: arrondir(dernier.moyenne, 4),
-    verdict: calculerVerdict(serie),
-    stations: Object.entries(jours[dernier.date])
-      .map(([id, releve]) => ({
-        id, ...stations[id], ...releve,
-        distanceKm: arrondir(distanceKm(config.coordonnees, stations[id]), 2),
-      }))
-      .sort((a, b) => a.prix - b.prix || a.distanceKm - b.distanceKm),
-    serie: serie
-      .filter((p) => p.date > debut)
-      .map((p) => ({ ...p, moyenne: arrondir(p.moyenne, 4) })),
+    config, jour, carburants,
+    stations: Object.fromEntries(Object.entries(stations).filter(([id]) => utiles.has(id))),
   };
 }

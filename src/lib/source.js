@@ -1,5 +1,6 @@
 import { setTimeout as attendre } from 'node:timers/promises';
 import { lireHeureSource } from './dates.js';
+import { CARBURANTS } from './filtre.js';
 
 export const URL_FLUX =
   'https://data.economie.gouv.fr/api/explore/v2.1/catalog/datasets/prix-des-carburants-en-france-flux-instantane-v2/exports/json';
@@ -41,34 +42,35 @@ export function choisirCommune(features, codePostal) {
   return { latitude, longitude, commune: choix.properties.name };
 }
 
-export function urlFlux({ coordonnees: { latitude, longitude }, rayonKm, carburant }) {
-  const c = carburant.toLowerCase();
+export function urlFlux({ coordonnees: { latitude, longitude }, rayonKm }) {
+  const prix = CARBURANTS.map((c) => c.toLowerCase()).flatMap((c) => [`${c}_prix`, `${c}_maj`]);
   const params = new URLSearchParams({
-    select: `id,cp,ville,adresse,pop,geom,${c}_prix,${c}_maj`,
-    where: `within_distance(geom, geom'POINT(${longitude} ${latitude})', ${rayonKm}km) and ${c}_prix is not null`,
+    select: ['id', 'cp', 'ville', 'adresse', 'pop', 'geom', ...prix].join(','),
+    where: `within_distance(geom, geom'POINT(${longitude} ${latitude})', ${rayonKm}km)`,
   });
   return `${URL_FLUX}?${params}`;
 }
 
-/** Convertit les enregistrements du flux instantané en { station, prix, maj }. */
-export function lireFlux(enregistrements, carburant) {
+/** Convertit le flux instantané en relevés { carburant, station, prix, maj }. */
+export function lireFlux(enregistrements) {
   if (!Array.isArray(enregistrements)) throw new Error('Format inattendu du flux instantané');
-  const c = carburant.toLowerCase();
-  return enregistrements
-    .filter((e) => e.geom)
-    .map((e) => ({
-      station: {
-        id: String(e.id),
-        adresse: nettoyer(e.adresse),
-        ville: nettoyer(e.ville),
-        cp: e.cp,
-        latitude: e.geom.lat,
-        longitude: e.geom.lon,
-        autoroute: e.pop === 'A',
-      },
-      prix: Number(e[`${c}_prix`]),
-      maj: lireHeureSource(e[`${c}_maj`]),
-    }));
+  return enregistrements.filter((e) => e.geom).flatMap((e) => {
+    const station = {
+      id: String(e.id),
+      adresse: nettoyer(e.adresse),
+      ville: nettoyer(e.ville),
+      cp: e.cp,
+      latitude: e.geom.lat,
+      longitude: e.geom.lon,
+      autoroute: e.pop === 'A',
+    };
+    return CARBURANTS
+      .map((carburant) => [carburant, carburant.toLowerCase()])
+      .filter(([, c]) => e[`${c}_prix`] != null)
+      .map(([carburant, c]) => ({
+        carburant, station, prix: Number(e[`${c}_prix`]), maj: lireHeureSource(e[`${c}_maj`]),
+      }));
+  });
 }
 
 export const nettoyer = (texte) => String(texte ?? '').replace(/\s+/g, ' ').trim();

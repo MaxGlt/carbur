@@ -27,7 +27,8 @@
 [hidden] { display: none !important; }
 body { margin: 0; background: var(--page); color: var(--encre); font: 1rem/1.5 system-ui, -apple-system, "Segoe UI", sans-serif; }
 header, main, footer { max-width: 72rem; margin: 0 auto; padding: 1rem; }
-header { display: flex; justify-content: space-between; align-items: center; gap: 1rem; }
+header { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: .75rem 1rem; }
+.reglages { display: flex; align-items: end; gap: .75rem; }
 h1, h2, p, dl, dd, ul { margin: 0; }
 h1 { font-size: 1.5rem; line-height: 1.2; }
 h2 { font-size: 1.125rem; }

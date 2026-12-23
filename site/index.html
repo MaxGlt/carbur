@@ -20,7 +20,10 @@
       <h1>Prix du plein</h1>
       <p id="zone" class="discret"></p>
     </div>
-    <button id="theme" type="button">Mode sombre</button>
+    <div class="reglages">
+      <label>Carburant<select id="carburant" disabled></select></label>
+      <button id="theme" type="button">Mode sombre</button>
+    </div>
   </header>
 
   <main id="contenu" tabindex="-1">
@@ -38,7 +41,7 @@
           <p class="discret">Comparaison avec les prix passés, pas une prévision.</p>
         </div>
         <dl>
-          <div><dt>Prix moyen du jour</dt><dd id="moyenne"></dd></div>
+          <div><dt id="effectif">Prix moyen du jour</dt><dd id="moyenne"></dd></div>
           <div><dt>Mise à jour</dt><dd id="date"></dd></div>
         </dl>
       </section>

@@ -1,6 +1,6 @@
 # Prix du plein
 
-Site statique qui suit le prix d'un carburant autour de chez toi et situe le prix du jour par rapport aux 30 derniers jours. GitHub Actions le met à jour chaque matin et le publie sur GitHub Pages.
+Site statique qui suit le prix des carburants autour de chez toi et situe le prix du jour par rapport aux 30 derniers jours. GitHub Actions le met à jour chaque matin et le publie sur GitHub Pages.
 
 ## Installation et lancement local
 
@@ -47,18 +47,19 @@ Modifie `config.json` :
 |---|---|
 | `codePostal` | 5 chiffres, entre guillemets |
 | `rayonKm` | Rayon de recherche |
-| `carburant` | `Gazole`, `SP95`, `SP98`, `E10`, `E85` ou `GPLc` |
+| `carburant` | Carburant affiché par défaut (le visiteur peut en changer) : `Gazole`, `SP95`, `SP98`, `E10`, `E85` ou `GPLc` |
 | `volumePleinL` | Volume d'un plein |
 | `consommationL100` | Consommation aux 100 km |
 
 `coordonnees` est rempli automatiquement et recalculé si le code postal change.
 
-**Après un changement de code postal, de rayon ou de carburant**, l'ancien historique n'est plus comparable. Lance le workflow à la main en cochant **Importer 12 mois d'archives**, ou `npm run import` en local. D'ici là, la construction échoue volontairement et le site en ligne ne bouge pas.
+**Après un changement de code postal ou de rayon**, l'ancien historique n'est plus comparable. Lance le workflow à la main en cochant **Importer 12 mois d'archives**, ou `npm run import` en local. D'ici là, la construction échoue volontairement et le site en ligne ne bouge pas.
 
 ## Fonctionnement
 
-- `data/AAAA-MM.json` contient un relevé par station et par jour ; `data/stations.json` contient les adresses.
+- `data/AAAA-MM.json` contient un relevé par station, par carburant et par jour ; `data/stations.json` contient les adresses.
 - Un prix est écarté s'il a plus de 7 jours, s'il est hors bornes (0,80 à 4 €/L ; 0,30 à 2,50 €/L pour E85 et GPLc), ou s'il s'éloigne de plus de 30 % de la médiane locale (à partir de 5 stations).
+- Les six carburants sont suivis séparément, chacun avec sa moyenne et son verdict.
 - Le verdict compare la moyenne du jour aux quartiles des 30 jours précédents. Il faut au moins 14 jours de données.
 - Les archives sont relues comme si la collecte avait eu lieu chaque jour à 7 h, heure de Paris.
 - Si la source ne répond pas, la collecte réessaie 4 fois puis échoue, sans toucher aux données ni au site.

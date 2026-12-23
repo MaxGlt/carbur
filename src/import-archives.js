@@ -1,9 +1,9 @@
 // Import des 12 derniers mois d'archives. À lancer une fois, puis après chaque
-// changement de code postal, de rayon ou de carburant.
+// changement de code postal ou de rayon.
 import { HEURE_RELEVE, joursEntreDates, lireArchive, prixALInstant } from './lib/archives.js';
 import { assurerCoordonnees, lireConfig, RACINE } from './lib/config.js';
 import { decalerJour, heureParis } from './lib/dates.js';
-import { AGE_MAX_JOURS, filtrerReleves } from './lib/filtre.js';
+import { AGE_MAX_JOURS, filtrerTous } from './lib/filtre.js';
 import { telecharger, URL_ARCHIVES } from './lib/source.js';
 import {
   ecrireDonnees, enregistrerJour, lireDonnees, supprimerAutresMois, ZoneDifferente,
@@ -22,7 +22,7 @@ try {
   } catch (e) {
     if (!(e instanceof ZoneDifferente)) throw e;
     nouvelleZone = true;
-    console.log('La zone ou le carburant a changé : l’historique est reconstruit.');
+    console.log('La zone (ou le format des données) a changé : l’historique est reconstruit.');
   }
 
   const hier = decalerJour(heureParis(new Date()).slice(0, 10), -1);
@@ -39,8 +39,7 @@ try {
       const connue = stations.get(s.station.id);
       stations.set(s.station.id, {
         station: s.station,
-        prix: [...(connue?.prix ?? []), ...s.prix],
-        ruptures: [...(connue?.ruptures ?? []), ...s.ruptures],
+        carburants: s.carburants.concat(connue?.carburants ?? []),
       });
     }
   }
@@ -50,11 +49,15 @@ try {
     if (existantes.jours[jour]) continue; // les vrais relevés priment sur la reconstitution
     const instant = `${jour}T${HEURE_RELEVE}`;
     const bruts = [];
-    for (const s of stations.values()) {
-      const p = prixALInstant(s, instant);
-      if (p) bruts.push({ station: s.station, ...p });
+    for (const { station, carburants } of stations.values()) {
+      for (const [carburant, historique] of Object.entries(Object.groupBy(carburants, (c) => c.carburant))) {
+        const p = prixALInstant({
+          prix: historique.flatMap((h) => h.prix), ruptures: historique.flatMap((h) => h.ruptures),
+        }, instant);
+        if (p) bruts.push({ carburant, station, prix: p.prix, maj: p.maj });
+      }
     }
-    const valides = filtrerReleves(bruts, config.carburant, instant);
+    const valides = filtrerTous(bruts, instant);
     if (valides.length) enregistrerJour(importees, jour, valides);
   }
   const nombre = Object.keys(importees.jours).length;

@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
 import { decalerJour, heureParis, joursEntre, lireHeureSource } from '../src/lib/dates.js';
-import { filtrerReleves } from '../src/lib/filtre.js';
+import { filtrerReleves, filtrerTous } from '../src/lib/filtre.js';
 import { distanceKm, situerStations } from '../site/js/geo.js';
 import { calculerVerdict, quantile } from '../src/lib/verdict.js';
 import { validerConfig } from '../src/lib/config.js';
@@ -55,6 +55,13 @@ test('filtrage : écart à la médiane, seulement à partir de 5 stations', () =
   const normaux = [1.88, 1.9, 1.92, 1.95];
   assert.deepEqual(prixGardes([...normaux, 2.9].map((p) => releve(p))), normaux);
   assert.deepEqual(prixGardes([releve(1.9), releve(2.9)]), [1.9, 2.9]);
+});
+
+test('filtrage : chaque carburant est comparé à sa propre médiane', () => {
+  const releves = [
+    ...Array(6).fill({ ...releve(1.9), carburant: 'E10' }), ...Array(6).fill({ ...releve(0.8), carburant: 'E85' }),
+  ];
+  assert.equal(filtrerTous(releves, MAINTENANT).length, 12);
 });
 
 /** n jours consécutifs avant le 23 décembre, puis le prix du jour. */

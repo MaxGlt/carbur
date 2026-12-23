@@ -21,15 +21,13 @@ function el(balise, attributs = {}, ...enfants) {
   return e;
 }
 
-function afficherVerdict({ verdict, moyenne, jour, config }) {
+function afficherVerdict({ verdict, moyenne, releves }) {
   const icones = { plein: '✓', attends: '✕', normal: '=', insuffisant: '?' };
   $('verdict').dataset.code = verdict.code;
   $('verdict-icone').textContent = icones[verdict.code];
   $('verdict-titre').textContent = verdict.libelle;
   $('moyenne').textContent = prix(moyenne);
-  $('date').textContent = jourLong(jour);
-  $('zone').textContent =
-    `${config.carburant} à moins de ${nombre(config.rayonKm, 0)} km de ${config.coordonnees.commune} (${config.codePostal})`;
+  $('effectif').textContent = `Prix moyen du jour (${releves.length} station${releves.length > 1 ? 's' : ''})`;
 
   const { seuilBas, seuilHaut, joursCompares } = verdict;
   const phrases = {
@@ -39,7 +37,12 @@ function afficherVerdict({ verdict, moyenne, jour, config }) {
     insuffisant: () => `Il faut au moins 14 jours de prix pour comparer ; il y en a ${joursCompares}.`,
   };
   $('verdict-detail').textContent = phrases[verdict.code]();
+}
 
+function afficherContexte({ jour, config }) {
+  $('date').textContent = jourLong(jour);
+  $('zone').textContent =
+    `À moins de ${nombre(config.rayonKm, 0)} km de ${config.coordonnees.commune} (${config.codePostal})`;
   const age = Math.floor((Date.now() - Date.parse(`${jour}T00:00:00Z`)) / 86_400_000);
   if (age >= 2) {
     $('ancien').textContent = `Ces prix datent d’il y a ${age} jours : la mise à jour automatique est peut-être arrêtée.`;
@@ -47,8 +50,7 @@ function afficherVerdict({ verdict, moyenne, jour, config }) {
   }
 }
 
-function creerCarte({ stations, config }) {
-  const { latitude, longitude } = config.coordonnees;
+function creerCarte() {
   const carte = L.map('carte', { scrollWheelZoom: false });
   carte.attributionControl.setPrefix('<a href="https://leafletjs.com">Leaflet</a>');
   L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
@@ -56,30 +58,35 @@ function creerCarte({ stations, config }) {
     attribution: '© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>',
   }).addTo(carte);
 
+  const calque = L.layerGroup().addTo(carte);
   const marqueurs = new Map();
-  // Les moins chères sont dessinées en dernier, donc au-dessus.
-  stations.map((s, i) => [s, i]).reverse().forEach(([s, i]) => {
-    const tiers = Math.min(2, Math.floor((3 * i) / stations.length));
-    const marqueur = L.circleMarker([s.latitude, s.longitude], {
-      radius: tiers === 0 ? 8 : 6, fillOpacity: 1, className: `station rang-${tiers}`,
+  /** Dessine les stations, triées de la moins chère à la plus chère. */
+  const afficher = (stations) => {
+    calque.clearLayers();
+    marqueurs.clear();
+    // Les moins chères sont dessinées en dernier, donc au-dessus.
+    stations.map((s, i) => [s, i]).reverse().forEach(([s, i]) => {
+      const tiers = Math.min(2, Math.floor((3 * i) / stations.length));
+      const marqueur = L.circleMarker([s.latitude, s.longitude], {
+        radius: tiers === 0 ? 8 : 6, fillOpacity: 1, className: `station rang-${tiers}`,
+      });
+      marqueur.bindPopup(
+        el('div', {}, el('strong', {}, prix(s.prix)), el('br'), s.adresse, el('br'), `${s.cp} ${s.ville}`,
+          el('br'), `Prix du ${jourLong(s.maj.slice(0, 10))}`),
+      );
+      marqueurs.set(s.id, marqueur.addTo(calque));
     });
-    marqueur.bindPopup(
-      el('div', {}, el('strong', {}, prix(s.prix)), el('br'), s.adresse, el('br'), `${s.cp} ${s.ville}`,
-        el('br'), `Prix du ${jourLong(s.maj.slice(0, 10))}`),
-    );
-    marqueurs.set(s.id, marqueur.addTo(carte));
-  });
-  const repere = L.marker([latitude, longitude], {
-    icon: L.divIcon({ className: 'domicile', iconSize: [16, 16] }), keyboard: false,
-  }).addTo(carte);
-  const placerDepart = (depart) => {
-    repere.setLatLng([depart.latitude, depart.longitude]);
-    carte.fitBounds(L.latLngBounds(
-      [[depart.latitude, depart.longitude], ...stations.map((s) => [s.latitude, s.longitude])]).pad(0.05));
-    // Le marqueur n'est créé dans la page qu'une fois la carte cadrée.
-    repere.getElement().title = `Départ : ${depart.nom}`;
   };
 
+  let repere;
+  const cadrer = (stations, depart) => {
+    const point = [depart.latitude, depart.longitude];
+    carte.fitBounds(L.latLngBounds([point, ...stations.map((s) => [s.latitude, s.longitude])]).pad(0.05));
+    repere?.remove();
+    repere = L.marker(point, {
+      icon: L.divIcon({ className: 'domicile', iconSize: [16, 16] }), keyboard: false, title: `Départ : ${depart.nom}`,
+    }).addTo(carte);
+  };
   const doux = !matchMedia('(prefers-reduced-motion: reduce)').matches;
   const montrer = (id) => {
     const marqueur = marqueurs.get(id);
@@ -87,7 +94,7 @@ function creerCarte({ stations, config }) {
     marqueur.openPopup();
     $('carte').scrollIntoView({ block: 'nearest', behavior: doux ? 'smooth' : 'auto' });
   };
-  return { montrer, placerDepart };
+  return { afficher, cadrer, montrer };
 }
 
 function creerClassement(montrer) {
@@ -143,10 +150,12 @@ const reperes = {
   },
 };
 
-function creerCourbe({ serie, verdict, jour }) {
+function creerCourbe({ jour }) {
+  let vue;
   let graphique;
   let periode = 30;
   const dessiner = () => {
+    const { serie, verdict } = vue;
     const depuis = Date.parse(jour) - periode * 86_400_000;
     const points = serie.filter((p) => Date.parse(p.date) > depuis);
     const valeurs = points.map((p) => p.moyenne);
@@ -211,15 +220,16 @@ function creerCourbe({ serie, verdict, jour }) {
       dessiner();
     });
   }
-  dessiner();
-  return dessiner;
+  return (nouvelleVue = vue) => {
+    vue = nouvelleVue;
+    dessiner();
+  };
 }
 
-function creerCalculateur({ stations, config }) {
+function creerCalculateur({ config }) {
   let parId = new Map();
-  const options = () => stations.map((s) => el('option', { value: s.id }, `${nombre(s.prix, 3)} € · ${s.ville}, ${s.adresse}`));
-  $('reference').append(...options());
-  $('cible').append(...options());
+  const options = () => [...parId.values()].map((s) =>
+    el('option', { value: s.id }, `${nombre(s.prix, 3)} € · ${s.ville}, ${s.adresse}`));
   $('volume').value = config.volumePleinL;
   $('conso').value = config.consommationL100;
 
@@ -265,6 +275,8 @@ function creerCalculateur({ stations, config }) {
 
   return (situees, depart) => {
     parId = new Map(situees.map((s) => [s.id, s]));
+    $('reference').replaceChildren(...options());
+    $('cible').replaceChildren(...options());
     $('detour-aide').textContent =
       `Le détour est estimé à vol d’oiseau depuis ${depart.nom} : le trajet réel est plus long. Corrige-le si tu le connais.`;
     let memorisee;
@@ -317,6 +329,20 @@ function gererPosition({ config }, situer) {
   revenir();
 }
 
+/** Carburants suivis ; le choix du visiteur est retenu d'une visite à l'autre. */
+function gererCarburant({ carburants, config }, changer) {
+  const liste = $('carburant');
+  liste.append(...Object.keys(carburants).map((c) => el('option', { value: c }, c)));
+  let choix;
+  try { choix = localStorage.getItem('carburant'); } catch { /* stockage indisponible */ }
+  liste.value = [choix, config.carburant].find((c) => Object.hasOwn(carburants, c ?? '')) ?? Object.keys(carburants)[0];
+  liste.disabled = false;
+  liste.addEventListener('change', () => {
+    try { localStorage.setItem('carburant', liste.value); } catch { /* stockage indisponible */ }
+    changer();
+  });
+}
+
 function gererTheme(redessiner) {
   const systeme = matchMedia('(prefers-color-scheme: dark)');
   const sombre = () => (document.documentElement.dataset.theme ?? (systeme.matches ? 'dark' : 'light')) === 'dark';
@@ -339,17 +365,29 @@ try {
   if (!reponse.ok) throw new Error(`HTTP ${reponse.status}`);
   const donnees = await reponse.json();
   $('page').hidden = false;
-  afficherVerdict(donnees);
-  const { montrer, placerDepart } = creerCarte(donnees);
-  const classer = creerClassement(montrer);
+  afficherContexte(donnees);
+  const carte = creerCarte();
+  const classer = creerClassement(carte.montrer);
   const recalculer = creerCalculateur(donnees);
-  gererPosition(donnees, (depart) => {
-    const situees = situerStations(donnees.stations, depart);
-    placerDepart(depart);
-    classer(situees);
-    recalculer(situees, depart);
+  const tracer = creerCourbe(donnees);
+
+  let depart;
+  const actualiser = () => {
+    const vue = donnees.carburants[$('carburant').value];
+    const stations = situerStations(vue.releves.map((r) => ({ ...donnees.stations[r.id], ...r })), depart);
+    afficherVerdict(vue);
+    carte.cadrer(stations, depart);
+    carte.afficher(stations);
+    classer(stations);
+    recalculer(stations, depart);
+    tracer(vue);
+  };
+  gererCarburant(donnees, actualiser);
+  gererPosition(donnees, (point) => {
+    depart = point;
+    actualiser();
   });
-  gererTheme(creerCourbe(donnees));
+  gererTheme(() => tracer());
 } catch (e) {
   console.error(e);
   $('erreur').textContent = 'Impossible de charger les prix. Recharge la page dans un instant.';

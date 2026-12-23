@@ -15,6 +15,8 @@ export const BORNES = {
   GPLc: [0.3, 2.5],
 };
 
+export const CARBURANTS = Object.keys(BORNES);
+
 export function mediane(valeurs) {
   const v = [...valeurs].sort((a, b) => a - b);
   const m = Math.floor(v.length / 2);
@@ -37,3 +39,7 @@ export function filtrerReleves(releves, carburant, maintenant) {
   const med = mediane(plausibles.map((r) => r.prix));
   return plausibles.filter((r) => Math.abs(r.prix - med) / med <= ECART_MAX_MEDIANE);
 }
+
+/** Filtre chaque carburant séparément : les niveaux de prix ne sont pas comparables entre eux. */
+export const filtrerTous = (releves, maintenant) =>
+  CARBURANTS.flatMap((c) => filtrerReleves(releves.filter((r) => r.carburant === c), c, maintenant));
