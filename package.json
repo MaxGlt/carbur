@@ -1,0 +1,21 @@
+{
+  "name": "prix-du-plein",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Suivi local du prix des carburants, publié sur GitHub Pages.",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node --test \"test/*.test.js\"",
+    "collecte": "node src/collecte.js",
+    "import": "node src/import-archives.js",
+    "build": "node src/construire.js",
+    "start": "node src/servir.js"
+  },
+  "dependencies": {
+    "chart.js": "4.6.3",
+    "leaflet": "1.9.4"
+  }
+}

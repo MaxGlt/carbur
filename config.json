@@ -1,0 +1,13 @@
+{
+ "codePostal": "75001",
+ "rayonKm": 10,
+ "carburant": "E10",
+ "volumePleinL": 45,
+ "consommationL100": 6.5,
+ "coordonnees": {
+  "codePostal": "75001",
+  "latitude": 48.862351,
+  "longitude": 2.335987,
+  "commune": "Paris 1er Arrondissement"
+ }
+}

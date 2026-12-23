@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="description" content="Prix des carburants autour de chez moi : est-ce le moment de faire le plein ?">
+  <title>Prix du plein</title>
+  <link rel="icon" href="icone.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="vendor/leaflet.css">
+  <link rel="stylesheet" href="style.css">
+  <script>
+    try { const t = localStorage.getItem('theme'); if (t) document.documentElement.dataset.theme = t; } catch {}
+  </script>
+</head>
+<body>
+  <a class="evitement" href="#contenu">Aller au contenu</a>
+  <header>
+    <div>
+      <h1>Prix du plein</h1>
+      <p id="zone" class="discret"></p>
+    </div>
+    <button id="theme" type="button">Mode sombre</button>
+  </header>
+
+  <main id="contenu" tabindex="-1">
+    <p id="erreur" class="alerte" role="alert" hidden></p>
+    <noscript><p class="alerte">Ce site a besoin de JavaScript pour afficher les prix.</p></noscript>
+
+    <div id="page" hidden>
+      <p id="ancien" class="alerte" role="status" hidden></p>
+
+      <section id="verdict" class="carte" aria-labelledby="verdict-titre">
+        <span id="verdict-icone" class="pastille" aria-hidden="true"></span>
+        <div>
+          <h2 id="verdict-titre"></h2>
+          <p id="verdict-detail"></p>
+          <p class="discret">Comparaison avec les prix passés, pas une prévision.</p>
+        </div>
+        <dl>
+          <div><dt>Prix moyen du jour</dt><dd id="moyenne"></dd></div>
+          <div><dt>Mise à jour</dt><dd id="date"></dd></div>
+        </dl>
+      </section>
+
+      <div class="colonnes">
+        <section class="carte" aria-labelledby="carte-titre">
+          <h2 id="carte-titre">Carte</h2>
+          <ul class="legende" aria-label="Couleurs de la carte">
+            <li><span class="point rang-0"></span>Tiers le moins cher</li>
+            <li><span class="point rang-1"></span>Tiers intermédiaire</li>
+            <li><span class="point rang-2"></span>Tiers le plus cher</li>
+          </ul>
+          <div id="carte" role="region" aria-label="Carte des stations. Le classement donne les mêmes informations sous forme de tableau."></div>
+        </section>
+
+        <section class="carte" aria-labelledby="classement-titre">
+          <h2 id="classement-titre">Classement</h2>
+          <div class="defilement" tabindex="0" role="region" aria-labelledby="classement-titre">
+            <table>
+              <caption class="discret">De la moins chère à la plus chère. Choisis une adresse pour la voir sur la carte.</caption>
+              <thead><tr>
+                <th scope="col" class="nombre">Rang</th><th scope="col" class="nombre">€/L</th>
+                <th scope="col">Station</th><th scope="col" class="nombre">Distance</th>
+              </tr></thead>
+              <tbody id="classement"></tbody>
+            </table>
+          </div>
+          <button id="tout" type="button" aria-expanded="false" hidden></button>
+        </section>
+      </div>
+
+      <section class="carte" aria-labelledby="courbe-titre">
+        <div class="entete">
+          <h2 id="courbe-titre">Prix moyen local</h2>
+          <div class="choix" role="group" aria-label="Période">
+            <button type="button" data-periode="30" aria-pressed="true">30 jours</button>
+            <button type="button" data-periode="365" aria-pressed="false">1 an</button>
+          </div>
+        </div>
+        <p id="courbe-resume" class="discret"></p>
+        <div class="graphique"><canvas id="courbe" role="img" aria-labelledby="courbe-titre courbe-resume"></canvas></div>
+        <details>
+          <summary>Voir les valeurs</summary>
+          <div class="defilement" tabindex="0" role="region" aria-label="Valeurs de la courbe">
+            <table>
+              <thead><tr><th scope="col">Jour</th><th scope="col" class="nombre">€/L</th><th scope="col" class="nombre">Stations</th></tr></thead>
+              <tbody id="valeurs"></tbody>
+            </table>
+          </div>
+        </details>
+      </section>
+
+      <section class="carte" aria-labelledby="calcul-titre">
+        <h2 id="calcul-titre">Le détour vaut-il le coup ?</h2>
+        <form id="calcul">
+          <label class="large">Station de référence (sur ta route)<select id="reference"></select></label>
+          <label class="large">Station à comparer<select id="cible"></select></label>
+          <label>Volume (L)<input id="volume" type="number" inputmode="decimal" min="1" max="200" step="any" required></label>
+          <label>Consommation (L/100 km)<input id="conso" type="number" inputmode="decimal" min="0" max="50" step="any" required></label>
+          <label>Détour aller-retour (km)<input id="detour" type="number" inputmode="decimal" min="0" max="500" step="any" required aria-describedby="detour-aide"></label>
+        </form>
+        <output id="resultat" for="reference cible volume conso detour"></output>
+        <p id="detour-aide" class="discret"></p>
+      </section>
+    </div>
+  </main>
+
+  <footer class="discret">
+    <p>Prix : <a href="https://www.prix-carburants.gouv.fr/">prix-carburants.gouv.fr</a>, open data via
+      <a href="https://data.economie.gouv.fr/explore/dataset/prix-des-carburants-en-france-flux-instantane-v2/">data.economie.gouv.fr</a>
+      et <a href="https://donnees.roulez-eco.fr/opendata">donnees.roulez-eco.fr</a> (Licence Ouverte 2.0).
+      Prix mis à jour il y a plus de 7 jours et prix aberrants exclus.</p>
+    <p>Fond de carte : © les contributeurs d’<a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>.</p>
+  </footer>
+
+  <script src="vendor/leaflet.js" defer></script>
+  <script src="vendor/chart.js" defer></script>
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>

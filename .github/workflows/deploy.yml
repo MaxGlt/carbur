@@ -1,0 +1,105 @@
+name: Prix du plein
+
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: '7 5 * * *' # vers 5 h UTC ; minute décalée, car l'heure pile est souvent retardée
+  workflow_dispatch:
+    inputs:
+      importer:
+        description: "Importer 12 mois d'archives (après un changement de zone ou de carburant)"
+        type: boolean
+        default: false
+
+permissions: {}
+
+# Une seule exécution à la fois, sans interrompre celle en cours.
+concurrency:
+  group: prix-du-plein
+  cancel-in-progress: false
+
+jobs:
+  tests:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 26
+      - run: npm test
+
+  collecte:
+    needs: tests
+    if: github.event_name != 'push'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    permissions:
+      contents: write # pour enregistrer les données
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: main
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 26
+      - name: Import des archives
+        if: inputs.importer
+        run: npm run import
+      - name: Collecte du jour
+        run: npm run collecte
+      - name: Enregistrement des données
+        run: |
+          git add data config.json
+          if git diff --cached --quiet; then
+            echo "Données inchangées."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Données du $(TZ=Europe/Paris date +%F)"
+          git pull --rebase origin main
+          git push origin HEAD:main
+
+  construction:
+    needs: [tests, collecte]
+    # La collecte est sautée lors d'un push ; si elle échoue, on ne déploie rien.
+    if: >-
+      !cancelled() && needs.tests.result == 'success' &&
+      (needs.collecte.result == 'success' || needs.collecte.result == 'skipped')
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: main # contient le commit de données qui vient d'être fait
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 26
+      - run: npm ci --ignore-scripts
+      - run: npm run build
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: dist
+
+  deploiement:
+    needs: construction
+    # Condition explicite : sans elle, une collecte sautée ferait aussi sauter ce job.
+    if: ${{ !cancelled() && needs.construction.result == 'success' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.pages.outputs.page_url }}
+    steps:
+      - id: pages
+        uses: actions/deploy-pages@v5

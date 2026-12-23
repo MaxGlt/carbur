@@ -1,0 +1,1106 @@
+{
+ "75001003": {
+  "adresse": "8,10,10 bis Rue Bailleul",
+  "ville": "PARIS",
+  "cp": "75001",
+  "latitude": 48.861,
+  "longitude": 2.341,
+  "autoroute": false
+ },
+ "75007004": {
+  "adresse": "37 RUE FABERT ET EN FACE DU 23 RUE CONSTANTINE",
+  "ville": "Paris",
+  "cp": "75007",
+  "latitude": 48.859,
+  "longitude": 2.311,
+  "autoroute": false
+ },
+ "75008006": {
+  "adresse": "164 Boulevard Haussmann",
+  "ville": "Paris",
+  "cp": "75008",
+  "latitude": 48.875,
+  "longitude": 2.31,
+  "autoroute": false
+ },
+ "75008009": {
+  "adresse": "FACE 55 AV. GEORGES V - PARKG GE",
+  "ville": "PARIS",
+  "cp": "75008",
+  "latitude": 48.872,
+  "longitude": 2.301,
+  "autoroute": false
+ },
+ "75008010": {
+  "adresse": "FACE 35 BLD MALESHERBES",
+  "ville": "Paris",
+  "cp": "75008",
+  "latitude": 48.873,
+  "longitude": 2.311,
+  "autoroute": false
+ },
+ "75010003": {
+  "adresse": "2/6 RUE LOUIS BLANC",
+  "ville": "Paris",
+  "cp": "75010",
+  "latitude": 48.879,
+  "longitude": 2.37,
+  "autoroute": false
+ },
+ "75012005": {
+  "adresse": "173 Avenue Daumesnil",
+  "ville": "Paris",
+  "cp": "75012",
+  "latitude": 48.84074,
+  "longitude": 2.39104,
+  "autoroute": false
+ },
+ "75012010": {
+  "adresse": "36 Quai de la Rapée",
+  "ville": "Paris",
+  "cp": "75012",
+  "latitude": 48.842,
+  "longitude": 2.373,
+  "autoroute": false
+ },
+ "75012020": {
+  "adresse": "238 RUE DE CHARENTON",
+  "ville": "Paris",
+  "cp": "75012",
+  "latitude": 48.83905,
+  "longitude": 2.38906,
+  "autoroute": false
+ },
+ "75012021": {
+  "adresse": "55 BLD DE PICPUS",
+  "ville": "Paris",
+  "cp": "75012",
+  "latitude": 48.846,
+  "longitude": 2.401,
+  "autoroute": false
+ },
+ "75012023": {
+  "adresse": "32 rue de Reuilly",
+  "ville": "Paris",
+  "cp": "75012",
+  "latitude": 48.84655403,
+  "longitude": 2.38741851,
+  "autoroute": false
+ },
+ "75013022": {
+  "adresse": "27 AVENUE DE LA PORTE D'ITALIE",
+  "ville": "Paris",
+  "cp": "75013",
+  "latitude": 48.817,
+  "longitude": 2.36,
+  "autoroute": false
+ },
+ "75013023": {
+  "adresse": "RUE JEAN-BAPTISTE BERLIER - QUAI",
+  "ville": "Paris",
+  "cp": "75013",
+  "latitude": 48.82586,
+  "longitude": 2.38433,
+  "autoroute": false
+ },
+ "75013024": {
+  "adresse": "114 BD DE L HOPITAL",
+  "ville": "Paris",
+  "cp": "75013",
+  "latitude": 48.835,
+  "longitude": 2.358,
+  "autoroute": false
+ },
+ "75013025": {
+  "adresse": "181, BOULEVARD VINCENT AURIOL",
+  "ville": "Paris",
+  "cp": "75013",
+  "latitude": 48.832,
+  "longitude": 2.359,
+  "autoroute": false
+ },
+ "75013026": {
+  "adresse": "231 Rue de Tolbiac",
+  "ville": "Paris",
+  "cp": "75013",
+  "latitude": 48.826,
+  "longitude": 2.344,
+  "autoroute": false
+ },
+ "75013028": {
+  "adresse": "85 RUE JEANNE DARC",
+  "ville": "Paris",
+  "cp": "75013",
+  "latitude": 48.832,
+  "longitude": 2.365,
+  "autoroute": false
+ },
+ "75014010": {
+  "adresse": "RUE LEGION ETRANGERE",
+  "ville": "Paris",
+  "cp": "75014",
+  "latitude": 48.829,
+  "longitude": 2.326,
+  "autoroute": false
+ },
+ "75014012": {
+  "adresse": "154 Rue d'Alésia",
+  "ville": "Paris",
+  "cp": "75014",
+  "latitude": 48.832,
+  "longitude": 2.316,
+  "autoroute": false
+ },
+ "75015003": {
+  "adresse": "151 Rue de la Convention",
+  "ville": "Paris",
+  "cp": "75015",
+  "latitude": 48.839,
+  "longitude": 2.292,
+  "autoroute": false
+ },
+ "75015011": {
+  "adresse": "19 BD DES FRERES VOISINS",
+  "ville": "Paris",
+  "cp": "75015",
+  "latitude": 48.828,
+  "longitude": 2.272,
+  "autoroute": false
+ },
+ "75015026": {
+  "adresse": "QUAI D'ISSY LES MOULINEAUX",
+  "ville": "Paris",
+  "cp": "75015",
+  "latitude": 48.835,
+  "longitude": 2.266,
+  "autoroute": false
+ },
+ "75015028": {
+  "adresse": "76-78 BOULEVARD GARIBALDI",
+  "ville": "Paris",
+  "cp": "75015",
+  "latitude": 48.846,
+  "longitude": 2.308,
+  "autoroute": false
+ },
+ "75015030": {
+  "adresse": "1 QUATER BOULEVARD VICTOR",
+  "ville": "Paris",
+  "cp": "75015",
+  "latitude": 48.834,
+  "longitude": 2.285,
+  "autoroute": false
+ },
+ "75015036": {
+  "adresse": "21 AVENUE EMILE ZOLA",
+  "ville": "PARIS",
+  "cp": "75015",
+  "latitude": 48.846,
+  "longitude": 2.28,
+  "autoroute": false
+ },
+ "75016001": {
+  "adresse": "1 Avenue du Général Sarrail",
+  "ville": "Paris",
+  "cp": "75016",
+  "latitude": 48.84631,
+  "longitude": 2.25592,
+  "autoroute": false
+ },
+ "75016006": {
+  "adresse": "PLACE TATTEGRAIN",
+  "ville": "PARIS",
+  "cp": "75116",
+  "latitude": 48.864,
+  "longitude": 2.272,
+  "autoroute": false
+ },
+ "75016017": {
+  "adresse": "2 AV DE LA PORTE DE ST CLOUD",
+  "ville": "Paris",
+  "cp": "75016",
+  "latitude": 48.83868,
+  "longitude": 2.25394,
+  "autoroute": false
+ },
+ "75016022": {
+  "adresse": "26 AV PAUL DOUMER",
+  "ville": "Paris",
+  "cp": "75016",
+  "latitude": 48.861,
+  "longitude": 2.283,
+  "autoroute": false
+ },
+ "75016023": {
+  "adresse": "7 BOULEVARD MURAT",
+  "ville": "Paris",
+  "cp": "75016",
+  "latitude": 48.847,
+  "longitude": 2.259,
+  "autoroute": false
+ },
+ "75016029": {
+  "adresse": "99 AVENUE DE VERSAILLES",
+  "ville": "Paris",
+  "cp": "75016",
+  "latitude": 48.845,
+  "longitude": 2.271,
+  "autoroute": false
+ },
+ "75017017": {
+  "adresse": "190 AVENUE DE CLICHY",
+  "ville": "Paris",
+  "cp": "75017",
+  "latitude": 48.89345,
+  "longitude": 2.3154,
+  "autoroute": false
+ },
+ "75018013": {
+  "adresse": "30 AV PTE CLIGNANCOURT",
+  "ville": "Paris",
+  "cp": "75018",
+  "latitude": 48.9,
+  "longitude": 2.344,
+  "autoroute": false
+ },
+ "75018014": {
+  "adresse": "32 AVENUE DE LA PORTE DE ST OUEN",
+  "ville": "PARIS",
+  "cp": "75018",
+  "latitude": 48.899525999474,
+  "longitude": 2.3298743609466,
+  "autoroute": false
+ },
+ "75019013": {
+  "adresse": "BLD DU PERIPHERIQUE EXTERIEUR",
+  "ville": "Paris",
+  "cp": "75019",
+  "latitude": 48.90076705756,
+  "longitude": 2.3747491379377,
+  "autoroute": false
+ },
+ "75019014": {
+  "adresse": "BLD DU PERIPHERIQUE INTERIEUR",
+  "ville": "Paris",
+  "cp": "75019",
+  "latitude": 48.9,
+  "longitude": 2.373,
+  "autoroute": false
+ },
+ "75019015": {
+  "adresse": "121 RUE MANIN",
+  "ville": "Paris",
+  "cp": "75019",
+  "latitude": 48.884,
+  "longitude": 2.39,
+  "autoroute": false
+ },
+ "75019016": {
+  "adresse": "234 RUE DE CRIMEE",
+  "ville": "Paris",
+  "cp": "75019",
+  "latitude": 48.894,
+  "longitude": 2.373,
+  "autoroute": false
+ },
+ "75020008": {
+  "adresse": "217 BOULEVARD MARECHAL DAVOUT",
+  "ville": "Paris",
+  "cp": "75020",
+  "latitude": 48.863,
+  "longitude": 2.407,
+  "autoroute": false
+ },
+ "75020010": {
+  "adresse": "101 BLD MORTIER",
+  "ville": "Paris",
+  "cp": "75020",
+  "latitude": 48.871,
+  "longitude": 2.409,
+  "autoroute": false
+ },
+ "92000020": {
+  "adresse": "141 RUE PV COUTURIER",
+  "ville": "Nanterre",
+  "cp": "92000",
+  "latitude": 48.88327,
+  "longitude": 2.2039052,
+  "autoroute": false
+ },
+ "92000021": {
+  "adresse": "182 RUE P.VAILLANT COUTURIER",
+  "ville": "Nanterre",
+  "cp": "92000",
+  "latitude": 48.881,
+  "longitude": 2.206,
+  "autoroute": false
+ },
+ "92000024": {
+  "adresse": "265 AV GEORGES CLEMENCEAU",
+  "ville": "Nanterre",
+  "cp": "92000",
+  "latitude": 48.886,
+  "longitude": 2.222,
+  "autoroute": false
+ },
+ "92100014": {
+  "adresse": "29-31 AVENUE MORIZET",
+  "ville": "Boulogne-Billancourt",
+  "cp": "92100",
+  "latitude": 48.83585,
+  "longitude": 2.23898,
+  "autoroute": false
+ },
+ "92100015": {
+  "adresse": "108 AV.A MORIZET",
+  "ville": "Boulogne-Billancourt",
+  "cp": "92100",
+  "latitude": 48.84,
+  "longitude": 2.231,
+  "autoroute": false
+ },
+ "92100016": {
+  "adresse": "263 BOULEVARD JEAN JAURES",
+  "ville": "Boulogne-Billancourt",
+  "cp": "92100",
+  "latitude": 48.826,
+  "longitude": 2.248,
+  "autoroute": false
+ },
+ "92110010": {
+  "adresse": "143/145 BLD JEAN JAURES",
+  "ville": "Clichy",
+  "cp": "92110",
+  "latitude": 48.907,
+  "longitude": 2.301,
+  "autoroute": false
+ },
+ "92120002": {
+  "adresse": "91 Avenue Aristide Briand",
+  "ville": "Montrouge",
+  "cp": "92120",
+  "latitude": 48.81468,
+  "longitude": 2.32592,
+  "autoroute": false
+ },
+ "92120004": {
+  "adresse": "70-74 AV ARISTIDE BRIAND",
+  "ville": "Le Kremlin-Bicêtre",
+  "cp": "92120",
+  "latitude": 48.813,
+  "longitude": 2.357,
+  "autoroute": false
+ },
+ "92130005": {
+  "adresse": "115 Avenue du Général de Gaulle",
+  "ville": "Issy-les-Moulineaux",
+  "cp": "92130",
+  "latitude": 48.818,
+  "longitude": 2.277,
+  "autoroute": false
+ },
+ "92130006": {
+  "adresse": "18-22 BLD DES FRERES VOISIN",
+  "ville": "Issy-les-Moulineaux",
+  "cp": "92130",
+  "latitude": 48.827841660000004,
+  "longitude": 2.2713364300000003,
+  "autoroute": false
+ },
+ "92140009": {
+  "adresse": "5 Rue de Vanves",
+  "ville": "Clamart",
+  "cp": "92140",
+  "latitude": 48.812,
+  "longitude": 2.271,
+  "autoroute": false
+ },
+ "92140015": {
+  "adresse": "6 AVENUE CLAUDE TREBIGNAUD",
+  "ville": "Clamart",
+  "cp": "92140",
+  "latitude": 48.793,
+  "longitude": 2.253,
+  "autoroute": false
+ },
+ "92140016": {
+  "adresse": "1 AVENUE CLAUDE TREBIGNAUD",
+  "ville": "Clamart",
+  "cp": "92140",
+  "latitude": 48.794,
+  "longitude": 2.252,
+  "autoroute": false
+ },
+ "92150006": {
+  "adresse": "131 BOULEVARD HENRI SELLIER",
+  "ville": "Suresnes",
+  "cp": "92150",
+  "latitude": 48.865,
+  "longitude": 2.219,
+  "autoroute": false
+ },
+ "92150008": {
+  "adresse": "138 BOULEVARD HENRI SELLIER",
+  "ville": "Suresnes",
+  "cp": "92150",
+  "latitude": 48.862,
+  "longitude": 2.216,
+  "autoroute": false
+ },
+ "92170002": {
+  "adresse": "59 RUE JEAN BLEUZEN",
+  "ville": "Vanves",
+  "cp": "92170",
+  "latitude": 48.82274,
+  "longitude": 2.29497,
+  "autoroute": false
+ },
+ "92200005": {
+  "adresse": "RUE ACHILE PERETTI - TOTAL",
+  "ville": "Neuilly-sur-Seine",
+  "cp": "92200",
+  "latitude": 48.8836134,
+  "longitude": 2.2725178,
+  "autoroute": false
+ },
+ "92210008": {
+  "adresse": "35 Boulevard de la République",
+  "ville": "Saint-Cloud",
+  "cp": "92210",
+  "latitude": 48.845,
+  "longitude": 2.21,
+  "autoroute": false
+ },
+ "92210009": {
+  "adresse": "65 QUAI MARCEL DASSAULT",
+  "ville": "Saint-Cloud",
+  "cp": "92210",
+  "latitude": 48.855,
+  "longitude": 2.223,
+  "autoroute": false
+ },
+ "92220009": {
+  "adresse": "12 Avenue du Général de Gaulle",
+  "ville": "Bagneux",
+  "cp": "92220",
+  "latitude": 48.797,
+  "longitude": 2.298,
+  "autoroute": false
+ },
+ "92220010": {
+  "adresse": "98T AV DE BOURG LA REINE",
+  "ville": "Sceaux",
+  "cp": "92220",
+  "latitude": 48.785,
+  "longitude": 2.305,
+  "autoroute": false
+ },
+ "92230003": {
+  "adresse": "21 Rue Louis Calmel",
+  "ville": "Gennevilliers",
+  "cp": "92230",
+  "latitude": 48.92524,
+  "longitude": 2.29091,
+  "autoroute": false
+ },
+ "92230008": {
+  "adresse": "192 Avenue Louis Roche",
+  "ville": "GENNEVILLIERS",
+  "cp": "92230",
+  "latitude": 48.9327,
+  "longitude": 2.3044,
+  "autoroute": false
+ },
+ "92230011": {
+  "adresse": "37 AVENUE LUCIEN LANTERNIER",
+  "ville": "Gennevilliers",
+  "cp": "92230",
+  "latitude": 48.932,
+  "longitude": 2.29,
+  "autoroute": false
+ },
+ "92240001": {
+  "adresse": "22 Boulevard Gabriel Péri",
+  "ville": "MALAKOFF",
+  "cp": "92240",
+  "latitude": 48.81915,
+  "longitude": 2.29591,
+  "autoroute": false
+ },
+ "92240010": {
+  "adresse": "76 avenue Pierre LAROUSSE",
+  "ville": "Malakoff",
+  "cp": "92240",
+  "latitude": 48.82,
+  "longitude": 2.305,
+  "autoroute": false
+ },
+ "92242003": {
+  "adresse": "12 Avenue Pierre Brossolette",
+  "ville": "Malakoff",
+  "cp": "92242",
+  "latitude": 48.821,
+  "longitude": 2.312,
+  "autoroute": false
+ },
+ "92250002": {
+  "adresse": "13 Avenue de Verdun-1916",
+  "ville": "La Garenne-Colombes",
+  "cp": "92250",
+  "latitude": 48.906,
+  "longitude": 2.236,
+  "autoroute": false
+ },
+ "92260001": {
+  "adresse": "21 Avenue Jeanne et Maurice Dolivet",
+  "ville": "Fontenay-aux-Roses",
+  "cp": "92260",
+  "latitude": 48.793,
+  "longitude": 2.29,
+  "autoroute": false
+ },
+ "92300004": {
+  "adresse": "2/10 BLD FORT DE VAUX",
+  "ville": "PARIS",
+  "cp": "75017",
+  "latitude": 48.893,
+  "longitude": 2.302,
+  "autoroute": false
+ },
+ "92300013": {
+  "adresse": "162 RUE VICTOR HUGO",
+  "ville": "Levallois-Perret",
+  "cp": "92300",
+  "latitude": 48.899,
+  "longitude": 2.294,
+  "autoroute": false
+ },
+ "92300014": {
+  "adresse": "106, rue du président wilson",
+  "ville": "Levallois-Perret",
+  "cp": "92300",
+  "latitude": 48.896,
+  "longitude": 2.287,
+  "autoroute": false
+ },
+ "92320005": {
+  "adresse": "40 RUE DE FONTENAY",
+  "ville": "CHATILLON",
+  "cp": "92320",
+  "latitude": 48.797,
+  "longitude": 2.286,
+  "autoroute": false
+ },
+ "92340002": {
+  "adresse": "18 BD MARECHAL JOFFRE",
+  "ville": "Bourg-la-Reine",
+  "cp": "92340",
+  "latitude": 48.786,
+  "longitude": 2.317,
+  "autoroute": false
+ },
+ "92380007": {
+  "adresse": "173 179 RUE DE LA PORTE JAUNE",
+  "ville": "Garches",
+  "cp": "92380",
+  "latitude": 48.851,
+  "longitude": 2.204,
+  "autoroute": false
+ },
+ "92390001": {
+  "adresse": "37 Avenue de Verdun",
+  "ville": "Villeneuve-la-Garenne",
+  "cp": "92390",
+  "latitude": 48.935,
+  "longitude": 2.331,
+  "autoroute": false
+ },
+ "92400013": {
+  "adresse": "82 Quai du Maréchal Joffre",
+  "ville": "Courbevoie",
+  "cp": "92400",
+  "latitude": 48.902,
+  "longitude": 2.278,
+  "autoroute": false
+ },
+ "92400016": {
+  "adresse": "41 QUAI PAUL DOUMER",
+  "ville": "Courbevoie",
+  "cp": "92400",
+  "latitude": 48.894,
+  "longitude": 2.26,
+  "autoroute": false
+ },
+ "92400017": {
+  "adresse": "72 BLD DE VERDUN",
+  "ville": "Courbevoie",
+  "cp": "92400",
+  "latitude": 48.902,
+  "longitude": 2.259,
+  "autoroute": false
+ },
+ "92400018": {
+  "adresse": "53-55 RUE DE L'ALMA",
+  "ville": "Courbevoie",
+  "cp": "92400",
+  "latitude": 48.897,
+  "longitude": 2.254,
+  "autoroute": false
+ },
+ "92400020": {
+  "adresse": "43-47 BOULEVARD DE VERDUN",
+  "ville": "Courbevoie",
+  "cp": "92400",
+  "latitude": 48.9,
+  "longitude": 2.261,
+  "autoroute": false
+ },
+ "92600007": {
+  "adresse": "96 Avenue d'Argenteuil",
+  "ville": "Asnières-sur-Seine",
+  "cp": "92600",
+  "latitude": 48.915,
+  "longitude": 2.283,
+  "autoroute": false
+ },
+ "92600009": {
+  "adresse": "272 AVENUE DES GRESILLONS",
+  "ville": "Gennevilliers",
+  "cp": "92600",
+  "latitude": 48.92,
+  "longitude": 2.313,
+  "autoroute": false
+ },
+ "92700023": {
+  "adresse": "64 BD CHARLES DE GAULLE",
+  "ville": "Colombes",
+  "cp": "92700",
+  "latitude": 48.911,
+  "longitude": 2.235,
+  "autoroute": false
+ },
+ "92700024": {
+  "adresse": "44-50 BD DE VALMY",
+  "ville": "Colombes",
+  "cp": "92700",
+  "latitude": 48.926,
+  "longitude": 2.253,
+  "autoroute": false
+ },
+ "92800007": {
+  "adresse": "Quai de Dion-Bouton",
+  "ville": "Puteaux",
+  "cp": "92800",
+  "latitude": 48.88,
+  "longitude": 2.245,
+  "autoroute": false
+ },
+ "92800008": {
+  "adresse": "42 QUAI DE DION BOUTON",
+  "ville": "Puteaux",
+  "cp": "92800",
+  "latitude": 48.883,
+  "longitude": 2.248,
+  "autoroute": false
+ },
+ "93000010": {
+  "adresse": "54 AVENUE LOUIS ARAGON",
+  "ville": "Bobigny",
+  "cp": "93000",
+  "latitude": 48.914,
+  "longitude": 2.441,
+  "autoroute": false
+ },
+ "93000011": {
+  "adresse": "19 AV JEAN JAURES",
+  "ville": "Bobigny",
+  "cp": "93000",
+  "latitude": 48.906,
+  "longitude": 2.445,
+  "autoroute": false
+ },
+ "93100011": {
+  "adresse": "16 Boulevard Aristide Briand",
+  "ville": "Montreuil",
+  "cp": "93100",
+  "latitude": 48.869,
+  "longitude": 2.448,
+  "autoroute": false
+ },
+ "93100014": {
+  "adresse": "48-54 BOULEVARD THEOPHILE SUEUR",
+  "ville": "MONTREUIL",
+  "cp": "93100",
+  "latitude": 48.86885,
+  "longitude": 2.47055,
+  "autoroute": false
+ },
+ "93100015": {
+  "adresse": "86 RUE DE PARIS",
+  "ville": "Montreuil",
+  "cp": "93100",
+  "latitude": 48.857,
+  "longitude": 2.43,
+  "autoroute": false
+ },
+ "93100017": {
+  "adresse": "151, RUE NOUVELLE France",
+  "ville": "Montreuil",
+  "cp": "93100",
+  "latitude": 48.863,
+  "longitude": 2.464,
+  "autoroute": false
+ },
+ "93120004": {
+  "adresse": "AUTOROUTE A1 - AIRE DE LA COURNEUVE EST",
+  "ville": "La Courneuve",
+  "cp": "93120",
+  "latitude": 48.934,
+  "longitude": 2.39,
+  "autoroute": true
+ },
+ "93120005": {
+  "adresse": "AUTOROUTE A1 - AIRE DE LA COURNEUVE OUEST - SENS LILLE/PARIS",
+  "ville": "La Courneuve",
+  "cp": "93120",
+  "latitude": 48.935,
+  "longitude": 2.394,
+  "autoroute": true
+ },
+ "93130007": {
+  "adresse": "Rue de la Chasse",
+  "ville": "Noisy-le-Sec",
+  "cp": "93130",
+  "latitude": 48.88,
+  "longitude": 2.457,
+  "autoroute": false
+ },
+ "93130009": {
+  "adresse": "20-30 RUE JULES AUFFRET",
+  "ville": "Noisy-le-Sec",
+  "cp": "93130",
+  "latitude": 48.888,
+  "longitude": 2.455,
+  "autoroute": false
+ },
+ "93130011": {
+  "adresse": "107 RUE DE BREMENT",
+  "ville": "Noisy-le-Sec",
+  "cp": "93130",
+  "latitude": 48.888,
+  "longitude": 2.46,
+  "autoroute": false
+ },
+ "93170002": {
+  "adresse": "44-48 AVENUE DE LA REPUBLIQUE",
+  "ville": "Bagnolet",
+  "cp": "93170",
+  "latitude": 48.86205,
+  "longitude": 2.4165,
+  "autoroute": false
+ },
+ "93200008": {
+  "adresse": "112 AV P. VAILLANT COUTURIER",
+  "ville": "Saint-Denis",
+  "cp": "93200",
+  "latitude": 48.935,
+  "longitude": 2.368,
+  "autoroute": false
+ },
+ "93210003": {
+  "adresse": "207-213 AVENUE DU PDT WILSON",
+  "ville": "Saint-Denis",
+  "cp": "93210",
+  "latitude": 48.912,
+  "longitude": 2.358,
+  "autoroute": false
+ },
+ "93230005": {
+  "adresse": "22 AVENUE LENINE",
+  "ville": "Romainville",
+  "cp": "93230",
+  "latitude": 48.884,
+  "longitude": 2.43,
+  "autoroute": false
+ },
+ "93260007": {
+  "adresse": "238 RUE DE PARIS",
+  "ville": "Les Lilas",
+  "cp": "93260",
+  "latitude": 48.88021,
+  "longitude": 2.41759,
+  "autoroute": false
+ },
+ "93300001": {
+  "adresse": "43 Avenue du Président Roosevelt",
+  "ville": "Aubervilliers",
+  "cp": "93300",
+  "latitude": 48.918,
+  "longitude": 2.379,
+  "autoroute": false
+ },
+ "93300003": {
+  "adresse": "100 RUE CHARLES TILLON",
+  "ville": "Aubervilliers",
+  "cp": "93300",
+  "latitude": 48.919,
+  "longitude": 2.394,
+  "autoroute": false
+ },
+ "93300008": {
+  "adresse": "55 Rue de la Commune de Paris",
+  "ville": "AUBERVILLIERS",
+  "cp": "93300",
+  "latitude": 48.91,
+  "longitude": 2.38,
+  "autoroute": false
+ },
+ "93300009": {
+  "adresse": "62-64 AVENUE DE LA REPUBLIQUE",
+  "ville": "Aubervilliers",
+  "cp": "93300",
+  "latitude": 48.909,
+  "longitude": 2.386,
+  "autoroute": false
+ },
+ "93300010": {
+  "adresse": "126 Avenue Victor Hugo",
+  "ville": "Aubervilliers",
+  "cp": "93300",
+  "latitude": 48.912,
+  "longitude": 2.38,
+  "autoroute": false
+ },
+ "93300011": {
+  "adresse": "55 Rue de la Commune de Paris",
+  "ville": "Aubervilliers",
+  "cp": "93300",
+  "latitude": 48.91006599999999,
+  "longitude": 2.379786,
+  "autoroute": false
+ },
+ "93400010": {
+  "adresse": "56-74 AVENUE MICHELET",
+  "ville": "Saint-Ouen",
+  "cp": "93400",
+  "latitude": 48.908,
+  "longitude": 2.344,
+  "autoroute": false
+ },
+ "93500008": {
+  "adresse": "130-132 AVENUE DU GENERAL LECLERC",
+  "ville": "Pantin",
+  "cp": "93500",
+  "latitude": 48.9,
+  "longitude": 2.411,
+  "autoroute": false
+ },
+ "93700003": {
+  "adresse": "80, rue Saint Stenay",
+  "ville": "Drancy",
+  "cp": "93700",
+  "latitude": 48.91742,
+  "longitude": 2.42003,
+  "autoroute": false
+ },
+ "93700004": {
+  "adresse": "35-39 AVENUE HENRI BARBUSSE",
+  "ville": "DRANCY",
+  "cp": "93700",
+  "latitude": 48.916,
+  "longitude": 2.444,
+  "autoroute": false
+ },
+ "93800006": {
+  "adresse": "53 ROUTE DE SAINT LEU",
+  "ville": "Villetaneuse",
+  "cp": "93800",
+  "latitude": 48.949,
+  "longitude": 2.343,
+  "autoroute": false
+ },
+ "94110003": {
+  "adresse": "23 Avenue Paul Doumer",
+  "ville": "Arcueil",
+  "cp": "94110",
+  "latitude": 48.807,
+  "longitude": 2.337,
+  "autoroute": false
+ },
+ "94110004": {
+  "adresse": "20 Avenue Paul Vaillant-Couturier",
+  "ville": "Arcueil",
+  "cp": "94110",
+  "latitude": 48.801,
+  "longitude": 2.34,
+  "autoroute": false
+ },
+ "94110005": {
+  "adresse": "89 AV A. BRIAND",
+  "ville": "Arcueil",
+  "cp": "94110",
+  "latitude": 48.804,
+  "longitude": 2.325,
+  "autoroute": false
+ },
+ "94120005": {
+  "adresse": "236 Avenue de la République",
+  "ville": "Fontenay-sous-Bois",
+  "cp": "94120",
+  "latitude": 48.853,
+  "longitude": 2.466,
+  "autoroute": false
+ },
+ "94140004": {
+  "adresse": "43 QUAI AUGUSTE BLANQUI",
+  "ville": "Alfortville",
+  "cp": "94140",
+  "latitude": 48.8043,
+  "longitude": 2.41212,
+  "autoroute": false
+ },
+ "94160001": {
+  "adresse": "186 Avenue Gallieni",
+  "ville": "Paris",
+  "cp": "94160",
+  "latitude": 48.847,
+  "longitude": 2.416,
+  "autoroute": false
+ },
+ "94200008": {
+  "adresse": "168-180 BLD DE STALINGRAD",
+  "ville": "Ivry-sur-Seine",
+  "cp": "94200",
+  "latitude": 48.80595,
+  "longitude": 2.37609,
+  "autoroute": false
+ },
+ "94200009": {
+  "adresse": "79 AV. GEORGES GOSNAT",
+  "ville": "Ivry-sur-Seine",
+  "cp": "94200",
+  "latitude": 48.813,
+  "longitude": 2.389,
+  "autoroute": false
+ },
+ "94204001": {
+  "adresse": "10 Rue Westermeyer",
+  "ville": "Ivry-sur-Seine",
+  "cp": "94200",
+  "latitude": 48.81961,
+  "longitude": 2.39678,
+  "autoroute": false
+ },
+ "94220003": {
+  "adresse": "114 Rue de Paris",
+  "ville": "Charenton-le-Pont",
+  "cp": "94220",
+  "latitude": 48.825,
+  "longitude": 2.408,
+  "autoroute": false
+ },
+ "94220004": {
+  "adresse": "4 BIS AV DE LA LIBERTE",
+  "ville": "Charenton-le-Pont",
+  "cp": "94220",
+  "latitude": 48.82225,
+  "longitude": 2.40285,
+  "autoroute": false
+ },
+ "94240004": {
+  "adresse": "110 Boulevard Paul Vaillant-Couturier",
+  "ville": "L'Haÿ-les-Roses",
+  "cp": "94240",
+  "latitude": 48.777,
+  "longitude": 2.34,
+  "autoroute": false
+ },
+ "94250001": {
+  "adresse": "67 Avenue Raspail",
+  "ville": "Gentilly",
+  "cp": "94250",
+  "latitude": 48.814,
+  "longitude": 2.348,
+  "autoroute": false
+ },
+ "94270005": {
+  "adresse": "Avenue de Fontainebleau",
+  "ville": "Le Kremlin-Bicêtre",
+  "cp": "94270",
+  "latitude": 48.807706768264,
+  "longitude": 2.3626414755006997,
+  "autoroute": false
+ },
+ "94400003": {
+  "adresse": "159 Avenue Rouget de l'Isle",
+  "ville": "Vitry-sur-Seine",
+  "cp": "94400",
+  "latitude": 48.782,
+  "longitude": 2.395,
+  "autoroute": false
+ },
+ "94400004": {
+  "adresse": "2 Rue Eugène Hénaff",
+  "ville": "Vitry-sur-Seine",
+  "cp": "94400",
+  "latitude": 48.794,
+  "longitude": 2.416,
+  "autoroute": false
+ },
+ "94400005": {
+  "adresse": "34 AV. HENRI BARBUSSE",
+  "ville": "Vitry-sur-Seine",
+  "cp": "94400",
+  "latitude": 48.793,
+  "longitude": 2.39,
+  "autoroute": false
+ },
+ "94550002": {
+  "adresse": "14 AV DU GENERAL DE GAULLE",
+  "ville": "Chevilly-Larue",
+  "cp": "94550",
+  "latitude": 48.77313,
+  "longitude": 2.3378,
+  "autoroute": false
+ },
+ "94700005": {
+  "adresse": "5 Avenue Léon Blum",
+  "ville": "Maisons-Alfort",
+  "cp": "94700",
+  "latitude": 48.802,
+  "longitude": 2.436,
+  "autoroute": false
+ },
+ "94700007": {
+  "adresse": "99 AVENUE DU GL LECLERC",
+  "ville": "Maisons-Alfort",
+  "cp": "94700",
+  "latitude": 48.80694774210001,
+  "longitude": 2.43827166369,
+  "autoroute": false
+ },
+ "94700008": {
+  "adresse": "135 AV DU GENERAL LECLERC",
+  "ville": "Maisons-Alfort",
+  "cp": "94700",
+  "latitude": 48.80623,
+  "longitude": 2.43809,
+  "autoroute": false
+ },
+ "94800007": {
+  "adresse": "117 BLD MAXIME GORKI",
+  "ville": "Villejuif",
+  "cp": "94800",
+  "latitude": 48.793,
+  "longitude": 2.37,
+  "autoroute": false
+ },
+ "94800008": {
+  "adresse": "60 AV DE STALINGRAD",
+  "ville": "Villejuif",
+  "cp": "94800",
+  "latitude": 48.785,
+  "longitude": 2.367,
+  "autoroute": false
+ }
+}

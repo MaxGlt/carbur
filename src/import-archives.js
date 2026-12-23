@@ -1,0 +1,77 @@
+// Import des 12 derniers mois d'archives. À lancer une fois, puis après chaque
+// changement de code postal, de rayon ou de carburant.
+import { HEURE_RELEVE, joursEntreDates, lireArchive, prixALInstant } from './lib/archives.js';
+import { assurerCoordonnees, lireConfig, RACINE } from './lib/config.js';
+import { decalerJour, heureParis } from './lib/dates.js';
+import { AGE_MAX_JOURS, filtrerReleves } from './lib/filtre.js';
+import { telecharger, URL_ARCHIVES } from './lib/source.js';
+import {
+  ecrireDonnees, enregistrerJour, lireDonnees, supprimerAutresMois, ZoneDifferente,
+} from './lib/stockage.js';
+import { lireXmlDuZip } from './lib/zip.js';
+
+const DOSSIER = new URL('data/', RACINE);
+
+try {
+  const config = await assurerCoordonnees(await lireConfig());
+
+  let existantes = { stations: {}, jours: {} };
+  let nouvelleZone = false;
+  try {
+    existantes = await lireDonnees(DOSSIER, config);
+  } catch (e) {
+    if (!(e instanceof ZoneDifferente)) throw e;
+    nouvelleZone = true;
+    console.log('La zone ou le carburant a changé : l’historique est reconstruit.');
+  }
+
+  const hier = decalerJour(heureParis(new Date()).slice(0, 10), -1);
+  const premier = decalerJour(hier, -364);
+  const anneeDebut = Number(decalerJour(premier, -AGE_MAX_JOURS).slice(0, 4));
+
+  const stations = new Map();
+  for (let annee = anneeDebut; annee <= Number(hier.slice(0, 4)); annee++) {
+    console.log(`Archive ${annee} : téléchargement…`);
+    const zip = await telecharger(`${URL_ARCHIVES}${annee}`, async (r) => Buffer.from(await r.arrayBuffer()), {
+      limiteMs: 300_000,
+    });
+    for await (const s of lireArchive(lireXmlDuZip(zip), config)) {
+      const connue = stations.get(s.station.id);
+      stations.set(s.station.id, {
+        station: s.station,
+        prix: [...(connue?.prix ?? []), ...s.prix],
+        ruptures: [...(connue?.ruptures ?? []), ...s.ruptures],
+      });
+    }
+  }
+
+  const importees = { stations: {}, jours: {} };
+  for (const jour of joursEntreDates(premier, hier)) {
+    if (existantes.jours[jour]) continue; // les vrais relevés priment sur la reconstitution
+    const instant = `${jour}T${HEURE_RELEVE}`;
+    const bruts = [];
+    for (const s of stations.values()) {
+      const p = prixALInstant(s, instant);
+      if (p) bruts.push({ station: s.station, ...p });
+    }
+    const valides = filtrerReleves(bruts, config.carburant, instant);
+    if (valides.length) enregistrerJour(importees, jour, valides);
+  }
+  const nombre = Object.keys(importees.jours).length;
+  if (!nombre && !Object.keys(existantes.jours).length) {
+    throw new Error('Aucun prix exploitable dans les archives : données inchangées.');
+  }
+
+  const donnees = {
+    stations: { ...importees.stations, ...existantes.stations },
+    jours: { ...importees.jours, ...existantes.jours },
+  };
+  await ecrireDonnees(DOSSIER, config, donnees);
+  if (nouvelleZone) {
+    await supprimerAutresMois(DOSSIER, Object.keys(donnees.jours).map((j) => j.slice(0, 7)));
+  }
+  console.log(`${nombre} jours importés, ${Object.keys(donnees.stations).length} stations connues.`);
+} catch (e) {
+  console.error(`Échec de l'import : ${e.message}`);
+  process.exitCode = 1;
+}
