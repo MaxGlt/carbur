@@ -33,7 +33,9 @@ function afficherVerdict({ verdict, moyenne, releves }) {
   const phrases = {
     plein: () => `Le prix moyen est parmi les 25 % les plus bas des 30 derniers jours (jusqu’à ${prix(seuilBas)}).`,
     attends: () => `Le prix moyen est parmi les 25 % les plus hauts des 30 derniers jours (à partir de ${prix(seuilHaut)}).`,
-    normal: () => `Le prix moyen est dans la fourchette habituelle des 30 derniers jours : ${nombre(seuilBas, 3)} à ${prix(seuilHaut)}.`,
+    normal: () => verdict.negligeable
+      ? 'Le prix moyen est à moins d’un centime du niveau médian des 30 derniers jours : la différence est négligeable.'
+      : `Le prix moyen est dans la fourchette habituelle des 30 derniers jours : ${nombre(seuilBas, 3)} à ${prix(seuilHaut)}.`,
     insuffisant: () => `Il faut au moins 14 jours de prix pour comparer ; il y en a ${joursCompares}.`,
   };
   $('verdict-detail').textContent = phrases[verdict.code]();
@@ -161,7 +163,8 @@ function creerCourbe({ jour }) {
     const valeurs = points.map((p) => p.moyenne);
     const [min, max] = [Math.min(...valeurs), Math.max(...valeurs)];
     $('courbe-resume').textContent =
-      `Du ${jourLong(points[0].date)} au ${jourLong(jour)} : minimum ${prix(min)}, maximum ${prix(max)}. L’axe ne part pas de zéro.`;
+      `Du ${jourLong(points[0].date)} au ${jourLong(jour)} : minimum ${prix(min)}, maximum ${prix(max)}. L’axe ne part pas de zéro.${
+        periode === 30 && verdict.seuilBas ? ' Les seuils du verdict sont calculés à stations comparables.' : ''}`;
     $('valeurs').replaceChildren(...points.toReversed().map((p) =>
       el('tr', {}, el('td', {}, jourLong(p.date)), el('td', { class: 'nombre' }, nombre(p.moyenne, 3)),
         el('td', { class: 'nombre' }, String(p.stations)))));

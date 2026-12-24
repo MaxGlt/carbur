@@ -1,9 +1,12 @@
 import { decalerJour } from './dates.js';
 import { CARBURANTS } from './filtre.js';
 import { serieMoyenne } from './stockage.js';
-import { calculerVerdict } from './verdict.js';
+import { calculerVerdict, serieComparable } from './verdict.js';
 
 const arrondir = (n) => Number(n.toFixed(4));
+
+const relevesDe = (jours, carburant) =>
+  Object.fromEntries(Object.entries(jours).filter(([, j]) => j[carburant]).map(([date, j]) => [date, j[carburant]]));
 
 /** Prépare tout ce que le site affiche, pour chaque carburant vendu le dernier jour. */
 export function synthetiser(config, { stations, jours }) {
@@ -16,7 +19,7 @@ export function synthetiser(config, { stations, jours }) {
     const serie = serieMoyenne(jours, carburant);
     carburants[carburant] = {
       moyenne: arrondir(serie.at(-1).moyenne),
-      verdict: calculerVerdict(serie),
+      verdict: calculerVerdict(serieComparable(relevesDe(jours, carburant))),
       releves: Object.entries(jours[jour][carburant]).map(([id, releve]) => ({ id, ...releve })),
       serie: serie.filter((p) => p.date > debut).map((p) => ({ ...p, moyenne: arrondir(p.moyenne) })),
     };

@@ -60,14 +60,14 @@ Modifie `config.json` :
 - `data/AAAA-MM.json` contient un relevé par station, par carburant et par jour ; `data/stations.json` contient les adresses.
 - Un prix est écarté s'il a plus de 7 jours, s'il est hors bornes (0,80 à 4 €/L ; 0,30 à 2,50 €/L pour E85 et GPLc), ou s'il s'éloigne de plus de 30 % de la médiane locale (à partir de 5 stations).
 - Les six carburants sont suivis séparément, chacun avec sa moyenne et son verdict.
-- Le verdict compare la moyenne du jour aux quartiles des 30 jours précédents. Il faut au moins 14 jours de données.
+- Le verdict compare le prix du jour aux quartiles des 30 jours précédents, à stations comparables : le niveau propre à chaque station est neutralisé, pour qu'une station qui apparaît ou disparaît ne crée pas de fausse variation. À moins d'un centime de la médiane, le verdict est toujours « Prix normal ». Il faut au moins 14 jours de données.
 - Les archives sont relues comme si la collecte avait eu lieu chaque jour à 7 h, heure de Paris.
 - Si la source ne répond pas, la collecte réessaie 4 fois puis échoue, sans toucher aux données ni au site.
 
 ### Limites
 
 - Le verdict est une comparaison avec le passé, pas une prévision.
-- La moyenne porte sur les stations ayant mis à jour leur prix depuis moins de 7 jours. Cette liste change un peu chaque jour, ce qui peut déplacer la moyenne d'environ un centime sans vraie variation des prix.
+- Le prix moyen affiché et la courbe portent sur les stations ayant mis à jour leur prix depuis moins de 7 jours. Cette liste change un peu chaque jour, ce qui peut les déplacer d'environ un centime sans vraie variation. Le verdict, lui, en tient compte.
 - La source ne donne pas le nom des enseignes.
 - Les distances sont à vol d'oiseau, depuis le centre du code postal ou, si le visiteur l'accepte, depuis sa position. Celle-ci reste dans son navigateur : elle n'est ni envoyée ni enregistrée. Les stations suivies et le verdict restent ceux de la zone configurée.
 - Les dates du flux instantané portent un décalage `+00:00` erroné : elles sont à l'heure de Paris, et lues ainsi.

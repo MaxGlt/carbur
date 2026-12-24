@@ -3,7 +3,7 @@ import { test } from 'node:test';
 import { decalerJour, heureParis, joursEntre, lireHeureSource } from '../src/lib/dates.js';
 import { filtrerReleves, filtrerTous } from '../src/lib/filtre.js';
 import { distanceKm, situerStations } from '../site/js/geo.js';
-import { calculerVerdict, quantile } from '../src/lib/verdict.js';
+import { calculerVerdict, quantile, serieComparable } from '../src/lib/verdict.js';
 import { validerConfig } from '../src/lib/config.js';
 
 const MAINTENANT = '2026-12-23T07:00:00';
@@ -95,6 +95,38 @@ test('verdict : les jours plus vieux que 30 jours ne comptent pas', () => {
 test('verdict : prix parfaitement stables', () => {
   assert.equal(calculerVerdict(serie(Array(30).fill(1.9), 1.9)).code, 'normal');
   assert.equal(calculerVerdict(serie(Array(30).fill(1.9), 1.85)).code, 'plein');
+});
+
+test('verdict : à moins d’un centime de la médiane, le prix est normal', () => {
+  const plat = Array.from({ length: 30 }, (_, i) => 1.9 + (i % 5) / 1000); // médiane 1,902
+  const verdict = calculerVerdict(serie(plat, 1.911));
+  assert.equal(verdict.code, 'normal');
+  assert.equal(verdict.negligeable, true);
+  assert.equal(calculerVerdict(serie(plat, 1.912)).code, 'attends');
+  assert.equal(calculerVerdict(serie(plat, 1.892)).code, 'plein');
+});
+
+/** Jours de relevés jusqu'au 23 décembre : prix(i) rend { station: prix } pour le i-ème jour. */
+const relevesSur = (n, prix) => Object.fromEntries(Array.from({ length: n }, (_, i) => [
+  decalerJour('2026-12-23', i - n + 1),
+  Object.fromEntries(Object.entries(prix(i)).map(([id, p]) => [id, { prix: p }])),
+]));
+
+test('stations comparables : le retour d’une station chère ne crée pas de hausse', () => {
+  const s = serieComparable(relevesSur(20, (i) => ({ a: 1.8, b: 1.85, ...(i % 4 === 3 && { chere: 2.3 }) })));
+  assert.equal(new Set(s.map((p) => p.moyenne)).size, 1);
+  assert.equal(s.at(-1).moyenne, 1.98333); // calée sur la moyenne réelle du dernier jour
+  assert.equal(calculerVerdict(s).code, 'normal');
+});
+
+test('stations comparables : une hausse vue au retour d’une station absente est bien comptée', () => {
+  const s = serieComparable(relevesSur(20, (i) => (i < 5 || i > 14 ? { a: 1.8 + (i > 14) / 10, b: 1.9 + (i > 14) / 10 } : { c: 2 })));
+  assert.ok(Math.abs(s.at(-1).moyenne - s[0].moyenne - 0.1) < 1e-4);
+});
+
+test('stations comparables : fenêtre de 30 jours avant le dernier relevé', () => {
+  assert.equal(serieComparable(relevesSur(60, () => ({ a: 1.8 }))).length, 31);
+  assert.deepEqual(serieComparable({}), []);
 });
 
 test('configuration : valeurs invalides signalées', () => {
