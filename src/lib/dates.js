@@ -23,9 +23,4 @@ export function lireHeureSource(texte) {
 export const joursEntre = (debut, fin) =>
   (Date.parse(`${fin}Z`) - Date.parse(`${debut}Z`)) / 86_400_000;
 
-/** Décale un jour « AAAA-MM-JJ » de n jours. */
-export function decalerJour(jour, n) {
-  const d = new Date(`${jour}T00:00:00Z`);
-  d.setUTCDate(d.getUTCDate() + n);
-  return d.toISOString().slice(0, 10);
-}
+export { decalerJour } from '../../site/js/verdict.js';

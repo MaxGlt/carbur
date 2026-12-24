@@ -1,6 +1,6 @@
 # Prix du plein
 
-Site statique qui suit le prix des carburants autour de chez toi et situe le prix du jour par rapport aux 30 derniers jours. GitHub Actions le met à jour chaque matin et le publie sur GitHub Pages.
+Site statique qui suit le prix des carburants en Île-de-France et situe le prix du jour, autour du visiteur, par rapport aux 30 derniers jours. GitHub Actions le met à jour chaque matin et le publie sur GitHub Pages.
 
 ## Installation et lancement local
 
@@ -45,21 +45,24 @@ Modifie `config.json` :
 
 | Clé | Signification |
 |---|---|
-| `codePostal` | 5 chiffres, entre guillemets |
-| `rayonKm` | Rayon de recherche |
+| `departements` | Départements suivis, entre guillemets |
+| `region` | Nom de cette zone, affiché sur le site |
+| `codePostal` | Point de départ par défaut : 5 chiffres, entre guillemets, dans un département suivi |
+| `rayonKm` | Rayon affiché par défaut (le visiteur peut en changer) |
 | `carburant` | Carburant affiché par défaut (le visiteur peut en changer) : `Gazole`, `SP95`, `SP98`, `E10`, `E85` ou `GPLc` |
 | `volumePleinL` | Volume d'un plein |
 | `consommationL100` | Consommation aux 100 km |
 
 `coordonnees` est rempli automatiquement et recalculé si le code postal change.
 
-**Après un changement de code postal ou de rayon**, l'ancien historique n'est plus comparable. Lance le workflow à la main en cochant **Importer 12 mois d'archives**, ou `npm run import` en local. D'ici là, la construction échoue volontairement et le site en ligne ne bouge pas.
+**Après un changement de `departements`**, l'historique est incomplet. Les autres réglages n'ont pas besoin d'import. Lance le workflow à la main en cochant **Importer 12 mois d'archives**, ou `npm run import` en local. D'ici là, la construction échoue volontairement et le site en ligne ne bouge pas.
 
 ## Fonctionnement
 
-- `data/AAAA-MM.json` contient un relevé par station, par carburant et par jour ; `data/stations.json` contient les adresses.
-- Un prix est écarté s'il a plus de 7 jours, s'il est hors bornes (0,80 à 4 €/L ; 0,30 à 2,50 €/L pour E85 et GPLc), ou s'il s'éloigne de plus de 30 % de la médiane locale (à partir de 5 stations).
-- Les six carburants sont suivis séparément, chacun avec sa moyenne et son verdict.
+- `data/AAAA-MM.json` contient un relevé par station, par carburant et par jour ; `data/stations.json` contient les adresses, et `data/actuel.json` la date de mise à jour des derniers prix.
+- Un prix est écarté s'il a plus de 7 jours, s'il est hors bornes (0,80 à 4 €/L ; 0,30 à 2,50 €/L pour E85 et GPLc), ou s'il s'éloigne de plus de 30 % de la médiane des stations situées à moins de 10 km (à partir de 5 stations).
+- Moyenne, courbe et verdict sont calculés dans le navigateur, avec les stations situées dans le rayon choisi.
+- Les six carburants sont suivis séparément.
 - Le verdict compare le prix du jour aux quartiles des 30 jours précédents, à stations comparables : le niveau propre à chaque station est neutralisé, pour qu'une station qui apparaît ou disparaît ne crée pas de fausse variation. À moins d'un centime de la médiane, le verdict est toujours « Prix normal ». Il faut au moins 14 jours de données.
 - Les archives sont relues comme si la collecte avait eu lieu chaque jour à 7 h, heure de Paris.
 - Si la source ne répond pas, la collecte réessaie 4 fois puis échoue, sans toucher aux données ni au site.
@@ -69,7 +72,7 @@ Modifie `config.json` :
 - Le verdict est une comparaison avec le passé, pas une prévision.
 - Le prix moyen affiché et la courbe portent sur les stations ayant mis à jour leur prix depuis moins de 7 jours. Cette liste change un peu chaque jour, ce qui peut les déplacer d'environ un centime sans vraie variation. Le verdict, lui, en tient compte.
 - La source ne donne pas le nom des enseignes.
-- Les distances sont à vol d'oiseau, depuis le centre du code postal ou, si le visiteur l'accepte, depuis sa position. Celle-ci reste dans son navigateur : elle n'est ni envoyée ni enregistrée. Les stations suivies et le verdict restent ceux de la zone configurée.
+- Les distances sont à vol d'oiseau, depuis le centre du code postal ou, si le visiteur l'accepte, depuis sa position. Celle-ci reste dans son navigateur : elle n'est ni envoyée ni enregistrée. Elle sert aussi à choisir les stations comparées.
 - Les dates du flux instantané portent un décalage `+00:00` erroné : elles sont à l'heure de Paris, et lues ainsi.
 
 ### Si les mises à jour s'arrêtent

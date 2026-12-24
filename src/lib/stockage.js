@@ -28,8 +28,8 @@ async function lireJson(url, defaut) {
   }
 }
 
-/** Les relevés ne sont comparables que pour une même zone. */
-export const zoneDe = ({ codePostal, rayonKm }) => ({ codePostal, rayonKm });
+/** L'historique n'est complet que pour les départements suivis lors de son import. */
+export const zoneDe = ({ departements }) => ({ departements });
 
 export class ZoneDifferente extends Error {
   constructor(zone) {
@@ -40,7 +40,12 @@ export class ZoneDifferente extends Error {
   }
 }
 
-/** Lit tout l'historique : { stations, jours: { date: { carburant: { idStation: { prix, maj } } } } }. */
+/**
+ * Lit tout l'historique :
+ * - jours : { date: { carburant: { idStation: prix } } }
+ * - stations : { idStation: fiche }
+ * - actuel : { jour, majs: { carburant: { idStation: date de mise à jour } } }, pour le dernier jour
+ */
 export async function lireDonnees(dossier, config) {
   const attendue = JSON.stringify(zoneDe(config));
   const jours = {};
@@ -50,17 +55,22 @@ export async function lireDonnees(dossier, config) {
     if (JSON.stringify(mois.zone) !== attendue) throw new ZoneDifferente(mois.zone);
     Object.assign(jours, mois.jours);
   }
-  return { stations: await lireJson(new URL('stations.json', dossier), {}), jours };
+  return {
+    jours,
+    stations: await lireJson(new URL('stations.json', dossier), {}),
+    actuel: await lireJson(new URL('actuel.json', dossier), null),
+  };
 }
 
 /** Écrit les mois demandés (tous par défaut) et les fiches des stations. */
-export async function ecrireDonnees(dossier, config, { stations, jours }, moisModifies) {
+export async function ecrireDonnees(dossier, config, { stations, jours, actuel }, moisModifies) {
   await mkdir(dossier, { recursive: true });
   const parMois = {};
   for (const [jour, releves] of Object.entries(jours)) {
     (parMois[jour.slice(0, 7)] ??= {})[jour] = releves;
   }
   await ecrireJson(new URL('stations.json', dossier), trier(stations));
+  await ecrireJson(new URL('actuel.json', dossier), actuel);
   for (const mois of moisModifies ?? Object.keys(parMois)) {
     await ecrireJson(new URL(`${mois}.json`, dossier), null, formaterMois(zoneDe(config), trier(parMois[mois])));
   }
@@ -76,20 +86,12 @@ export async function supprimerAutresMois(dossier, moisGardes) {
 /** Range les relevés d'un jour. Une nouvelle collecte remplace celle du même jour. */
 export function enregistrerJour(donnees, jour, releves) {
   const parCarburant = {};
+  const majs = {};
   for (const { carburant, station, prix, maj } of releves) {
-    (parCarburant[carburant] ??= {})[station.id] = { prix, maj };
+    (parCarburant[carburant] ??= {})[station.id] = prix;
+    (majs[carburant] ??= {})[station.id] = maj;
   }
   donnees.jours[jour] = parCarburant;
+  if (!donnees.actuel || jour >= donnees.actuel.jour) donnees.actuel = { jour, majs };
   for (const { station: { id, ...fiche } } of releves) donnees.stations[id] = fiche;
-}
-
-/** Prix moyen d'un carburant par jour, trié par date. */
-export function serieMoyenne(jours, carburant) {
-  return Object.keys(jours)
-    .sort()
-    .filter((date) => jours[date][carburant])
-    .map((date) => {
-      const prix = Object.values(jours[date][carburant]).map((r) => r.prix);
-      return { date, moyenne: prix.reduce((s, p) => s + p, 0) / prix.length, stations: prix.length };
-    });
 }

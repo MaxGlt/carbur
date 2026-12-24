@@ -8,10 +8,7 @@ const chemin = (relatif) => new URL(relatif, RACINE);
 
 try {
   const config = await lireConfig();
-  const donnees = synthetiser(config, await lireDonnees(chemin('data/'), config));
-
-  const resume = Object.entries(donnees.carburants)
-    .map(([c, d]) => `${c} ${d.verdict.libelle} (${d.releves.length} stations)`).join(', ');
+  const { resume, historiques } = synthetiser(config, await lireDonnees(chemin('data/'), config));
 
   await rm(chemin('dist/'), { recursive: true, force: true });
   await cp(chemin('site/'), chemin('dist/'), { recursive: true });
@@ -25,8 +22,12 @@ try {
   ]) {
     await cp(chemin(`node_modules/${source}`), chemin(`dist/vendor/${cible}`));
   }
-  await writeFile(chemin('dist/data.json'), JSON.stringify(donnees));
-  console.log(`Site construit dans dist/ (${donnees.jour}) : ${resume}.`);
+  await writeFile(chemin('dist/data.json'), JSON.stringify(resume));
+  await mkdir(chemin('dist/prix/'));
+  for (const [carburant, historique] of Object.entries(historiques)) {
+    await writeFile(chemin(`dist/prix/${carburant}.json`), JSON.stringify(historique));
+  }
+  console.log(`Site construit dans dist/ : ${resume.jour}, ${Object.keys(resume.stations).length} stations, ${resume.carburants.join(', ')}.`);
 } catch (e) {
   console.error(`Échec de la construction : ${e.message}`);
   process.exitCode = 1;

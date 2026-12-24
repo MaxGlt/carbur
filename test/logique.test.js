@@ -2,12 +2,13 @@ import assert from 'node:assert/strict';
 import { test } from 'node:test';
 import { decalerJour, heureParis, joursEntre, lireHeureSource } from '../src/lib/dates.js';
 import { filtrerReleves, filtrerTous } from '../src/lib/filtre.js';
-import { distanceKm, situerStations } from '../site/js/geo.js';
-import { calculerVerdict, quantile, serieComparable } from '../src/lib/verdict.js';
+import { distanceKm } from '../site/js/geo.js';
+import { calculerVerdict, quantile, serieComparable, serieMoyenne } from '../site/js/verdict.js';
+import { analyserZone } from '../site/js/zone.js';
 import { validerConfig } from '../src/lib/config.js';
 
 const MAINTENANT = '2026-12-23T07:00:00';
-const releve = (prix, maj = '2026-12-22T08:00:00') => ({ prix, maj });
+const releve = (prix, maj = '2026-12-22T08:00:00', latitude = 48.8) => ({ prix, maj, station: { latitude, longitude: 2.3 } });
 const prixGardes = (releves, carburant = 'E10') => filtrerReleves(releves, carburant, MAINTENANT).map((r) => r.prix);
 
 test('distance : Paris-Lyon, et zéro sur place', () => {
@@ -16,16 +17,31 @@ test('distance : Paris-Lyon, et zéro sur place', () => {
   assert.equal(distanceKm(paris, paris), 0);
 });
 
-test('position : distances recalculées, tri par prix puis distance, sans modifier l’original', () => {
-  const stations = [
-    { id: 'loin', prix: 1.9, latitude: 48.9, longitude: 2.3, distanceKm: 0 },
-    { id: 'pres', prix: 1.9, latitude: 48.81, longitude: 2.3, distanceKm: 9 },
-    { id: 'cher', prix: 2, latitude: 48.8, longitude: 2.3, distanceKm: 9 },
-  ];
-  const situees = situerStations(stations, { latitude: 48.8, longitude: 2.3 });
-  assert.deepEqual(situees.map((s) => s.id), ['pres', 'loin', 'cher']);
-  assert.equal(situees[2].distanceKm, 0);
-  assert.equal(stations[0].distanceKm, 0);
+const historique = {
+  dates: ['2026-12-22', '2026-12-23'],
+  maj: { pres: '2026-12-23T06:00:00', loin: '2026-12-22T06:00:00' },
+  prix: { pres: [1900, 1950], loin: [1800, 1800], parti: [1850, 0] },
+};
+const fiches = {
+  pres: { latitude: 48.81, longitude: 2.3 }, loin: { latitude: 48.9, longitude: 2.3 }, parti: { latitude: 48.8, longitude: 2.3 },
+};
+const zone = (rayonKm, depart = { latitude: 48.8, longitude: 2.3 }) =>
+  analyserZone({ fiches, historique, jour: '2026-12-23', depart, rayonKm });
+
+test('zone : seules les stations du rayon comptent', () => {
+  const vue = zone(5);
+  assert.deepEqual(vue.stations.map((s) => s.id), ['pres']);
+  assert.deepEqual(vue.serie, [
+    { date: '2026-12-22', moyenne: 1.875, stations: 2 }, { date: '2026-12-23', moyenne: 1.95, stations: 1 },
+  ]);
+  assert.equal(vue.verdict.code, 'insuffisant');
+  assert.equal(vue.stations[0].maj, '2026-12-23T06:00:00');
+});
+
+test('zone : tout suivre, ou ne rien trouver', () => {
+  assert.deepEqual(zone(Infinity).stations.map((s) => s.id), ['loin', 'pres']); // de la moins chère à la plus chère
+  assert.equal(zone(5, { latitude: 45.7, longitude: 4.8 }), null);
+  assert.equal(zone(0.5), null); // la seule station proche n'a plus de prix récent
 });
 
 test('dates : le faux décalage +00:00 de la source est ignoré', () => {
@@ -57,6 +73,12 @@ test('filtrage : écart à la médiane, seulement à partir de 5 stations', () =
   assert.deepEqual(prixGardes([releve(1.9), releve(2.9)]), [1.9, 2.9]);
 });
 
+test('filtrage : la médiane est locale, pas régionale', () => {
+  const paris = Array(5).fill(releve(1.16));
+  const loin = Array(20).fill(releve(0.85, undefined, 48.3));
+  assert.equal(prixGardes([...paris, ...loin], 'E85').length, 25);
+});
+
 test('filtrage : chaque carburant est comparé à sa propre médiane', () => {
   const releves = [
     ...Array(6).fill({ ...releve(1.9), carburant: 'E10' }), ...Array(6).fill({ ...releve(0.8), carburant: 'E85' }),
@@ -70,6 +92,12 @@ const serie = (passe, jour) => [
   { date: '2026-12-23', moyenne: jour },
 ];
 const montee = Array.from({ length: 30 }, (_, i) => 1.8 + i / 100); // 1,80 à 2,09
+
+test('série : moyenne par jour, triée', () => {
+  assert.deepEqual(serieMoyenne({ '2026-01-02': { a: 2 }, '2026-01-01': { a: 1, b: 2 } }), [
+    { date: '2026-01-01', moyenne: 1.5, stations: 2 }, { date: '2026-01-02', moyenne: 2, stations: 1 },
+  ]);
+});
 
 test('verdict : bas, haut, normal et seuils inclus', () => {
   assert.equal(calculerVerdict(serie(montee, 1.81)).libelle, 'Fais le plein');
@@ -109,7 +137,7 @@ test('verdict : à moins d’un centime de la médiane, le prix est normal', () 
 /** Jours de relevés jusqu'au 23 décembre : prix(i) rend { station: prix } pour le i-ème jour. */
 const relevesSur = (n, prix) => Object.fromEntries(Array.from({ length: n }, (_, i) => [
   decalerJour('2026-12-23', i - n + 1),
-  Object.fromEntries(Object.entries(prix(i)).map(([id, p]) => [id, { prix: p }])),
+  prix(i),
 ]));
 
 test('stations comparables : le retour d’une station chère ne crée pas de hausse', () => {
@@ -130,8 +158,10 @@ test('stations comparables : fenêtre de 30 jours avant le dernier relevé', () 
 });
 
 test('configuration : valeurs invalides signalées', () => {
-  const bonne = { codePostal: '75001', rayonKm: 10, carburant: 'E10', volumePleinL: 45, consommationL100: 6.5 };
+  const bonne = { codePostal: '75001', rayonKm: 10, carburant: 'E10', volumePleinL: 45, consommationL100: 6.5, departements: ['75', '92'], region: 'Paris' };
   assert.equal(validerConfig(bonne), bonne);
   assert.throws(() => validerConfig({ ...bonne, carburant: 'Diesel', rayonKm: '10' }), /rayonKm|carburant/);
   assert.throws(() => validerConfig({ ...bonne, codePostal: 1000 }), /codePostal/);
+  assert.throws(() => validerConfig({ ...bonne, codePostal: '69001' }), /départements suivis/);
+  assert.throws(() => validerConfig({ ...bonne, departements: [75] }), /departements/);
 });

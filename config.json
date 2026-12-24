@@ -1,6 +1,17 @@
 {
  "codePostal": "75001",
  "rayonKm": 10,
+ "departements": [
+  "75",
+  "77",
+  "78",
+  "91",
+  "92",
+  "93",
+  "94",
+  "95"
+ ],
+ "region": "l’Île-de-France",
  "carburant": "E10",
  "volumePleinL": 45,
  "consommationL100": 6.5,

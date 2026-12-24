@@ -1,6 +1,6 @@
 // Import des 12 derniers mois d'archives. À lancer une fois, puis après chaque
-// changement de code postal ou de rayon.
-import { HEURE_RELEVE, joursEntreDates, lireArchive, prixALInstant } from './lib/archives.js';
+// changement des départements suivis.
+import { HEURE_RELEVE, joursEntreDates, lireArchive, prixALInstant, regrouper } from './lib/archives.js';
 import { assurerCoordonnees, lireConfig, RACINE } from './lib/config.js';
 import { decalerJour, heureParis } from './lib/dates.js';
 import { AGE_MAX_JOURS, filtrerTous } from './lib/filtre.js';
@@ -15,7 +15,7 @@ const DOSSIER = new URL('data/', RACINE);
 try {
   const config = await assurerCoordonnees(await lireConfig());
 
-  let existantes = { stations: {}, jours: {} };
+  let existantes = { stations: {}, jours: {}, actuel: null };
   let nouvelleZone = false;
   try {
     existantes = await lireDonnees(DOSSIER, config);
@@ -44,16 +44,17 @@ try {
     }
   }
 
-  const importees = { stations: {}, jours: {} };
+  const historiques = [...stations.values()].map(({ station, carburants }) => ({
+    station, carburants: Object.entries(regrouper(carburants)),
+  }));
+  const importees = { stations: {}, jours: {}, actuel: null };
   for (const jour of joursEntreDates(premier, hier)) {
     if (existantes.jours[jour]) continue; // les vrais relevés priment sur la reconstitution
     const instant = `${jour}T${HEURE_RELEVE}`;
     const bruts = [];
-    for (const { station, carburants } of stations.values()) {
-      for (const [carburant, historique] of Object.entries(Object.groupBy(carburants, (c) => c.carburant))) {
-        const p = prixALInstant({
-          prix: historique.flatMap((h) => h.prix), ruptures: historique.flatMap((h) => h.ruptures),
-        }, instant);
+    for (const { station, carburants } of historiques) {
+      for (const [carburant, historique] of carburants) {
+        const p = prixALInstant(historique, instant);
         if (p) bruts.push({ carburant, station, prix: p.prix, maj: p.maj });
       }
     }
@@ -68,6 +69,7 @@ try {
   const donnees = {
     stations: { ...importees.stations, ...existantes.stations },
     jours: { ...importees.jours, ...existantes.jours },
+    actuel: [importees.actuel, existantes.actuel].filter(Boolean).sort((a, b) => (a.jour < b.jour ? 1 : -1))[0],
   };
   await ecrireDonnees(DOSSIER, config, donnees);
   if (nouvelleZone) {

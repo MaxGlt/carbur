@@ -8,7 +8,7 @@ on:
   workflow_dispatch:
     inputs:
       importer:
-        description: "Importer 12 mois d'archives (après un changement de zone)"
+        description: "Importer 12 mois d'archives (après un changement de départements)"
         type: boolean
         default: false
 

@@ -22,6 +22,7 @@
     </div>
     <div class="reglages">
       <label>Carburant<select id="carburant" disabled></select></label>
+      <label>Rayon<select id="rayon" disabled></select></label>
       <button id="theme" type="button">Mode sombre</button>
     </div>
   </header>
@@ -46,11 +47,12 @@
         </dl>
       </section>
 
-      <section class="position" aria-label="Point de départ des distances">
+      <section class="position" aria-label="Point de départ">
         <button id="position" type="button">Utiliser ma position</button>
         <p id="position-etat" class="discret" role="status"></p>
       </section>
 
+      <div id="resultats">
       <div class="colonnes">
         <section class="carte" aria-labelledby="carte-titre">
           <h2 id="carte-titre">Carte</h2>
@@ -111,6 +113,7 @@
         <output id="resultat" for="reference cible volume conso detour"></output>
         <p id="detour-aide" class="discret"></p>
       </section>
+      </div>
     </div>
   </main>
 

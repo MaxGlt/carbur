@@ -1,32 +1,34 @@
 import { decalerJour } from './dates.js';
 import { CARBURANTS } from './filtre.js';
-import { serieMoyenne } from './stockage.js';
-import { calculerVerdict, serieComparable } from './verdict.js';
 
-const arrondir = (n) => Number(n.toFixed(4));
-
-const relevesDe = (jours, carburant) =>
-  Object.fromEntries(Object.entries(jours).filter(([, j]) => j[carburant]).map(([date, j]) => [date, j[carburant]]));
-
-/** Prépare tout ce que le site affiche, pour chaque carburant vendu le dernier jour. */
-export function synthetiser(config, { stations, jours }) {
+/**
+ * Prépare les fichiers du site : un résumé commun, et un historique d'un an par carburant.
+ * Le site y choisit les stations proches du visiteur, puis calcule moyenne et verdict.
+ */
+export function synthetiser(config, { stations, jours, actuel }) {
   const jour = Object.keys(jours).sort().at(-1);
   if (!jour) throw new Error('Aucune donnée : lance « npm run import » ou « npm run collecte ».');
   const debut = decalerJour(jour, -365);
+  const dates = Object.keys(jours).filter((d) => d > debut).sort();
 
-  const carburants = {};
+  const historiques = {};
   for (const carburant of CARBURANTS.filter((c) => jours[jour][c])) {
-    const serie = serieMoyenne(jours, carburant);
-    carburants[carburant] = {
-      moyenne: arrondir(serie.at(-1).moyenne),
-      verdict: calculerVerdict(serieComparable(relevesDe(jours, carburant))),
-      releves: Object.entries(jours[jour][carburant]).map(([id, releve]) => ({ id, ...releve })),
-      serie: serie.filter((p) => p.date > debut).map((p) => ({ ...p, moyenne: arrondir(p.moyenne) })),
+    const ids = new Set(dates.flatMap((d) => Object.keys(jours[d][carburant] ?? {})));
+    historiques[carburant] = {
+      dates,
+      maj: actuel.majs[carburant],
+      // Prix en millièmes d'euro, dans l'ordre des dates ; 0 : aucun prix ce jour-là.
+      prix: Object.fromEntries([...ids].map((id) => [
+        id, dates.map((d) => Math.round((jours[d][carburant]?.[id] ?? 0) * 1000)),
+      ])),
     };
   }
-  const utiles = new Set(Object.values(carburants).flatMap((c) => c.releves.map((r) => r.id)));
+  const utiles = new Set(Object.values(historiques).flatMap((h) => Object.keys(h.prix)));
   return {
-    config, jour, carburants,
-    stations: Object.fromEntries(Object.entries(stations).filter(([id]) => utiles.has(id))),
+    resume: {
+      config, jour, carburants: Object.keys(historiques),
+      stations: Object.fromEntries(Object.entries(stations).filter(([id]) => utiles.has(id))),
+    },
+    historiques,
   };
 }

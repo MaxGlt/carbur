@@ -6,17 +6,17 @@ import { Readable } from 'node:stream';
 import { after, before, test } from 'node:test';
 import { pathToFileURL } from 'node:url';
 import { crc32, deflateRawSync } from 'node:zlib';
-import { lireArchive, lireStation, prixALInstant } from '../src/lib/archives.js';
+import { lireArchive, lireStation, prixALInstant, regrouper } from '../src/lib/archives.js';
 import { choisirCommune, lireFlux, telecharger, urlFlux } from '../src/lib/source.js';
 import {
-  ecrireDonnees, enregistrerJour, lireDonnees, serieMoyenne, supprimerAutresMois, ZoneDifferente,
+  ecrireDonnees, enregistrerJour, lireDonnees, supprimerAutresMois, ZoneDifferente,
 } from '../src/lib/stockage.js';
 import { synthetiser } from '../src/lib/synthese.js';
 import { lireXmlDuZip } from '../src/lib/zip.js';
 
 const fixture = (nom) => readFile(new URL(`fixtures/${nom}`, import.meta.url));
 const config = {
-  codePostal: '75001', rayonKm: 10, carburant: 'E10', volumePleinL: 45, consommationL100: 6.5,
+  codePostal: '75001', departements: ['75', '92'], region: 'Paris', rayonKm: 10, carburant: 'E10', volumePleinL: 45, consommationL100: 6.5,
   coordonnees: { codePostal: '75001', latitude: 48.862351, longitude: 2.335987, commune: 'Paris 1er Arrondissement' },
 };
 let dossier;
@@ -35,7 +35,7 @@ test('flux : conversion des enregistrements réels', async () => {
     prix: 1.949, maj: '2026-12-22T10:34:08',
   });
   assert.throws(() => lireFlux({ error_code: 'x' }), /Format inattendu/);
-  assert.match(new URL(urlFlux(config)).searchParams.get('where'), /POINT\(2\.335987 48\.862351\)', 10km/);
+  assert.match(new URL(urlFlux(config)).searchParams.get('where'), /^startswith\(cp,"75"\) or startswith\(cp,"92"\)$/);
 });
 
 test('géocodage : arrondissement préféré à la ville entière', () => {
@@ -64,35 +64,23 @@ test('stockage : relancer le même jour ne crée pas de doublon', async () => {
   }
   const { jours, stations } = await lireDonnees(dossier, config);
   assert.deepEqual(Object.keys(jours), ['2026-12-22', '2026-12-23']);
-  assert.equal(jours['2026-12-23'].E10['75001003'].prix, 1.9);
+  assert.equal(jours['2026-12-23'].E10['75001003'], 1.9);
   assert.equal(Object.keys(stations).length, 2);
-  assert.deepEqual((await readdir(dossier)).sort(), ['2026-12.json', 'stations.json']);
+  assert.deepEqual((await readdir(dossier)).sort(), ['2026-12.json', 'actuel.json', 'stations.json']);
 
-  const s = synthetiser(config, { jours, stations });
-  assert.deepEqual(Object.keys(s.carburants), ['Gazole', 'E10']);
-  assert.equal(s.carburants.E10.verdict.code, 'insuffisant');
-  assert.equal(s.carburants.E10.releves.length, 2);
-  assert.equal(s.carburants.Gazole.releves.length, 1);
-  assert.equal(s.carburants.E10.serie.length, 2);
-  assert.equal(Object.keys(s.stations).length, 2);
+  const { resume, historiques } = synthetiser(config, await lireDonnees(dossier, config));
+  assert.deepEqual(resume.carburants, ['Gazole', 'E10']);
+  assert.equal(Object.keys(resume.stations).length, 2);
+  assert.deepEqual(historiques.E10.dates, ['2026-12-22', '2026-12-23']);
+  assert.deepEqual(historiques.E10.prix['75001003'], [2320, 1900]);
+  assert.equal(historiques.E10.maj['75001003'], '2026-12-01T19:31:45');
 });
 
 test('stockage : une autre zone est refusée, puis remplacée par l’import', async () => {
-  await assert.rejects(lireDonnees(dossier, { ...config, rayonKm: 5 }), ZoneDifferente);
-  await lireDonnees(dossier, { ...config, carburant: 'SP98' }); // simple choix d'affichage
+  await assert.rejects(lireDonnees(dossier, { ...config, departements: ['75'] }), ZoneDifferente);
+  await lireDonnees(dossier, { ...config, rayonKm: 5, carburant: 'SP98' }); // simples choix d'affichage
   await supprimerAutresMois(dossier, ['2025-01']);
-  assert.deepEqual(await readdir(dossier), ['stations.json']);
-});
-
-test('série : moyenne par jour, triée', () => {
-  const s = serieMoyenne({
-    '2026-01-02': { E10: { a: { prix: 2 } } },
-    '2026-01-01': { E10: { a: { prix: 1 }, b: { prix: 2 } }, Gazole: { a: { prix: 9 } } },
-    '2026-01-03': { Gazole: { a: { prix: 9 } } },
-  }, 'E10');
-  assert.deepEqual(s, [
-    { date: '2026-01-01', moyenne: 1.5, stations: 2 }, { date: '2026-01-02', moyenne: 2, stations: 1 },
-  ]);
+  assert.deepEqual((await readdir(dossier)).sort(), ['actuel.json', 'stations.json']);
 });
 
 const lire = async (morceaux) => {
@@ -114,7 +102,7 @@ test('archives : zone, carburant et accents, même coupées n’importe où', as
 
 test('archives : prix à un instant donné et ruptures', async () => {
   const [s] = await lire([await fixture('archive.xml')]);
-  const prixLe = (jour) => prixALInstant(s.carburants[1], `2026-01-${jour}T07:00:00`)?.prix ?? null;
+  const prixLe = (jour) => prixALInstant(regrouper(s.carburants).E10, `2026-01-${jour}T07:00:00`)?.prix ?? null;
   assert.equal(prixLe('01'), null);
   assert.equal(prixLe('04'), 1.7); // le nouveau prix n'arrive qu'à 9 h
   assert.equal(prixLe('05'), 1.75);

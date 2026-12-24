@@ -42,11 +42,11 @@ export function choisirCommune(features, codePostal) {
   return { latitude, longitude, commune: choix.properties.name };
 }
 
-export function urlFlux({ coordonnees: { latitude, longitude }, rayonKm }) {
+export function urlFlux({ departements }) {
   const prix = CARBURANTS.map((c) => c.toLowerCase()).flatMap((c) => [`${c}_prix`, `${c}_maj`]);
   const params = new URLSearchParams({
     select: ['id', 'cp', 'ville', 'adresse', 'pop', 'geom', ...prix].join(','),
-    where: `within_distance(geom, geom'POINT(${longitude} ${latitude})', ${rayonKm}km)`,
+    where: departements.map((d) => `startswith(cp,"${d}")`).join(' or '),
   });
   return `${URL_FLUX}?${params}`;
 }

@@ -1,6 +1,5 @@
 import { StringDecoder } from 'node:string_decoder';
 import { decalerJour, lireHeureSource } from './dates.js';
-import { distanceKm } from '../../site/js/geo.js';
 import { CARBURANTS } from './filtre.js';
 import { nettoyer } from './source.js';
 
@@ -19,14 +18,14 @@ const attributs = (balise) =>
 const contenu = (bloc, balise) =>
   nettoyer(decoderEntites(new RegExp(`<${balise}>([^<]*)</${balise}>`).exec(bloc)?.[1] ?? ''));
 
-/** Lit un bloc <pdv> : null si la station est hors zone ou sans coordonnées. */
-export function lireStation(bloc, { coordonnees, rayonKm }) {
+/** Lit un bloc <pdv> : null si la station est hors des départements suivis ou sans coordonnées. */
+export function lireStation(bloc, { departements }) {
   const a = attributs(/<pdv [^>]*>/.exec(bloc)?.[0] ?? '');
   // Coordonnées en degrés × 100 000.
   const latitude = Number(a.latitude) / 1e5;
   const longitude = Number(a.longitude) / 1e5;
   if (!a.id || !latitude || !a.longitude) return null;
-  if (distanceKm(coordonnees, { latitude, longitude }) > rayonKm) return null;
+  if (!departements.some((d) => a.cp?.startsWith(d))) return null;
 
   const balises = (nom) =>
     [...bloc.matchAll(new RegExp(`<${nom} [^>]*>`, 'g'))].map(([b]) => attributs(b));
@@ -66,12 +65,28 @@ export async function* lireArchive(flux, config) {
   if (!reste.includes('</pdv_liste>')) throw new Error('Archive XML incomplète');
 }
 
-/** Prix affiché par une station à un instant donné, ou null (aucun prix, rupture en cours). */
-export function prixALInstant({ prix, ruptures }, instant) {
-  let dernier = null;
-  for (const p of prix) {
-    if (p.maj <= instant && (!dernier || p.maj >= dernier.maj)) dernier = p;
+/** Réunit les relevés d'une station répartis sur plusieurs années : { carburant: { prix, ruptures } }. */
+export function regrouper(carburants) {
+  const groupes = {};
+  for (const { carburant, prix, ruptures } of carburants) {
+    const g = (groupes[carburant] ??= { prix: [], ruptures: [] });
+    g.prix.push(...prix);
+    g.ruptures.push(...ruptures);
   }
+  for (const g of Object.values(groupes)) g.prix.sort((a, b) => (a.maj < b.maj ? -1 : a.maj > b.maj ? 1 : 0));
+  return groupes;
+}
+
+/** Prix affiché à un instant donné, ou null (aucun prix, rupture en cours). `prix` est trié par date. */
+export function prixALInstant({ prix, ruptures }, instant) {
+  let bas = 0;
+  let haut = prix.length;
+  while (bas < haut) {
+    const milieu = (bas + haut) >> 1;
+    if (prix[milieu].maj <= instant) bas = milieu + 1;
+    else haut = milieu;
+  }
+  const dernier = prix[bas - 1];
   if (!dernier) return null;
   const enRupture = ruptures.some(
     (r) => r.debut <= instant && (!r.fin || r.fin > instant) && r.debut >= dernier.maj,

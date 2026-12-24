@@ -49,7 +49,7 @@
  },
  "75010002": {
   "adresse": "1 Boulevard de la Chapelle",
-  "ville": "Paris",
+  "ville": "PARIS",
   "cp": "75010",
   "latitude": 48.884,
   "longitude": 2.364,
@@ -225,7 +225,7 @@
  },
  "75015036": {
   "adresse": "21 AVENUE EMILE ZOLA",
-  "ville": "PARIS",
+  "ville": "Paris",
   "cp": "75015",
   "latitude": 48.846,
   "longitude": 2.28,
@@ -367,6 +367,3742 @@
   "longitude": 2.409,
   "autoroute": false
  },
+ "77000003": {
+  "adresse": "RUE DES TROIS RODES",
+  "ville": "Vaux-le-Pénil",
+  "cp": "77000",
+  "latitude": 48.52571,
+  "longitude": 2.69467,
+  "autoroute": false
+ },
+ "77000005": {
+  "adresse": "48 Avenue de Meaux",
+  "ville": "Melun",
+  "cp": "77000",
+  "latitude": 48.55,
+  "longitude": 2.666,
+  "autoroute": false
+ },
+ "77000011": {
+  "adresse": "RN 5 BIS RTE DE NANGIS (ANGLE)",
+  "ville": "Melun",
+  "cp": "77000",
+  "latitude": 48.541,
+  "longitude": 2.678,
+  "autoroute": false
+ },
+ "77000013": {
+  "adresse": "27 BIS AVENUE DU GENERAL LECLERC",
+  "ville": "La Rochette",
+  "cp": "77000",
+  "latitude": 48.5228144311,
+  "longitude": 2.65389046258,
+  "autoroute": false
+ },
+ "77000014": {
+  "adresse": "27 ROUTE DE MONTEREAU",
+  "ville": "Vaux-le-Pénil",
+  "cp": "77000",
+  "latitude": 48.541,
+  "longitude": 2.68,
+  "autoroute": false
+ },
+ "77090001": {
+  "adresse": "CENTRE COMMERCIAL BAY 2",
+  "ville": "Bussy-Saint-Martin",
+  "cp": "77090",
+  "latitude": 48.83957,
+  "longitude": 2.66136,
+  "autoroute": false
+ },
+ "77100008": {
+  "adresse": "AV PRESIDENT SALVADOR ALLENDE",
+  "ville": "Meaux",
+  "cp": "77100",
+  "latitude": 48.957,
+  "longitude": 2.885,
+  "autoroute": false
+ },
+ "77100009": {
+  "adresse": "Rue Georges Claude",
+  "ville": "Meaux",
+  "cp": "77100",
+  "latitude": 48.958,
+  "longitude": 2.917,
+  "autoroute": false
+ },
+ "77100010": {
+  "adresse": "81 Avenue Président Roosevelt",
+  "ville": "Meaux",
+  "cp": "77100",
+  "latitude": 48.957,
+  "longitude": 2.904,
+  "autoroute": false
+ },
+ "77100015": {
+  "adresse": "Avenue de la Foulée",
+  "ville": "Nanteuil-lès-Meaux",
+  "cp": "77100",
+  "latitude": 48.93482,
+  "longitude": 2.8829,
+  "autoroute": false
+ },
+ "77100016": {
+  "adresse": "30 MAIL DE LA GRANDE HAIE",
+  "ville": "Mareuil-lès-Meaux",
+  "cp": "77100",
+  "latitude": 48.94,
+  "longitude": 2.878,
+  "autoroute": false
+ },
+ "77100021": {
+  "adresse": "1-5 AVENUE DE MELUN",
+  "ville": "Nanteuil-lès-Meaux",
+  "cp": "77100",
+  "latitude": 48.949357283122,
+  "longitude": 2.8803708160285,
+  "autoroute": false
+ },
+ "77100022": {
+  "adresse": "30/34 RUE FRANCOIS DE TESSAN",
+  "ville": "Meaux",
+  "cp": "77100",
+  "latitude": 48.949037155409,
+  "longitude": 2.8797154887761,
+  "autoroute": false
+ },
+ "77100023": {
+  "adresse": "334 AVENUE DE LA VICTOIRE",
+  "ville": "Meaux",
+  "cp": "77100",
+  "latitude": 48.95742,
+  "longitude": 2.93791,
+  "autoroute": false
+ },
+ "77100025": {
+  "adresse": "42 ALLÉE JEAN LOUIS BARRAULT",
+  "ville": "Meaux",
+  "cp": "77100",
+  "latitude": 48.954,
+  "longitude": 2.912,
+  "autoroute": false
+ },
+ "77116001": {
+  "adresse": "AIRE DE ACHERES EST A6",
+  "ville": "Achères-la-Forêt",
+  "cp": "77760",
+  "latitude": 48.362118139041996,
+  "longitude": 2.5744144437015,
+  "autoroute": true
+ },
+ "77120003": {
+  "adresse": "Boulevard de la Marne",
+  "ville": "Coulommiers",
+  "cp": "77120",
+  "latitude": 48.804,
+  "longitude": 3.091,
+  "autoroute": false
+ },
+ "77120004": {
+  "adresse": "RN 34",
+  "ville": "Mouroux",
+  "cp": "77120",
+  "latitude": 48.81787,
+  "longitude": 3.05307,
+  "autoroute": false
+ },
+ "77120005": {
+  "adresse": "5 Rue Abel Prouharam",
+  "ville": "Coulommiers",
+  "cp": "77120",
+  "latitude": 48.814,
+  "longitude": 3.081,
+  "autoroute": false
+ },
+ "77120006": {
+  "adresse": "AVENUE DE STRASBOURG",
+  "ville": "Coulommiers",
+  "cp": "77120",
+  "latitude": 48.801,
+  "longitude": 3.087,
+  "autoroute": false
+ },
+ "77120007": {
+  "adresse": "19-29 AV. VICTOR HUGO",
+  "ville": "Coulommiers",
+  "cp": "77120",
+  "latitude": 48.8160809795,
+  "longitude": 3.08307394086,
+  "autoroute": false
+ },
+ "77124001": {
+  "adresse": "ZAC DES VIGNES",
+  "ville": "Crégy-lès-Meaux",
+  "cp": "77124",
+  "latitude": 48.97613,
+  "longitude": 2.86596,
+  "autoroute": false
+ },
+ "77124002": {
+  "adresse": "11 av Roland Moréno",
+  "ville": "Chauconin-Neufmontiers",
+  "cp": "77124",
+  "latitude": 48.962,
+  "longitude": 2.862,
+  "autoroute": false
+ },
+ "77127001": {
+  "adresse": "C.COMMERCIAL CARRE SENART",
+  "ville": "Lieusaint",
+  "cp": "77127",
+  "latitude": 48.6177,
+  "longitude": 2.54787,
+  "autoroute": false
+ },
+ "77130003": {
+  "adresse": "5088 ROUTE DE PARIS",
+  "ville": "Forges",
+  "cp": "77130",
+  "latitude": 48.401,
+  "longitude": 2.936,
+  "autoroute": false
+ },
+ "77130005": {
+  "adresse": "Avenue du 8 Mai 1945",
+  "ville": "VARENNES-SUR-SEINE",
+  "cp": "77130",
+  "latitude": 48.37,
+  "longitude": 2.939,
+  "autoroute": false
+ },
+ "77130006": {
+  "adresse": "BOULEVARD DIDEROT",
+  "ville": "Montereau-Fault-Yonne",
+  "cp": "77130",
+  "latitude": 48.39633,
+  "longitude": 2.95321,
+  "autoroute": false
+ },
+ "77130008": {
+  "adresse": "route du bréau",
+  "ville": "Varennes-sur-Seine",
+  "cp": "77130",
+  "latitude": 48.375,
+  "longitude": 2.943,
+  "autoroute": false
+ },
+ "77130012": {
+  "adresse": "A5 Aire des Jonchets Grande Paroisse",
+  "ville": "Forges",
+  "cp": "77130",
+  "latitude": 48.426,
+  "longitude": 2.929,
+  "autoroute": true
+ },
+ "77130013": {
+  "adresse": "A5 Aire des Jonchets Les Récompenses",
+  "ville": "Forges",
+  "cp": "77130",
+  "latitude": 48.429176472519,
+  "longitude": 2.9317977798399997,
+  "autoroute": true
+ },
+ "77140003": {
+  "adresse": "Route de Larchant",
+  "ville": "Saint-Pierre-lès-Nemours",
+  "cp": "77140",
+  "latitude": 48.26868,
+  "longitude": 2.67598,
+  "autoroute": false
+ },
+ "77140006": {
+  "adresse": "1 rue JM JACQUARD",
+  "ville": "Nemours",
+  "cp": "77140",
+  "latitude": 48.269,
+  "longitude": 2.701,
+  "autoroute": false
+ },
+ "77140010": {
+  "adresse": "Autoroute du Soleil - AIRE DE NEMOURS OUEST",
+  "ville": "Nemours",
+  "cp": "77140",
+  "latitude": 48.261701654868,
+  "longitude": 2.7220366668700997,
+  "autoroute": true
+ },
+ "77140011": {
+  "adresse": "10 AVENUE DU GENERAL DE GAULLE",
+  "ville": "Nemours",
+  "cp": "77140",
+  "latitude": 48.26687,
+  "longitude": 2.70651,
+  "autoroute": false
+ },
+ "77140012": {
+  "adresse": "Aire de Darvault A6",
+  "ville": "Nemours",
+  "cp": "77140",
+  "latitude": 48.264,
+  "longitude": 2.722,
+  "autoroute": true
+ },
+ "77141001": {
+  "adresse": "RD 231, STATION TOTAL",
+  "ville": "VAUDOY EN BRIE",
+  "cp": "77141",
+  "latitude": 48.693,
+  "longitude": 3.082,
+  "autoroute": false
+ },
+ "77141003": {
+  "adresse": "RN4 route de Pecy, lieu dit Lugins",
+  "ville": "Vaudoy-en-Brie",
+  "cp": "77141",
+  "latitude": 48.6840914,
+  "longitude": 3.0871627000000004,
+  "autoroute": false
+ },
+ "77144001": {
+  "adresse": "1 boulevard Charles de GAULLE",
+  "ville": "Montévrain",
+  "cp": "77144",
+  "latitude": 48.877,
+  "longitude": 2.751,
+  "autoroute": false
+ },
+ "77144002": {
+  "adresse": "34 ROUTE DE PROVINS",
+  "ville": "Montévrain",
+  "cp": "77144",
+  "latitude": 48.853,
+  "longitude": 2.761,
+  "autoroute": false
+ },
+ "77150002": {
+  "adresse": "Avenue des Pyramides",
+  "ville": "Champs-sur-Marne",
+  "cp": "77420",
+  "latitude": 48.85435,
+  "longitude": 2.58329,
+  "autoroute": false
+ },
+ "77150003": {
+  "adresse": "Centre commercial de la Fontaine",
+  "ville": "LéSIGNY",
+  "cp": "77150",
+  "latitude": 48.74726,
+  "longitude": 2.61462,
+  "autoroute": false
+ },
+ "77150004": {
+  "adresse": "AV DES HYVERNAUX - RD 51",
+  "ville": "Lésigny",
+  "cp": "77150",
+  "latitude": 48.739,
+  "longitude": 2.607,
+  "autoroute": false
+ },
+ "77150006": {
+  "adresse": "Centre commercial de la Fontaine, rue du petit parc",
+  "ville": "Lésigny",
+  "cp": "77150",
+  "latitude": 48.739,
+  "longitude": 2.606,
+  "autoroute": false
+ },
+ "77160002": {
+  "adresse": "Avenue de la Voulzie",
+  "ville": "Provins",
+  "cp": "77160",
+  "latitude": 48.548,
+  "longitude": 3.292,
+  "autoroute": false
+ },
+ "77160003": {
+  "adresse": "15 Avenue du Maréchal de Lattre de Tassigny",
+  "ville": "Provins",
+  "cp": "77160",
+  "latitude": 48.559,
+  "longitude": 3.309,
+  "autoroute": false
+ },
+ "77160004": {
+  "adresse": "16 AV GENERAL DE GAULLE",
+  "ville": "PROVINS",
+  "cp": "77160",
+  "latitude": 48.559,
+  "longitude": 3.286,
+  "autoroute": false
+ },
+ "77160005": {
+  "adresse": "16 AV GENERAL DE GAULLE",
+  "ville": "Provins",
+  "cp": "77160",
+  "latitude": 48.55938,
+  "longitude": 3.286379,
+  "autoroute": false
+ },
+ "77164002": {
+  "adresse": "ZAC DES HAUTS DE FERRIERES - PARC DES MERLETTES",
+  "ville": "Ferrières-en-Brie",
+  "cp": "77164",
+  "latitude": 48.827475189366,
+  "longitude": 2.7031953919577,
+  "autoroute": false
+ },
+ "77165002": {
+  "adresse": "Avenue du Maréchal Gallieni",
+  "ville": "Saint-Soupplets",
+  "cp": "77165",
+  "latitude": 49.03569,
+  "longitude": 2.80142,
+  "autoroute": false
+ },
+ "77165006": {
+  "adresse": "RN 330 - ROUTE DE MEAUX",
+  "ville": "Saint-Soupplets",
+  "cp": "77165",
+  "latitude": 49.03354,
+  "longitude": 2.80467,
+  "autoroute": false
+ },
+ "77169001": {
+  "adresse": "2 Rue de Rebais",
+  "ville": "Boissy-le-Châtel",
+  "cp": "77169",
+  "latitude": 48.822838,
+  "longitude": 3.13773,
+  "autoroute": false
+ },
+ "77170004": {
+  "adresse": "17 Rue du Général Leclerc",
+  "ville": "Brie-Comte-Robert",
+  "cp": "77170",
+  "latitude": 48.701,
+  "longitude": 2.601,
+  "autoroute": false
+ },
+ "77170005": {
+  "adresse": "25 Rue Pasteur",
+  "ville": "Brie-Comte-Robert",
+  "cp": "77170",
+  "latitude": 48.69349,
+  "longitude": 2.61762,
+  "autoroute": false
+ },
+ "77170006": {
+  "adresse": "12 Rue Gustave Eiffel",
+  "ville": "Brie-Comte-Robert",
+  "cp": "77170",
+  "latitude": 48.703,
+  "longitude": 2.6,
+  "autoroute": false
+ },
+ "77170013": {
+  "adresse": "5 RUE DU GÉNÉRAL LECLERC",
+  "ville": "Brie-Comte-Robert",
+  "cp": "77170",
+  "latitude": 48.701,
+  "longitude": 2.601,
+  "autoroute": false
+ },
+ "77171003": {
+  "adresse": "38, RUE DE PARIS",
+  "ville": "Sourdun",
+  "cp": "77171",
+  "latitude": 48.535,
+  "longitude": 3.361,
+  "autoroute": false
+ },
+ "77176001": {
+  "adresse": "8 avenue du 8 mai 1945",
+  "ville": "Savigny-le-Temple",
+  "cp": "77176",
+  "latitude": 48.597,
+  "longitude": 2.573,
+  "autoroute": false
+ },
+ "77181002": {
+  "adresse": "ROUTE DE CHELLES",
+  "ville": "Le Pin",
+  "cp": "77181",
+  "latitude": 48.906,
+  "longitude": 2.619,
+  "autoroute": false
+ },
+ "77183001": {
+  "adresse": "Boulevard Georges Bidault",
+  "ville": "Croissy-Beaubourg",
+  "cp": "77183",
+  "latitude": 48.828,
+  "longitude": 2.644,
+  "autoroute": false
+ },
+ "77184004": {
+  "adresse": "4 Boulevard Olof Palme",
+  "ville": "ÉMERAINVILLE",
+  "cp": "77184",
+  "latitude": 48.809,
+  "longitude": 2.615,
+  "autoroute": false
+ },
+ "77186001": {
+  "adresse": "4 Avenue Pierre Mendès France",
+  "ville": "Noisiel",
+  "cp": "77186",
+  "latitude": 48.841,
+  "longitude": 2.62,
+  "autoroute": false
+ },
+ "77186003": {
+  "adresse": "COURS DE L'ARCHE GUEDON",
+  "ville": "Noisiel",
+  "cp": "77186",
+  "latitude": 48.851,
+  "longitude": 2.631,
+  "autoroute": false
+ },
+ "77190004": {
+  "adresse": "544 Avenue André Ampère",
+  "ville": "Dammarie-les-Lys",
+  "cp": "77190",
+  "latitude": 48.509,
+  "longitude": 2.604,
+  "autoroute": false
+ },
+ "77190005": {
+  "adresse": "936 AVENUE DU GENERAL LECLERC",
+  "ville": "Dammarie-les-Lys",
+  "cp": "77190",
+  "latitude": 48.518812310533995,
+  "longitude": 2.654305293398,
+  "autoroute": false
+ },
+ "77190006": {
+  "adresse": "AVENUE DES LYS",
+  "ville": "Dammarie-les-Lys",
+  "cp": "77190",
+  "latitude": 48.518,
+  "longitude": 2.628,
+  "autoroute": false
+ },
+ "77195001": {
+  "adresse": "RN7 BP23",
+  "ville": "Villiers-en-Bière",
+  "cp": "77190",
+  "latitude": 48.50112,
+  "longitude": 2.57939,
+  "autoroute": false
+ },
+ "77200001": {
+  "adresse": "11 Rue de Paris",
+  "ville": "Torcy",
+  "cp": "77200",
+  "latitude": 48.851,
+  "longitude": 2.656,
+  "autoroute": false
+ },
+ "77210001": {
+  "adresse": "73 Avenue du Président Franklin Roosevelt",
+  "ville": "Fontainebleau",
+  "cp": "77210",
+  "latitude": 48.417,
+  "longitude": 2.723,
+  "autoroute": false
+ },
+ "77210002": {
+  "adresse": "36 Avenue du Président Franklin Roosevelt",
+  "ville": "Avon",
+  "cp": "77210",
+  "latitude": 48.41518,
+  "longitude": 2.71986,
+  "autoroute": false
+ },
+ "77220004": {
+  "adresse": "Boulevard Victor Hugo",
+  "ville": "GRETZ-ARMAINVILLIERS",
+  "cp": "77220",
+  "latitude": 48.73913,
+  "longitude": 2.72084,
+  "autoroute": false
+ },
+ "77220005": {
+  "adresse": "RUE DE LA LIBERATION",
+  "ville": "Tournan-en-Brie",
+  "cp": "77220",
+  "latitude": 48.73999,
+  "longitude": 2.77666,
+  "autoroute": false
+ },
+ "77229001": {
+  "adresse": "CC E.Leclerc - RN19 « Les Chaumes »",
+  "ville": "Mormant",
+  "cp": "77720",
+  "latitude": 48.613,
+  "longitude": 2.885,
+  "autoroute": false
+ },
+ "77230001": {
+  "adresse": "ROUTE DE PARIS",
+  "ville": "Villeneuve-sous-Dammartin",
+  "cp": "77230",
+  "latitude": 49.033351374453,
+  "longitude": 2.6360046095685,
+  "autoroute": false
+ },
+ "77230004": {
+  "adresse": "Route de Vémars",
+  "ville": "Moussy-le-Neuf",
+  "cp": "77230",
+  "latitude": 49.063937303429,
+  "longitude": 2.5970100173608,
+  "autoroute": false
+ },
+ "77230006": {
+  "adresse": "RN 2 ROUTE DE SOISSONS",
+  "ville": "Rouvres",
+  "cp": "77230",
+  "latitude": 49.070142347799994,
+  "longitude": 2.71523931506,
+  "autoroute": false
+ },
+ "77230009": {
+  "adresse": "5 avenue des deux Moulins",
+  "ville": "Saint-Mard",
+  "cp": "77230",
+  "latitude": 49.04071,
+  "longitude": 2.68603,
+  "autoroute": false
+ },
+ "77240002": {
+  "adresse": "Rte Nationale 6 centre cial Boissénart",
+  "ville": "Savigny-le-Temple",
+  "cp": "77240",
+  "latitude": 48.586955815752,
+  "longitude": 2.5964565667331,
+  "autoroute": false
+ },
+ "77240003": {
+  "adresse": "39 ROUTE DE SAINTE-ASSISE",
+  "ville": "Seine-Port",
+  "cp": "77240",
+  "latitude": 48.553,
+  "longitude": 2.548,
+  "autoroute": false
+ },
+ "77250002": {
+  "adresse": "2 Avenue de la Gare",
+  "ville": "Moret-Loing-et-Orvanne",
+  "cp": "77250",
+  "latitude": 48.375482965623,
+  "longitude": 2.8113895223141,
+  "autoroute": false
+ },
+ "77250004": {
+  "adresse": "11 Rue de l'Orvanne",
+  "ville": "Moret-Loing-et-Orvanne",
+  "cp": "77250",
+  "latitude": 48.36937,
+  "longitude": 2.82765,
+  "autoroute": false
+ },
+ "77250006": {
+  "adresse": "RD 606",
+  "ville": "Moret-Loing-et-Orvanne",
+  "cp": "77250",
+  "latitude": 48.364,
+  "longitude": 2.853,
+  "autoroute": false
+ },
+ "77250007": {
+  "adresse": "RD 606 - SENS PROVINCE PARIS",
+  "ville": "Moret-Loing-et-Orvanne",
+  "cp": "77250",
+  "latitude": 48.363,
+  "longitude": 2.857,
+  "autoroute": false
+ },
+ "77260004": {
+  "adresse": "Avenue de Rebais",
+  "ville": "La Ferté-sous-Jouarre",
+  "cp": "77260",
+  "latitude": 48.9383414,
+  "longitude": 3.1277923,
+  "autoroute": false
+ },
+ "77260005": {
+  "adresse": "RN 3 ZI DU HAINAULT.",
+  "ville": "Sept-Sorts",
+  "cp": "77260",
+  "latitude": 48.945449460411,
+  "longitude": 3.1116057603906,
+  "autoroute": false
+ },
+ "77260009": {
+  "adresse": "42 AVENUE FRANKLIN ROOSEVELT",
+  "ville": "La Ferté-sous-Jouarre",
+  "cp": "77260",
+  "latitude": 48.944,
+  "longitude": 3.121,
+  "autoroute": false
+ },
+ "77260010": {
+  "adresse": "AIRE DE CHANGIS-SUR-MARNE A4",
+  "ville": "Ussy sur marne",
+  "cp": "77260",
+  "latitude": 48.96384,
+  "longitude": 3.05281,
+  "autoroute": true
+ },
+ "77260011": {
+  "adresse": "Aire de Ussy sur Marne - Autoroute A4",
+  "ville": "Ussy sur Marne",
+  "cp": "77260",
+  "latitude": 48.97,
+  "longitude": 3.064,
+  "autoroute": true
+ },
+ "77260012": {
+  "adresse": "Autoroute A4 Km 56 sens Strasbourg - Paris",
+  "ville": "Ussy-sur-Marne",
+  "cp": "77260",
+  "latitude": 48.96384,
+  "longitude": 3.05281,
+  "autoroute": true
+ },
+ "77260013": {
+  "adresse": "Autoroute A4 Km 56 sens Paris - Strasbourg",
+  "ville": "Ussy-sur-Marne",
+  "cp": "77260",
+  "latitude": 48.970497,
+  "longitude": 3.0641059999999998,
+  "autoroute": true
+ },
+ "77270001": {
+  "adresse": "Avenue Roger Salengro",
+  "ville": "Villeparisis",
+  "cp": "77270",
+  "latitude": 48.95355016926,
+  "longitude": 2.6068766680146,
+  "autoroute": false
+ },
+ "77280001": {
+  "adresse": "Rue du 8 Mai 1945",
+  "ville": "Othis",
+  "cp": "77280",
+  "latitude": 49.073,
+  "longitude": 2.671,
+  "autoroute": false
+ },
+ "77290002": {
+  "adresse": "46 Rue de Villeparisis",
+  "ville": "Mitry-Mory",
+  "cp": "77290",
+  "latitude": 48.975968644122,
+  "longitude": 2.6135509683361997,
+  "autoroute": false
+ },
+ "77290003": {
+  "adresse": "AERODROME DE MITRY",
+  "ville": "Compans",
+  "cp": "77290",
+  "latitude": 48.995636952778,
+  "longitude": 2.6491095556006,
+  "autoroute": false
+ },
+ "77300001": {
+  "adresse": "44 Boulevard du Maréchal Foch",
+  "ville": "Fontainebleau",
+  "cp": "77300",
+  "latitude": 48.417,
+  "longitude": 2.708,
+  "autoroute": false
+ },
+ "77300005": {
+  "adresse": "CARREFOUR DE LA LIBERATION",
+  "ville": "Fontainebleau",
+  "cp": "77300",
+  "latitude": 48.408,
+  "longitude": 2.688,
+  "autoroute": false
+ },
+ "77310006": {
+  "adresse": "Lotissement des Bordes, RN 7",
+  "ville": "Saint-Fargeau-Ponthierry",
+  "cp": "77310",
+  "latitude": 48.532,
+  "longitude": 2.535,
+  "autoroute": false
+ },
+ "77310009": {
+  "adresse": "RN 7",
+  "ville": "Saint-Fargeau-Ponthierry",
+  "cp": "77310",
+  "latitude": 48.540827353740994,
+  "longitude": 2.5220939606196,
+  "autoroute": false
+ },
+ "77320002": {
+  "adresse": "Avenue du Général Leclerc",
+  "ville": "La Ferté-Gaucher",
+  "cp": "77320",
+  "latitude": 48.78355,
+  "longitude": 3.30653,
+  "autoroute": false
+ },
+ "77320003": {
+  "adresse": "Avenue de la Maison-Blanche",
+  "ville": "La Ferté-Gaucher",
+  "cp": "77320",
+  "latitude": 48.783,
+  "longitude": 3.295,
+  "autoroute": false
+ },
+ "77330002": {
+  "adresse": "2 Avenue Édouard Gourdon",
+  "ville": "Ozoir-la-Ferrière",
+  "cp": "77330",
+  "latitude": 48.773,
+  "longitude": 2.676,
+  "autoroute": false
+ },
+ "77330003": {
+  "adresse": "84 Rue François de Tessan",
+  "ville": "Ozoir-la-Ferrière",
+  "cp": "77330",
+  "latitude": 48.757,
+  "longitude": 2.7,
+  "autoroute": false
+ },
+ "77330004": {
+  "adresse": "RN4 LIEUDIT L ERABLE",
+  "ville": "Ozoir-la-Ferrière",
+  "cp": "77330",
+  "latitude": 48.766943966835996,
+  "longitude": 2.6511255845880997,
+  "autoroute": false
+ },
+ "77340003": {
+  "adresse": "Route de Paris",
+  "ville": "Pontault-Combault",
+  "cp": "77340",
+  "latitude": 48.7768,
+  "longitude": 2.59631,
+  "autoroute": false
+ },
+ "77340005": {
+  "adresse": "CHEMIN DÉPARTEMENTAL 51 - RUE DES BERCHÈRES",
+  "ville": "Pontault-Combault",
+  "cp": "77340",
+  "latitude": 48.793,
+  "longitude": 2.619,
+  "autoroute": false
+ },
+ "77340006": {
+  "adresse": "6 A 10 AV CHARLES ROUXEL",
+  "ville": "Pontault-Combault",
+  "cp": "77340",
+  "latitude": 48.79836,
+  "longitude": 2.60505,
+  "autoroute": false
+ },
+ "77340007": {
+  "adresse": "N104 LA FRANCILIENNE - AIRE PRE DE L'AULNES ET DE LA GDE MAR",
+  "ville": "Émerainville",
+  "cp": "77340",
+  "latitude": 48.816,
+  "longitude": 2.623,
+  "autoroute": false
+ },
+ "77340009": {
+  "adresse": "Zac Les 4 Chênes, 35 Rte de Paris",
+  "ville": "Pontault-Combault",
+  "cp": "77340",
+  "latitude": 48.778,
+  "longitude": 2.591,
+  "autoroute": false
+ },
+ "77346001": {
+  "adresse": "RN 4 77346 Pontault-Combault",
+  "ville": "Pontault-Combault",
+  "cp": "77340",
+  "latitude": 48.77568,
+  "longitude": 2.60526,
+  "autoroute": false
+ },
+ "77350004": {
+  "adresse": "Avenue Jean Monnet",
+  "ville": "Le Mée-sur-Seine",
+  "cp": "77350",
+  "latitude": 48.54,
+  "longitude": 2.612,
+  "autoroute": false
+ },
+ "77350005": {
+  "adresse": "AV MAURICE DAUVERGNE",
+  "ville": "Le Mée-sur-Seine",
+  "cp": "77350",
+  "latitude": 48.5430139632,
+  "longitude": 2.63315746474,
+  "autoroute": false
+ },
+ "77360001": {
+  "adresse": "Place du Général de Gaulle",
+  "ville": "Vaires-sur-Marne",
+  "cp": "77360",
+  "latitude": 48.87443,
+  "longitude": 2.64082,
+  "autoroute": false
+ },
+ "77370001": {
+  "adresse": "Avenue de Verdun",
+  "ville": "Nangis",
+  "cp": "77370",
+  "latitude": 48.55796,
+  "longitude": 3.02526,
+  "autoroute": false
+ },
+ "77370003": {
+  "adresse": "Route de Fontainebleau",
+  "ville": "Nangis",
+  "cp": "77370",
+  "latitude": 48.55,
+  "longitude": 3,
+  "autoroute": false
+ },
+ "77370005": {
+  "adresse": "RN 19 , AVENUE DU GENERAL DE GAU",
+  "ville": "Nangis",
+  "cp": "77370",
+  "latitude": 48.559,
+  "longitude": 3.021,
+  "autoroute": false
+ },
+ "77380001": {
+  "adresse": "Rue Charles FABRY",
+  "ville": "Combs-la-Ville",
+  "cp": "77380",
+  "latitude": 48.649,
+  "longitude": 2.563,
+  "autoroute": false
+ },
+ "77390003": {
+  "adresse": "L OREE DE GUIGNES",
+  "ville": "Guignes",
+  "cp": "77390",
+  "latitude": 48.63066,
+  "longitude": 2.80946,
+  "autoroute": false
+ },
+ "77390005": {
+  "adresse": "RD 619",
+  "ville": "Yèbles",
+  "cp": "77390",
+  "latitude": 48.635962863929,
+  "longitude": 2.7811196141947003,
+  "autoroute": false
+ },
+ "77400007": {
+  "adresse": "Avenue de la Courtillière",
+  "ville": "Saint-Thibault-des-Vignes",
+  "cp": "77400",
+  "latitude": 48.869,
+  "longitude": 2.675,
+  "autoroute": false
+ },
+ "77400008": {
+  "adresse": "17 allée des rousselets Zac des vallières",
+  "ville": "Thorigny-sur-Marne",
+  "cp": "77400",
+  "latitude": 48.896,
+  "longitude": 2.716,
+  "autoroute": false
+ },
+ "77400011": {
+  "adresse": "RN 34",
+  "ville": "Lagny-sur-Marne",
+  "cp": "77400",
+  "latitude": 48.877,
+  "longitude": 2.729,
+  "autoroute": false
+ },
+ "77400012": {
+  "adresse": "AVENUE ST GERMAIN DES NOYERS",
+  "ville": "Saint-Thibault-des-Vignes",
+  "cp": "77400",
+  "latitude": 48.865,
+  "longitude": 2.676,
+  "autoroute": false
+ },
+ "77400015": {
+  "adresse": "127 Avenue du Général Leclerc",
+  "ville": "Lagny-sur-Marne",
+  "cp": "77400",
+  "latitude": 48.871,
+  "longitude": 2.683,
+  "autoroute": false
+ },
+ "77410001": {
+  "adresse": "CHEMIN DE COMPANS",
+  "ville": "Claye-Souilly",
+  "cp": "77410",
+  "latitude": 48.952,
+  "longitude": 2.666,
+  "autoroute": false
+ },
+ "77410008": {
+  "adresse": "AIRE DE VILLEVAUDE AUTOROUTE A 104",
+  "ville": "Villevaudé",
+  "cp": "77410",
+  "latitude": 48.905,
+  "longitude": 2.644,
+  "autoroute": true
+ },
+ "77410009": {
+  "adresse": "AUTOROUTE N104 - AIRE DE VILLEVAUDÉ",
+  "ville": "Villevaudé",
+  "cp": "77410",
+  "latitude": 48.905,
+  "longitude": 2.641,
+  "autoroute": true
+ },
+ "77430001": {
+  "adresse": "2 RUE JEAN COCTEAU",
+  "ville": "Champagne-sur-Seine",
+  "cp": "77430",
+  "latitude": 48.39554,
+  "longitude": 2.79946,
+  "autoroute": false
+ },
+ "77440001": {
+  "adresse": "16 Avenue du Chemin Noir",
+  "ville": "Lizy-sur-Ourcq",
+  "cp": "77440",
+  "latitude": 49.027,
+  "longitude": 3.022,
+  "autoroute": false
+ },
+ "77440002": {
+  "adresse": "8, route des platanes",
+  "ville": "Lizy-sur-Ourcq",
+  "cp": "77440",
+  "latitude": 49.02082,
+  "longitude": 3.03156,
+  "autoroute": false
+ },
+ "77450005": {
+  "adresse": "2, AVENUE CHARLES DE GAULLE",
+  "ville": "Esbly",
+  "cp": "77450",
+  "latitude": 48.9,
+  "longitude": 2.811,
+  "autoroute": false
+ },
+ "77450007": {
+  "adresse": "53 avenue Joffre",
+  "ville": "Esbly",
+  "cp": "77450",
+  "latitude": 48.897,
+  "longitude": 2.815,
+  "autoroute": false
+ },
+ "77460001": {
+  "adresse": "115 Avenue du Maréchal Leclerc",
+  "ville": "Souppes-sur-Loing",
+  "cp": "77460",
+  "latitude": 48.183,
+  "longitude": 2.736,
+  "autoroute": false
+ },
+ "77460005": {
+  "adresse": "VAL DE LOING",
+  "ville": "Souppes-sur-Loing",
+  "cp": "77460",
+  "latitude": 48.184,
+  "longitude": 2.742,
+  "autoroute": false
+ },
+ "77470001": {
+  "adresse": "86 Avenue de Verdun",
+  "ville": "TRILPORT",
+  "cp": "77470",
+  "latitude": 48.95785,
+  "longitude": 2.95893,
+  "autoroute": false
+ },
+ "77480001": {
+  "adresse": "RUE DE LA SUCRERIE",
+  "ville": "Mousseaux-lès-Bray",
+  "cp": "77480",
+  "latitude": 48.413806983762,
+  "longitude": 3.2326604272856,
+  "autoroute": false
+ },
+ "77480002": {
+  "adresse": "82 AVENUE DE LA LIBERATION",
+  "ville": "BRAY-SUR-SEINE",
+  "cp": "77480",
+  "latitude": 48.41341,
+  "longitude": 3.24432,
+  "autoroute": false
+ },
+ "77500001": {
+  "adresse": "Avenue Sylvie - ZI Belle-Ile",
+  "ville": "CHELLES",
+  "cp": "77500",
+  "latitude": 48.869,
+  "longitude": 2.59,
+  "autoroute": false
+ },
+ "77500004": {
+  "adresse": "route de Montfermeil",
+  "ville": "Chelles",
+  "cp": "77500",
+  "latitude": 48.89216,
+  "longitude": 2.58113,
+  "autoroute": false
+ },
+ "77500008": {
+  "adresse": "20 Avenue de Claye",
+  "ville": "Chelles",
+  "cp": "77500",
+  "latitude": 48.882,
+  "longitude": 2.6,
+  "autoroute": false
+ },
+ "77500009": {
+  "adresse": "119 AV DU GENDARME CASTERMANT",
+  "ville": "Chelles",
+  "cp": "77500",
+  "latitude": 48.878,
+  "longitude": 2.608,
+  "autoroute": false
+ },
+ "77500010": {
+  "adresse": "Avenue Sylvie",
+  "ville": "Chelles",
+  "cp": "77500",
+  "latitude": 48.86978081385,
+  "longitude": 2.5892321205182003,
+  "autoroute": false
+ },
+ "77508001": {
+  "adresse": "Avenue du Gendarme Castermant",
+  "ville": "Chelles",
+  "cp": "77500",
+  "latitude": 48.87714,
+  "longitude": 2.61106,
+  "autoroute": false
+ },
+ "77508002": {
+  "adresse": "Route Nationale 3",
+  "ville": "Claye-Souilly",
+  "cp": "77410",
+  "latitude": 48.94435,
+  "longitude": 2.66052,
+  "autoroute": false
+ },
+ "77510001": {
+  "adresse": "ZAC PRE ANCEL",
+  "ville": "REBAIS",
+  "cp": "77510",
+  "latitude": 48.85355,
+  "longitude": 3.23601,
+  "autoroute": false
+ },
+ "77515001": {
+  "adresse": "PARC D'ACTIVITES PRES DES BOURDEAUX",
+  "ville": "Faremoutiers",
+  "cp": "77515",
+  "latitude": 48.8,
+  "longitude": 2.986,
+  "autoroute": false
+ },
+ "77520002": {
+  "adresse": "2 RUE MONTPENSIER",
+  "ville": "Donnemarie-Dontilly",
+  "cp": "77520",
+  "latitude": 48.476,
+  "longitude": 3.139,
+  "autoroute": false
+ },
+ "77540002": {
+  "adresse": "56 rue de vilpré",
+  "ville": "Rozay-en-Brie",
+  "cp": "77540",
+  "latitude": 48.67739,
+  "longitude": 2.96873,
+  "autoroute": false
+ },
+ "77550004": {
+  "adresse": "AUTOROUTE A5B - AIRE DE GALANDE-LA-MARE-LAROCHE",
+  "ville": "Évry-Grégy-sur-Yerre",
+  "cp": "77550",
+  "latitude": 48.626,
+  "longitude": 2.63,
+  "autoroute": true
+ },
+ "77550005": {
+  "adresse": "AUTOROUTE A5A - AIRE DU PLESSIS-PICARD",
+  "ville": "Réau",
+  "cp": "77550",
+  "latitude": 48.601398595521005,
+  "longitude": 2.6026023164262,
+  "autoroute": true
+ },
+ "77570001": {
+  "adresse": "Rue de Nisceville",
+  "ville": "CHâTEAU-LANDON",
+  "cp": "77570",
+  "latitude": 48.14513,
+  "longitude": 2.69491,
+  "autoroute": false
+ },
+ "77580001": {
+  "adresse": "26 Avenue Charles de Gaulle",
+  "ville": "CRéCY-LA-CHAPELLE",
+  "cp": "77580",
+  "latitude": 48.86,
+  "longitude": 2.908,
+  "autoroute": false
+ },
+ "77580002": {
+  "adresse": "Avenue de Villiers",
+  "ville": "Crécy-la-Chapelle",
+  "cp": "77580",
+  "latitude": 48.86,
+  "longitude": 2.9,
+  "autoroute": false
+ },
+ "77590001": {
+  "adresse": "Rue Gallieni",
+  "ville": "Chartrettes",
+  "cp": "77590",
+  "latitude": 48.48335,
+  "longitude": 2.69651,
+  "autoroute": false
+ },
+ "77600003": {
+  "adresse": "AUTOROUTE A4 - AIRE DE BUSSY ST GEORGES",
+  "ville": "Bussy-Saint-Georges",
+  "cp": "77600",
+  "latitude": 48.829492394000006,
+  "longitude": 2.74003485613,
+  "autoroute": true
+ },
+ "77600004": {
+  "adresse": "AUTOROUTE A4 - AIRE DE FERRIÈRES",
+  "ville": "Bussy-Saint-Georges",
+  "cp": "77600",
+  "latitude": 48.829,
+  "longitude": 2.742,
+  "autoroute": true
+ },
+ "77610002": {
+  "adresse": "Rue Bertaux",
+  "ville": "Fontenay-Trésigny",
+  "cp": "77610",
+  "latitude": 48.71,
+  "longitude": 2.86,
+  "autoroute": false
+ },
+ "77610003": {
+  "adresse": "7 rue Marguerite Perey",
+  "ville": "Fontenay-Trésigny",
+  "cp": "77610",
+  "latitude": 48.698,
+  "longitude": 2.889,
+  "autoroute": false
+ },
+ "77620001": {
+  "adresse": "ROUTE DE LORREZ",
+  "ville": "Égreville",
+  "cp": "77620",
+  "latitude": 48.177,
+  "longitude": 2.872,
+  "autoroute": false
+ },
+ "77650001": {
+  "adresse": "RUE DE LA CROIX BROUILLARD",
+  "ville": "Longueville",
+  "cp": "77650",
+  "latitude": 48.521,
+  "longitude": 3.233,
+  "autoroute": false
+ },
+ "77680001": {
+  "adresse": "BLD DE LA MALIBRAN",
+  "ville": "Roissy-en-Brie",
+  "cp": "77680",
+  "latitude": 48.796,
+  "longitude": 2.643,
+  "autoroute": false
+ },
+ "77680003": {
+  "adresse": "ROUTE D'OZOIR",
+  "ville": "Roissy-en-Brie",
+  "cp": "77680",
+  "latitude": 48.78203,
+  "longitude": 2.65712,
+  "autoroute": false
+ },
+ "77680004": {
+  "adresse": "Place Robert Schuman",
+  "ville": "Roissy-en-Brie",
+  "cp": "77680",
+  "latitude": 48.79,
+  "longitude": 2.642,
+  "autoroute": false
+ },
+ "77690001": {
+  "adresse": "22 RUE DU POIRIER DE FROMIE",
+  "ville": "MONTIGNY SUR LOING",
+  "cp": "77690",
+  "latitude": 48.336,
+  "longitude": 2.732,
+  "autoroute": false
+ },
+ "77700001": {
+  "adresse": "14 Cours du Danube",
+  "ville": "Serris",
+  "cp": "77700",
+  "latitude": 48.856,
+  "longitude": 2.777,
+  "autoroute": false
+ },
+ "77700002": {
+  "adresse": "Rue d'Esbly",
+  "ville": "Coupvray",
+  "cp": "77700",
+  "latitude": 48.89677,
+  "longitude": 2.80209,
+  "autoroute": false
+ },
+ "77700003": {
+  "adresse": "1 Avenue Robert Schuman",
+  "ville": "Coupvray",
+  "cp": "77700",
+  "latitude": 48.872,
+  "longitude": 2.798,
+  "autoroute": false
+ },
+ "77700004": {
+  "adresse": "17 Place de l'Europe",
+  "ville": "Bailly-Romainvilliers",
+  "cp": "77700",
+  "latitude": 48.85102,
+  "longitude": 2.82009,
+  "autoroute": false
+ },
+ "77700006": {
+  "adresse": "1 RUE SUZANNE MASSON",
+  "ville": "Coupvray",
+  "cp": "77700",
+  "latitude": 48.880882982292,
+  "longitude": 2.8039516316236996,
+  "autoroute": false
+ },
+ "77710001": {
+  "adresse": "Chemin du Berceau",
+  "ville": "Lorrez-le-Bocage-Préaux",
+  "cp": "77710",
+  "latitude": 48.251,
+  "longitude": 2.874,
+  "autoroute": false
+ },
+ "77740002": {
+  "adresse": "62 ROUTE DE PARIS / RN 34",
+  "ville": "Saint-Germain-sur-Morin",
+  "cp": "77860",
+  "latitude": 48.884,
+  "longitude": 2.841,
+  "autoroute": false
+ },
+ "77760001": {
+  "adresse": "Rue de l'Avenir",
+  "ville": "LA CHAPELLE-LA-REINE",
+  "cp": "77760",
+  "latitude": 48.324,
+  "longitude": 2.577,
+  "autoroute": false
+ },
+ "77760002": {
+  "adresse": "36 Avenue de Fontainebleau",
+  "ville": "La Chapelle-la-Reine",
+  "cp": "77760",
+  "latitude": 48.32,
+  "longitude": 2.575,
+  "autoroute": false
+ },
+ "77760003": {
+  "adresse": "AIRE DE ACHERES LA FORET OUEST A6",
+  "ville": "Achères-la-Forêt",
+  "cp": "77760",
+  "latitude": 48.3615736,
+  "longitude": 2.5730022,
+  "autoroute": true
+ },
+ "77780003": {
+  "adresse": "RN 7",
+  "ville": "Bourron-Marlotte",
+  "cp": "77780",
+  "latitude": 48.328,
+  "longitude": 2.687,
+  "autoroute": false
+ },
+ "77810001": {
+  "adresse": "Chemin des Prés",
+  "ville": "Thomery",
+  "cp": "77810",
+  "latitude": 48.408,
+  "longitude": 2.791,
+  "autoroute": false
+ },
+ "77820003": {
+  "adresse": "5 rue des Grands Champs",
+  "ville": "Le Châtelet-en-Brie",
+  "cp": "77820",
+  "latitude": 48.492,
+  "longitude": 2.796,
+  "autoroute": false
+ },
+ "77860001": {
+  "adresse": "61 AVENUE DE L'ENSOLEILLEE",
+  "ville": "Couilly-Pont-aux-Dames",
+  "cp": "77860",
+  "latitude": 48.872599637190994,
+  "longitude": 2.8718865694261,
+  "autoroute": false
+ },
+ "77860002": {
+  "adresse": "94 AVENUE DU MARECHAL FOCH",
+  "ville": "Quincy-Voisins",
+  "cp": "77860",
+  "latitude": 48.897546218528,
+  "longitude": 2.8644722322041,
+  "autoroute": false
+ },
+ "77870002": {
+  "adresse": "44 ROUTE D HERICY",
+  "ville": "VULAINES-SUR-SEINE",
+  "cp": "77870",
+  "latitude": 48.434,
+  "longitude": 2.753,
+  "autoroute": false
+ },
+ "77870003": {
+  "adresse": "44 Route d'Héricy",
+  "ville": "Vulaines-sur-Seine",
+  "cp": "77870",
+  "latitude": 48.434,
+  "longitude": 2.753,
+  "autoroute": false
+ },
+ "77880001": {
+  "adresse": "RN 7",
+  "ville": "Grez-sur-Loing",
+  "cp": "77880",
+  "latitude": 48.322,
+  "longitude": 2.686,
+  "autoroute": false
+ },
+ "77910001": {
+  "adresse": "17 Avenue des Américains",
+  "ville": "Varreddes",
+  "cp": "77910",
+  "latitude": 49.00096,
+  "longitude": 2.92102,
+  "autoroute": false
+ },
+ "77950001": {
+  "adresse": "Rue du Perré",
+  "ville": "Rubelles",
+  "cp": "77950",
+  "latitude": 48.55256,
+  "longitude": 2.6696,
+  "autoroute": false
+ },
+ "78000005": {
+  "adresse": "50 Rue du Pont Colbert",
+  "ville": "Versailles",
+  "cp": "78000",
+  "latitude": 48.788,
+  "longitude": 2.15,
+  "autoroute": false
+ },
+ "78000008": {
+  "adresse": "10 bis, Rue des États-Généraux",
+  "ville": "Versailles",
+  "cp": "78000",
+  "latitude": 48.8,
+  "longitude": 2.133,
+  "autoroute": false
+ },
+ "78000016": {
+  "adresse": "Avenue Clément Ader",
+  "ville": "Versailles",
+  "cp": "78000",
+  "latitude": 48.791,
+  "longitude": 2.114,
+  "autoroute": false
+ },
+ "78000019": {
+  "adresse": "15 AV DU GENERAL PERSHING",
+  "ville": "VERSAILLES",
+  "cp": "78000",
+  "latitude": 48.818,
+  "longitude": 2.15,
+  "autoroute": false
+ },
+ "78000020": {
+  "adresse": "71 RUE DES CHANTIERS",
+  "ville": "Versailles",
+  "cp": "78000",
+  "latitude": 48.793,
+  "longitude": 2.143,
+  "autoroute": false
+ },
+ "78000021": {
+  "adresse": "60 AV DE LA REPUBLIQUE",
+  "ville": "Versailles",
+  "cp": "78000",
+  "latitude": 48.805,
+  "longitude": 2.153,
+  "autoroute": false
+ },
+ "78100002": {
+  "adresse": "122 RUE DU PRESIDENT ROOSEVELT",
+  "ville": "Saint-Germain-en-Laye",
+  "cp": "78100",
+  "latitude": 48.89957,
+  "longitude": 2.07564,
+  "autoroute": false
+ },
+ "78110002": {
+  "adresse": "101 Boulevard Carnot",
+  "ville": "Le Vésinet",
+  "cp": "78110",
+  "latitude": 48.896,
+  "longitude": 2.126,
+  "autoroute": false
+ },
+ "78114001": {
+  "adresse": "rue vincent van gogh",
+  "ville": "Magny-les-Hameaux",
+  "cp": "78114",
+  "latitude": 48.725,
+  "longitude": 2.083,
+  "autoroute": false
+ },
+ "78120003": {
+  "adresse": "RN10 CENTRE COMMERCIAL DU BEL AIR",
+  "ville": "Rambouillet",
+  "cp": "78120",
+  "latitude": 48.62499,
+  "longitude": 1.82953,
+  "autoroute": false
+ },
+ "78120005": {
+  "adresse": "rue Clos Batant",
+  "ville": "Rambouillet",
+  "cp": "78120",
+  "latitude": 48.647,
+  "longitude": 1.856,
+  "autoroute": false
+ },
+ "78120012": {
+  "adresse": "RN 10 LIEU DIT L'ABBE",
+  "ville": "Sonchamp",
+  "cp": "78120",
+  "latitude": 48.568,
+  "longitude": 1.833,
+  "autoroute": false
+ },
+ "78120013": {
+  "adresse": "1 RUE AUGUSTE MOUTIE",
+  "ville": "Rambouillet",
+  "cp": "78120",
+  "latitude": 48.644,
+  "longitude": 1.84,
+  "autoroute": false
+ },
+ "78121001": {
+  "adresse": "27 Route Départementale 307",
+  "ville": "Crespières",
+  "cp": "78121",
+  "latitude": 48.886551876734,
+  "longitude": 1.9161588548828998,
+  "autoroute": false
+ },
+ "78124001": {
+  "adresse": "16, Route de Mante",
+  "ville": "Mareil-sur-Mauldre",
+  "cp": "78124",
+  "latitude": 48.8932373,
+  "longitude": 1.8738757000000001,
+  "autoroute": false
+ },
+ "78130011": {
+  "adresse": "29 AV. PAUL RAOULT",
+  "ville": "Les Mureaux",
+  "cp": "78130",
+  "latitude": 48.9924,
+  "longitude": 1.91384,
+  "autoroute": false
+ },
+ "78140001": {
+  "adresse": "4 Rue Dewoitine",
+  "ville": "Vélizy-Villacoublay",
+  "cp": "78140",
+  "latitude": 48.783,
+  "longitude": 2.215,
+  "autoroute": false
+ },
+ "78140008": {
+  "adresse": "AUTOROUTE A86 - AIRE DE VELIZY OUEST",
+  "ville": "Vélizy-Villacoublay",
+  "cp": "78140",
+  "latitude": 48.781,
+  "longitude": 2.173,
+  "autoroute": true
+ },
+ "78140009": {
+  "adresse": "AIRE DU VAL DE GRACE",
+  "ville": "Vélizy-Villacoublay",
+  "cp": "78140",
+  "latitude": 48.771104975942,
+  "longitude": 2.2275512428149,
+  "autoroute": false
+ },
+ "78140010": {
+  "adresse": "27,RUE LOUIS BREGUET",
+  "ville": "Vélizy-Villacoublay",
+  "cp": "78140",
+  "latitude": 48.781,
+  "longitude": 2.183,
+  "autoroute": false
+ },
+ "78150005": {
+  "adresse": "145, rue de Versailles",
+  "ville": "Le Chesnay-Rocquencourt",
+  "cp": "78150",
+  "latitude": 48.827,
+  "longitude": 2.128,
+  "autoroute": false
+ },
+ "78150007": {
+  "adresse": "52 bld st antoine",
+  "ville": "LE CHESNAY",
+  "cp": "78150",
+  "latitude": 48.819,
+  "longitude": 2.12,
+  "autoroute": false
+ },
+ "78150011": {
+  "adresse": "100 Rue de Versailles",
+  "ville": "Le Chesnay",
+  "cp": "78150",
+  "latitude": 48.824,
+  "longitude": 2.128,
+  "autoroute": false
+ },
+ "78150012": {
+  "adresse": "90/94 RUE DE VERSAILLES",
+  "ville": "Le Chesnay-Rocquencourt",
+  "cp": "78150",
+  "latitude": 48.823,
+  "longitude": 2.128,
+  "autoroute": false
+ },
+ "78150013": {
+  "adresse": "18 ROUTE DE MAULE- D 307",
+  "ville": "Le Chesnay-Rocquencourt",
+  "cp": "78150",
+  "latitude": 48.836,
+  "longitude": 2.098,
+  "autoroute": false
+ },
+ "78150014": {
+  "adresse": "ANGLE RN 307 ET 317",
+  "ville": "Le Chesnay-Rocquencourt",
+  "cp": "78150",
+  "latitude": 48.837,
+  "longitude": 2.105,
+  "autoroute": false
+ },
+ "78160002": {
+  "adresse": "120, ROUTE DE VERSAILLES",
+  "ville": "Le Port-Marly",
+  "cp": "78160",
+  "latitude": 48.872,
+  "longitude": 2.105,
+  "autoroute": false
+ },
+ "78170002": {
+  "adresse": "64 Avenue Lucien-René Duchesne",
+  "ville": "La Celle-Saint-Cloud",
+  "cp": "78170",
+  "latitude": 48.837,
+  "longitude": 2.13,
+  "autoroute": false
+ },
+ "78170006": {
+  "adresse": "24 Avenue de la Jonchère",
+  "ville": "La Celle-Saint-Cloud",
+  "cp": "78170",
+  "latitude": 48.857,
+  "longitude": 2.145,
+  "autoroute": false
+ },
+ "78175001": {
+  "adresse": "130 Avenue du Maréchal Foch",
+  "ville": "Saint-Germain-en-Laye",
+  "cp": "78100",
+  "latitude": 48.903,
+  "longitude": 2.084,
+  "autoroute": false
+ },
+ "78180002": {
+  "adresse": "13 Avenue Ampère",
+  "ville": "Montigny-le-Bretonneux",
+  "cp": "78180",
+  "latitude": 48.798,
+  "longitude": 2.048,
+  "autoroute": false
+ },
+ "78180010": {
+  "adresse": "69, BOULEVARD VAUBAN",
+  "ville": "Montigny-le-Bretonneux",
+  "cp": "78180",
+  "latitude": 48.781,
+  "longitude": 2.04,
+  "autoroute": false
+ },
+ "78180011": {
+  "adresse": "11 avenue des Près",
+  "ville": "Montigny-le-Bretonneux",
+  "cp": "78180",
+  "latitude": 48.777,
+  "longitude": 2.018,
+  "autoroute": false
+ },
+ "78190010": {
+  "adresse": "RN 10",
+  "ville": "Montigny-le-Bretonneux",
+  "cp": "78190",
+  "latitude": 48.78205422,
+  "longitude": 2.02329658,
+  "autoroute": false
+ },
+ "78190011": {
+  "adresse": "1 avenue le Verrier",
+  "ville": "Trappes",
+  "cp": "78190",
+  "latitude": 48.789,
+  "longitude": 1.974,
+  "autoroute": false
+ },
+ "78190012": {
+  "adresse": "1 AV MARTIN LUTHER KING",
+  "ville": "Trappes",
+  "cp": "78190",
+  "latitude": 48.773,
+  "longitude": 1.991,
+  "autoroute": false
+ },
+ "78200001": {
+  "adresse": "CD 110 - BP 1525",
+  "ville": "Buchelay",
+  "cp": "78200",
+  "latitude": 48.981,
+  "longitude": 1.689,
+  "autoroute": false
+ },
+ "78200003": {
+  "adresse": "4/6/8 RUE DE CHANTEREINE RN.13",
+  "ville": "Mantes-la-Ville",
+  "cp": "78711",
+  "latitude": 48.982,
+  "longitude": 1.72,
+  "autoroute": false
+ },
+ "78200008": {
+  "adresse": "16 Rue Jean Hoët",
+  "ville": "Mantes-la-Jolie",
+  "cp": "78200",
+  "latitude": 48.997,
+  "longitude": 1.711,
+  "autoroute": false
+ },
+ "78200012": {
+  "adresse": "48 BD ROGER SALENGRO",
+  "ville": "Mantes-la-Ville",
+  "cp": "78711",
+  "latitude": 48.983,
+  "longitude": 1.698,
+  "autoroute": false
+ },
+ "78210006": {
+  "adresse": "4 BLD HENRI BARBUSSE",
+  "ville": "Saint-Cyr-l'École",
+  "cp": "78210",
+  "latitude": 48.794,
+  "longitude": 2.07,
+  "autoroute": false
+ },
+ "78230002": {
+  "adresse": "46 Avenue du Président John F. Kennedy",
+  "ville": "Le Pecq",
+  "cp": "78230",
+  "latitude": 48.881,
+  "longitude": 2.097,
+  "autoroute": false
+ },
+ "78230005": {
+  "adresse": "Angle rue de Paris, Quai Maurice Berteaux",
+  "ville": "Le Pecq",
+  "cp": "78230",
+  "latitude": 48.896,
+  "longitude": 2.107,
+  "autoroute": false
+ },
+ "78230006": {
+  "adresse": "56 Avenue du Président John Fitzgerald Kennedy",
+  "ville": "Le Pecq",
+  "cp": "78230",
+  "latitude": 48.879081594009,
+  "longitude": 2.0969036115051,
+  "autoroute": false
+ },
+ "78241001": {
+  "adresse": "RN 13",
+  "ville": "Chambourcy",
+  "cp": "78240",
+  "latitude": 48.91004,
+  "longitude": 2.03249,
+  "autoroute": false
+ },
+ "78250005": {
+  "adresse": "60 RUE DU VEXIN",
+  "ville": "Hardricourt",
+  "cp": "78250",
+  "latitude": 49.010748106364005,
+  "longitude": 1.89970605751,
+  "autoroute": false
+ },
+ "78250006": {
+  "adresse": "RD 28",
+  "ville": "Tessancourt-sur-Aubette",
+  "cp": "78250",
+  "latitude": 49.0126,
+  "longitude": 1.9093,
+  "autoroute": false
+ },
+ "78260001": {
+  "adresse": "3 avenue Wolfgang Amadeus Mozart",
+  "ville": "ACHERES",
+  "cp": "78260",
+  "latitude": 48.961637,
+  "longitude": 2.058439,
+  "autoroute": false
+ },
+ "78270002": {
+  "adresse": "RN 13 RTE D'EVREUX",
+  "ville": "Chaufour-lès-Bonnières",
+  "cp": "78270",
+  "latitude": 49.02,
+  "longitude": 1.489,
+  "autoroute": false
+ },
+ "78280003": {
+  "adresse": "10 AV DE L'EUROPE",
+  "ville": "Guyancourt",
+  "cp": "78280",
+  "latitude": 48.77,
+  "longitude": 2.06,
+  "autoroute": false
+ },
+ "78280004": {
+  "adresse": "VOIE E8 LES SAULES - Avenue du 8 Mai 1945",
+  "ville": "Guyancourt",
+  "cp": "78280",
+  "latitude": 48.785,
+  "longitude": 2.06,
+  "autoroute": false
+ },
+ "78290001": {
+  "adresse": "22 Avenue du Général de Gaulle",
+  "ville": "Croissy-sur-Seine",
+  "cp": "78290",
+  "latitude": 48.8818,
+  "longitude": 2.14025,
+  "autoroute": false
+ },
+ "78290003": {
+  "adresse": "46 RUE DES PONTS",
+  "ville": "Croissy-sur-Seine",
+  "cp": "78290",
+  "latitude": 48.875,
+  "longitude": 2.14,
+  "autoroute": false
+ },
+ "78300003": {
+  "adresse": "Rue de la Reine Blanche",
+  "ville": "Carrières-sous-Poissy",
+  "cp": "78955",
+  "latitude": 48.942,
+  "longitude": 2.029,
+  "autoroute": false
+ },
+ "78300011": {
+  "adresse": "45 AV DE LA MALADRERIE",
+  "ville": "POISSY",
+  "cp": "78300",
+  "latitude": 48.921,
+  "longitude": 2.034,
+  "autoroute": false
+ },
+ "78310001": {
+  "adresse": "RN10",
+  "ville": "Coignières",
+  "cp": "78310",
+  "latitude": 48.745,
+  "longitude": 1.922,
+  "autoroute": false
+ },
+ "78310006": {
+  "adresse": "AVENUE DE LANGRES",
+  "ville": "Maurepas",
+  "cp": "78310",
+  "latitude": 48.762,
+  "longitude": 1.946,
+  "autoroute": false
+ },
+ "78310007": {
+  "adresse": "222/224 ROUTE NATIONALE 10",
+  "ville": "Coignières",
+  "cp": "78310",
+  "latitude": 48.744,
+  "longitude": 1.915,
+  "autoroute": false
+ },
+ "78318001": {
+  "adresse": "Avenue Gutenberg",
+  "ville": "Maurepas",
+  "cp": "78310",
+  "latitude": 48.764,
+  "longitude": 1.914,
+  "autoroute": false
+ },
+ "78320001": {
+  "adresse": "3 Rue de Versailles",
+  "ville": "Le Mesnil-Saint-Denis",
+  "cp": "78320",
+  "latitude": 48.745,
+  "longitude": 1.963,
+  "autoroute": false
+ },
+ "78330003": {
+  "adresse": "30 RUE DE LA DEMENERIE",
+  "ville": "Fontenay-le-Fleury",
+  "cp": "78330",
+  "latitude": 48.811,
+  "longitude": 2.041,
+  "autoroute": false
+ },
+ "78340004": {
+  "adresse": "Avenue Henri Barbusse",
+  "ville": "Les Clayes-sous-Bois",
+  "cp": "78340",
+  "latitude": 48.829,
+  "longitude": 1.985,
+  "autoroute": false
+ },
+ "78340005": {
+  "adresse": "RUE DE LA POINTE DE L'ANGE- RD",
+  "ville": "Les Clayes-sous-Bois",
+  "cp": "78340",
+  "latitude": 48.829,
+  "longitude": 1.994,
+  "autoroute": false
+ },
+ "78350002": {
+  "adresse": "AUTOROUTE A86",
+  "ville": "Jouy-en-Josas",
+  "cp": "78350",
+  "latitude": 48.780582855606006,
+  "longitude": 2.1731592564109,
+  "autoroute": true
+ },
+ "78360001": {
+  "adresse": "280 Avenue Gabriel Péri",
+  "ville": "Montesson",
+  "cp": "78360",
+  "latitude": 48.92979,
+  "longitude": 2.14502,
+  "autoroute": false
+ },
+ "78360002": {
+  "adresse": "40 Avenue Gabriel Péri",
+  "ville": "Montesson",
+  "cp": "78360",
+  "latitude": 48.90695,
+  "longitude": 2.1164,
+  "autoroute": false
+ },
+ "78360004": {
+  "adresse": "150 AVE PAUL DOUMER",
+  "ville": "Montesson",
+  "cp": "78360",
+  "latitude": 48.909,
+  "longitude": 2.159,
+  "autoroute": false
+ },
+ "78370001": {
+  "adresse": "centre commerciale Brigitte",
+  "ville": "Plaisir",
+  "cp": "78370",
+  "latitude": 48.827,
+  "longitude": 1.948,
+  "autoroute": false
+ },
+ "78370002": {
+  "adresse": "CD 161",
+  "ville": "Plaisir",
+  "cp": "78370",
+  "latitude": 48.829,
+  "longitude": 1.958,
+  "autoroute": false
+ },
+ "78380004": {
+  "adresse": "58 QUAI BOISSY D'ANGLAS",
+  "ville": "Bougival",
+  "cp": "78380",
+  "latitude": 48.868490000799994,
+  "longitude": 2.13183308716,
+  "autoroute": false
+ },
+ "78380005": {
+  "adresse": "12 AV JEAN MOULIN",
+  "ville": "Bougival",
+  "cp": "78380",
+  "latitude": 48.857,
+  "longitude": 2.139,
+  "autoroute": false
+ },
+ "78390003": {
+  "adresse": "11 Avenue Jean Jaurès",
+  "ville": "Bois-d'Arcy",
+  "cp": "78390",
+  "latitude": 48.8,
+  "longitude": 2.038,
+  "autoroute": false
+ },
+ "78390005": {
+  "adresse": "RN 12 ROUTE DE DREUX",
+  "ville": "Bois-d'Arcy",
+  "cp": "78390",
+  "latitude": 48.798841163765,
+  "longitude": 2.0034336831272,
+  "autoroute": false
+ },
+ "78390006": {
+  "adresse": "41 BIS RUE PAUL VAILLANT COUTURI",
+  "ville": "Bois-d'Arcy",
+  "cp": "78390",
+  "latitude": 48.802,
+  "longitude": 2.024,
+  "autoroute": false
+ },
+ "78400004": {
+  "adresse": "133 AV DU MARECHAL FOCH",
+  "ville": "Chatou",
+  "cp": "78400",
+  "latitude": 48.892,
+  "longitude": 2.144,
+  "autoroute": false
+ },
+ "78410002": {
+  "adresse": "Route Renault",
+  "ville": "Flins-sur-Seine",
+  "cp": "78410",
+  "latitude": 48.96627,
+  "longitude": 1.86664,
+  "autoroute": false
+ },
+ "78410004": {
+  "adresse": "44 AVENUE DE L UNION",
+  "ville": "Aubergenville",
+  "cp": "78410",
+  "latitude": 48.96,
+  "longitude": 1.843,
+  "autoroute": false
+ },
+ "78420004": {
+  "adresse": "104 RTE DE CHATOU",
+  "ville": "Carrières-sur-Seine",
+  "cp": "78420",
+  "latitude": 48.904,
+  "longitude": 2.167,
+  "autoroute": false
+ },
+ "78430005": {
+  "adresse": "9 TER QUAI CONTI RN 13",
+  "ville": "Louveciennes",
+  "cp": "78430",
+  "latitude": 48.875,
+  "longitude": 2.119,
+  "autoroute": false
+ },
+ "78440001": {
+  "adresse": "Avenue de Paris",
+  "ville": "Gargenville",
+  "cp": "78440",
+  "latitude": 48.98801,
+  "longitude": 1.82021,
+  "autoroute": false
+ },
+ "78450001": {
+  "adresse": "Avenue Nagelmackers.",
+  "ville": "Villepreux",
+  "cp": "78450",
+  "latitude": 48.81909,
+  "longitude": 2.00271,
+  "autoroute": false
+ },
+ "78470001": {
+  "adresse": "PLACE DE BEAUPLAN",
+  "ville": "Saint-Rémy-lès-Chevreuse",
+  "cp": "78470",
+  "latitude": 48.71616,
+  "longitude": 2.08493,
+  "autoroute": false
+ },
+ "78480001": {
+  "adresse": "4 Rue des Rosiers",
+  "ville": "Verneuil-sur-Seine",
+  "cp": "78480",
+  "latitude": 48.986,
+  "longitude": 1.969,
+  "autoroute": false
+ },
+ "78480004": {
+  "adresse": "7 BD GEORGES CLEMENCEAU",
+  "ville": "Verneuil-sur-Seine",
+  "cp": "78480",
+  "latitude": 48.978,
+  "longitude": 1.978,
+  "autoroute": false
+ },
+ "78480005": {
+  "adresse": "4 Rue des Rosiers",
+  "ville": "Verneuil-sur-Seine",
+  "cp": "78480",
+  "latitude": 48.985735920976,
+  "longitude": 1.9689157099464,
+  "autoroute": false
+ },
+ "78490002": {
+  "adresse": "av arbre quenée",
+  "ville": "Méré",
+  "cp": "78490",
+  "latitude": 48.801553211788004,
+  "longitude": 1.8208143438025,
+  "autoroute": false
+ },
+ "78500001": {
+  "adresse": "AVENUE ROBERT SHUMANN",
+  "ville": "SARTROUVILLE",
+  "cp": "78500",
+  "latitude": 48.94808,
+  "longitude": 2.19823,
+  "autoroute": false
+ },
+ "78520002": {
+  "adresse": "ROUTE NATIONALE 190",
+  "ville": "Limay",
+  "cp": "78520",
+  "latitude": 48.99053,
+  "longitude": 1.75712,
+  "autoroute": false
+ },
+ "78520004": {
+  "adresse": "60 AV.DE LA PAIX",
+  "ville": "Limay",
+  "cp": "78520",
+  "latitude": 48.993,
+  "longitude": 1.744,
+  "autoroute": false
+ },
+ "78530001": {
+  "adresse": "Avenue guyemer",
+  "ville": "Buc",
+  "cp": "78530",
+  "latitude": 48.765,
+  "longitude": 2.127,
+  "autoroute": false
+ },
+ "78540001": {
+  "adresse": "Rue de la Grosse Pierre",
+  "ville": "Vernouillet",
+  "cp": "78540",
+  "latitude": 48.976,
+  "longitude": 1.99544,
+  "autoroute": false
+ },
+ "78550004": {
+  "adresse": "RN12 E12-LE VAL RAYMOND",
+  "ville": "Maulette",
+  "cp": "78550",
+  "latitude": 48.793,
+  "longitude": 1.631,
+  "autoroute": false
+ },
+ "78550005": {
+  "adresse": "RN 12 - LA PRAIRIE",
+  "ville": "Maulette",
+  "cp": "78550",
+  "latitude": 48.792,
+  "longitude": 1.633,
+  "autoroute": false
+ },
+ "78550006": {
+  "adresse": "Route de Gambais",
+  "ville": "Maulette",
+  "cp": "78550",
+  "latitude": 48.791,
+  "longitude": 1.628,
+  "autoroute": false
+ },
+ "78550007": {
+  "adresse": "Lieu-dit La Porte d'Épernon - 16 route d'Epernon, D61",
+  "ville": "Maulette",
+  "cp": "78550",
+  "latitude": 48.78715,
+  "longitude": 1.60538,
+  "autoroute": false
+ },
+ "78550009": {
+  "adresse": "22 AVENUE GERARD ANNEL - D912",
+  "ville": "Maulette",
+  "cp": "78550",
+  "latitude": 48.793,
+  "longitude": 1.62,
+  "autoroute": false
+ },
+ "78560004": {
+  "adresse": "4 AVENUE SIMON VOUET",
+  "ville": "Le Port-Marly",
+  "cp": "78560",
+  "latitude": 48.878,
+  "longitude": 2.115,
+  "autoroute": false
+ },
+ "78570001": {
+  "adresse": "CD55 ROUTE DE POISSY CHANTELOUP",
+  "ville": "Chanteloup-les-Vignes",
+  "cp": "78570",
+  "latitude": 48.976,
+  "longitude": 2.043,
+  "autoroute": false
+ },
+ "78570005": {
+  "adresse": "RUE DE TRIEL",
+  "ville": "ANDRESY",
+  "cp": "78570",
+  "latitude": 48.976091,
+  "longitude": 2.046134,
+  "autoroute": false
+ },
+ "78580001": {
+  "adresse": "67 Boulevard Paul Barre",
+  "ville": "MAULE",
+  "cp": "78580",
+  "latitude": 48.912,
+  "longitude": 1.852,
+  "autoroute": false
+ },
+ "78590003": {
+  "adresse": "3 Rue André Lebourblanc",
+  "ville": "Noisy-le-Roi",
+  "cp": "78590",
+  "latitude": 48.842,
+  "longitude": 2.068,
+  "autoroute": false
+ },
+ "78600002": {
+  "adresse": "18 Avenue du Général de Gaulle",
+  "ville": "Maisons-Laffitte",
+  "cp": "78600",
+  "latitude": 48.945,
+  "longitude": 2.143,
+  "autoroute": false
+ },
+ "78600004": {
+  "adresse": "101 AV.DE POISSY - RN.306",
+  "ville": "Le Mesnil-le-Roi",
+  "cp": "78600",
+  "latitude": 48.943,
+  "longitude": 2.129,
+  "autoroute": false
+ },
+ "78610002": {
+  "adresse": "57 Rue de Chartres",
+  "ville": "Le Perray en Yvelines",
+  "cp": "78610",
+  "latitude": 48.685,
+  "longitude": 1.846,
+  "autoroute": false
+ },
+ "78610003": {
+  "adresse": "57 Rue de Chartres",
+  "ville": "Le Perray-en-Yvelines",
+  "cp": "78610",
+  "latitude": 48.684,
+  "longitude": 1.846,
+  "autoroute": false
+ },
+ "78630004": {
+  "adresse": "116 Avenue Pasteur",
+  "ville": "Orgeval",
+  "cp": "78630",
+  "latitude": 48.925,
+  "longitude": 1.976,
+  "autoroute": false
+ },
+ "78630008": {
+  "adresse": "AUTOROUTE A13 - AIRE DE MORAINVILLIERS SUD",
+  "ville": "Morainvilliers",
+  "cp": "78630",
+  "latitude": 48.94070118,
+  "longitude": 1.95295914,
+  "autoroute": true
+ },
+ "78630009": {
+  "adresse": "AUTOROUTE A13 - AIRE DE MORAINVILLIERS NORD",
+  "ville": "Morainvilliers",
+  "cp": "78630",
+  "latitude": 48.940636390951,
+  "longitude": 1.9546125318413001,
+  "autoroute": true
+ },
+ "78630010": {
+  "adresse": "CC ART DE VIVRE - CD 113",
+  "ville": "Orgeval",
+  "cp": "78630",
+  "latitude": 48.92529,
+  "longitude": 1.99188,
+  "autoroute": false
+ },
+ "78630011": {
+  "adresse": "1986 ROUTE DE 40 SOUS - RN113",
+  "ville": "Orgeval",
+  "cp": "78630",
+  "latitude": 48.925,
+  "longitude": 1.993,
+  "autoroute": false
+ },
+ "78650002": {
+  "adresse": "RD.191",
+  "ville": "Beynes",
+  "cp": "78650",
+  "latitude": 48.85,
+  "longitude": 1.877,
+  "autoroute": false
+ },
+ "78660003": {
+  "adresse": "1 Rue de Boinville",
+  "ville": "Ablis",
+  "cp": "78660",
+  "latitude": 48.515054663739,
+  "longitude": 1.8381448602102002,
+  "autoroute": false
+ },
+ "78660004": {
+  "adresse": "RN 10 HAMEAU DE L'ABBE",
+  "ville": "Prunay-en-Yvelines",
+  "cp": "78660",
+  "latitude": 48.571,
+  "longitude": 1.832,
+  "autoroute": false
+ },
+ "78680002": {
+  "adresse": "30 Avenue du Professeur Emile SERGENT",
+  "ville": "Verneuil-sur-Seine",
+  "cp": "78680",
+  "latitude": 48.979,
+  "longitude": 1.955,
+  "autoroute": false
+ },
+ "78680004": {
+  "adresse": "ROUTE DE GARGENVILLE",
+  "ville": "Épône",
+  "cp": "78680",
+  "latitude": 48.961,
+  "longitude": 1.812,
+  "autoroute": false
+ },
+ "78690002": {
+  "adresse": "lieudit le village",
+  "ville": "Les Essarts-le-Roi",
+  "cp": "78690",
+  "latitude": 48.714,
+  "longitude": 1.926,
+  "autoroute": false
+ },
+ "78690003": {
+  "adresse": "37- RN 10",
+  "ville": "Les Essarts-le-Roi",
+  "cp": "78690",
+  "latitude": 48.718,
+  "longitude": 1.883,
+  "autoroute": false
+ },
+ "78700001": {
+  "adresse": "109 Rue de l'Ambassadeur",
+  "ville": "CONFLANS-SAINTE-HONORINE",
+  "cp": "78700",
+  "latitude": 49.011,
+  "longitude": 2.097,
+  "autoroute": false
+ },
+ "78700002": {
+  "adresse": "10 Place de la Liberté et du 8 Mai 1945",
+  "ville": "Conflans-Sainte-Honorine",
+  "cp": "78700",
+  "latitude": 49.00645,
+  "longitude": 2.11856,
+  "autoroute": false
+ },
+ "78700003": {
+  "adresse": "188 Avenue du Maréchal Foch",
+  "ville": "Conflans-Sainte-Honorine",
+  "cp": "78700",
+  "latitude": 49.006,
+  "longitude": 2.113,
+  "autoroute": false
+ },
+ "78700010": {
+  "adresse": "184 RN HAUTES COUTURES",
+  "ville": "Conflans-Sainte-Honorine",
+  "cp": "78700",
+  "latitude": 48.995,
+  "longitude": 2.08,
+  "autoroute": false
+ },
+ "78700011": {
+  "adresse": "ROUTE NATIONALE 184",
+  "ville": "Conflans-Sainte-Honorine",
+  "cp": "78700",
+  "latitude": 48.995,
+  "longitude": 2.081,
+  "autoroute": false
+ },
+ "78700012": {
+  "adresse": "109 rue de l'Ambassadeur",
+  "ville": "Conflans-Sainte-Honorine",
+  "cp": "78700",
+  "latitude": 49.009,
+  "longitude": 2.105,
+  "autoroute": false
+ },
+ "78702001": {
+  "adresse": "Rue des Belles Hâtes",
+  "ville": "CONFLANS-SAINTE-HONORINE",
+  "cp": "78700",
+  "latitude": 49.009,
+  "longitude": 2.086,
+  "autoroute": false
+ },
+ "78710004": {
+  "adresse": "Aire de Rosny Nord - Autoroute A13 - Sens Paris",
+  "ville": "Rosny-sur-Seine",
+  "cp": "78710",
+  "latitude": 48.993,
+  "longitude": 1.634,
+  "autoroute": true
+ },
+ "78710005": {
+  "adresse": "A13 Aire de Rosny Sud",
+  "ville": "Rosny-sur-Seine",
+  "cp": "78710",
+  "latitude": 48.992,
+  "longitude": 1.632,
+  "autoroute": true
+ },
+ "78730001": {
+  "adresse": "Rue du Docteur Rémond",
+  "ville": "Saint-Arnoult-en-Yvelines",
+  "cp": "78730",
+  "latitude": 48.582,
+  "longitude": 1.937,
+  "autoroute": false
+ },
+ "78730002": {
+  "adresse": "Rue du Docteur Rémond",
+  "ville": "Saint-Arnoult-en-Yvelines",
+  "cp": "78730",
+  "latitude": 48.582262061923,
+  "longitude": 1.9368963590731,
+  "autoroute": false
+ },
+ "78760004": {
+  "adresse": "32 ROUTE DU PONTEL",
+  "ville": "Jouars-Pontchartrain",
+  "cp": "78760",
+  "latitude": 48.804,
+  "longitude": 1.896,
+  "autoroute": false
+ },
+ "78770001": {
+  "adresse": "4 Route de VERSAILLES",
+  "ville": "Thoiry",
+  "cp": "78770",
+  "latitude": 48.865757640000005,
+  "longitude": 1.79757381,
+  "autoroute": false
+ },
+ "78790001": {
+  "adresse": "10 place de la mairie",
+  "ville": "Septeuil",
+  "cp": "78790",
+  "latitude": 48.892,
+  "longitude": 1.678,
+  "autoroute": false
+ },
+ "78800001": {
+  "adresse": "108 Boulevard Émile Zola",
+  "ville": "Bezons",
+  "cp": "78800",
+  "latitude": 48.924,
+  "longitude": 2.205,
+  "autoroute": false
+ },
+ "78800004": {
+  "adresse": "138 BOULEVARD JEAN JAURES",
+  "ville": "Houilles",
+  "cp": "78800",
+  "latitude": 48.922,
+  "longitude": 2.202,
+  "autoroute": false
+ },
+ "78800006": {
+  "adresse": "136 RUE HENRI BARBUSSE",
+  "ville": "Houilles",
+  "cp": "78800",
+  "latitude": 48.932,
+  "longitude": 2.182,
+  "autoroute": false
+ },
+ "78820001": {
+  "adresse": "233, Avenue de Paris",
+  "ville": "Juziers",
+  "cp": "78820",
+  "latitude": 48.98981,
+  "longitude": 1.83454,
+  "autoroute": false
+ },
+ "78840003": {
+  "adresse": "2 Rue Charles de Gaulle",
+  "ville": "Freneuse",
+  "cp": "78840",
+  "latitude": 49.039,
+  "longitude": 1.592,
+  "autoroute": false
+ },
+ "78840004": {
+  "adresse": "rue des voies vaches",
+  "ville": "Freneuse",
+  "cp": "78840",
+  "latitude": 49.0371,
+  "longitude": 1.59298,
+  "autoroute": false
+ },
+ "78885001": {
+  "adresse": "PLACE JOEL LE THEULE",
+  "ville": "Montigny-le-Bretonneux",
+  "cp": "78180",
+  "latitude": 48.78547,
+  "longitude": 2.04233,
+  "autoroute": false
+ },
+ "78890005": {
+  "adresse": "27 ROUTE DE LA GARE",
+  "ville": "Garancières",
+  "cp": "78890",
+  "latitude": 48.811745544633,
+  "longitude": 1.7636981628975,
+  "autoroute": false
+ },
+ "78910001": {
+  "adresse": "17 rue de la vallée Jean Leloup - Route de Béhoust",
+  "ville": "Orgerus",
+  "cp": "78910",
+  "latitude": 48.834468619511,
+  "longitude": 1.70957925703,
+  "autoroute": false
+ },
+ "78920004": {
+  "adresse": "CHEMIN DEPARTEMENTAL 43",
+  "ville": "Ecquevilly",
+  "cp": "78920",
+  "latitude": 48.971,
+  "longitude": 1.919,
+  "autoroute": false
+ },
+ "78940001": {
+  "adresse": "Route Nationale",
+  "ville": "La Queue-les-Yvelines",
+  "cp": "78940",
+  "latitude": 48.80349960666899,
+  "longitude": 1.782318988474,
+  "autoroute": false
+ },
+ "78955001": {
+  "adresse": "55, Route d'Andresy",
+  "ville": "Carrières-sous-Poissy",
+  "cp": "78955",
+  "latitude": 48.956,
+  "longitude": 2.042,
+  "autoroute": false
+ },
+ "78960001": {
+  "adresse": "RUE AUX FLEURS",
+  "ville": "Voisins-le-Bretonneux",
+  "cp": "78960",
+  "latitude": 48.75584,
+  "longitude": 2.05473,
+  "autoroute": false
+ },
+ "78960004": {
+  "adresse": "CD 36",
+  "ville": "Voisins-le-Bretonneux",
+  "cp": "78960",
+  "latitude": 48.762,
+  "longitude": 2.042,
+  "autoroute": false
+ },
+ "78970001": {
+  "adresse": "6 AVENUE DE LA GARE",
+  "ville": "Mézières-sur-Seine",
+  "cp": "78970",
+  "latitude": 48.96147,
+  "longitude": 1.80771,
+  "autoroute": false
+ },
+ "78980001": {
+  "adresse": "31 rue René Dhal",
+  "ville": "Bréval",
+  "cp": "78980",
+  "latitude": 48.945,
+  "longitude": 1.524,
+  "autoroute": false
+ },
+ "78980002": {
+  "adresse": "39 ROUTE DE MANTES",
+  "ville": "Longnes",
+  "cp": "78980",
+  "latitude": 48.923,
+  "longitude": 1.591,
+  "autoroute": false
+ },
+ "78990010": {
+  "adresse": "ROND-POINT DE L'HOTEL DE VILLE",
+  "ville": "Élancourt",
+  "cp": "78990",
+  "latitude": 48.768,
+  "longitude": 1.952,
+  "autoroute": false
+ },
+ "90160002": {
+  "adresse": "Route Nationale 188 déviée",
+  "ville": "Champlan",
+  "cp": "91160",
+  "latitude": 48.709386808774,
+  "longitude": 2.2621625463069,
+  "autoroute": false
+ },
+ "91000001": {
+  "adresse": "RUE DE VILLEROY",
+  "ville": "Bondoufle",
+  "cp": "91070",
+  "latitude": 48.613,
+  "longitude": 2.377,
+  "autoroute": false
+ },
+ "91000004": {
+  "adresse": "BD DES CHAMPS ELYSEES",
+  "ville": "Évry-Courcouronnes",
+  "cp": "91000",
+  "latitude": 48.639,
+  "longitude": 2.427,
+  "autoroute": false
+ },
+ "91000007": {
+  "adresse": "BOULEVARD DES COQUIBUS",
+  "ville": "Évry-Courcouronnes",
+  "cp": "91000",
+  "latitude": 48.624,
+  "longitude": 2.441,
+  "autoroute": false
+ },
+ "91080001": {
+  "adresse": "7 Av. de l'Orme À Martin",
+  "ville": "Évry-Courcouronnes",
+  "cp": "91080",
+  "latitude": 48.631102538440004,
+  "longitude": 2.4172928260082998,
+  "autoroute": false
+ },
+ "91090001": {
+  "adresse": "Rue de Corbeil",
+  "ville": "Lisses",
+  "cp": "91090",
+  "latitude": 48.59986,
+  "longitude": 2.4344,
+  "autoroute": false
+ },
+ "91100014": {
+  "adresse": "AUTOROUTE A6 - AIRE DES LISSES",
+  "ville": "Villabé",
+  "cp": "91100",
+  "latitude": 48.593070352800005,
+  "longitude": 2.44276477061,
+  "autoroute": true
+ },
+ "91100015": {
+  "adresse": "AUTOROUTE A6 - AIRE DE VILLABÉ",
+  "ville": "Villabé",
+  "cp": "91100",
+  "latitude": 48.594,
+  "longitude": 2.444,
+  "autoroute": true
+ },
+ "91100016": {
+  "adresse": "RUE SIGMUND FREUD",
+  "ville": "Corbeil-Essonnes",
+  "cp": "91100",
+  "latitude": 48.608,
+  "longitude": 2.449,
+  "autoroute": false
+ },
+ "91100017": {
+  "adresse": "RN 104 Aire Des Chevreaux",
+  "ville": "Saint-Germain-lès-Corbeil",
+  "cp": "91250",
+  "latitude": 48.63,
+  "longitude": 2.487,
+  "autoroute": true
+ },
+ "91100019": {
+  "adresse": "46 avenue du 8 mai 1945",
+  "ville": "Corbeil-Essonnes",
+  "cp": "91100",
+  "latitude": 48.611,
+  "longitude": 2.452,
+  "autoroute": false
+ },
+ "91100021": {
+  "adresse": "18 Boulevard Jean jaures",
+  "ville": "CORBEIL ESSONNES",
+  "cp": "91100",
+  "latitude": 48.606,
+  "longitude": 2.466,
+  "autoroute": false
+ },
+ "91100022": {
+  "adresse": "51 AVENUE DU 8 MAI 1945",
+  "ville": "Corbeil-Essonnes",
+  "cp": "91100",
+  "latitude": 48.611,
+  "longitude": 2.45,
+  "autoroute": false
+ },
+ "91130003": {
+  "adresse": "38 RUE PIERRE BROSSOLETTE",
+  "ville": "Ris-Orangis",
+  "cp": "91130",
+  "latitude": 48.648,
+  "longitude": 2.408,
+  "autoroute": false
+ },
+ "91130006": {
+  "adresse": "75 RUE DE LA LIBERATION",
+  "ville": "Ris-Orangis",
+  "cp": "91130",
+  "latitude": 48.64729,
+  "longitude": 2.41893,
+  "autoroute": false
+ },
+ "91130007": {
+  "adresse": "RN7 RUE ALBERT REMY",
+  "ville": "Ris-Orangis",
+  "cp": "91130",
+  "latitude": 48.657,
+  "longitude": 2.407,
+  "autoroute": false
+ },
+ "91130008": {
+  "adresse": "RN7 DOMAINE DE L'AUNETTE",
+  "ville": "Ris-Orangis",
+  "cp": "91130",
+  "latitude": 48.648,
+  "longitude": 2.417,
+  "autoroute": false
+ },
+ "91140002": {
+  "adresse": "CHEMIN DE BRIIS CD 59",
+  "ville": "Villebon-sur-Yvette",
+  "cp": "91140",
+  "latitude": 48.705,
+  "longitude": 2.254,
+  "autoroute": false
+ },
+ "91140003": {
+  "adresse": "Réservée aux Membres Costco, 3 avenue de Bréhat",
+  "ville": "Villebon-sur-Yvette",
+  "cp": "91140",
+  "latitude": 48.687,
+  "longitude": 2.223,
+  "autoroute": false
+ },
+ "91150007": {
+  "adresse": "RN20 - Ville Sauvage",
+  "ville": "Étampes",
+  "cp": "91150",
+  "latitude": 48.40881,
+  "longitude": 2.12543,
+  "autoroute": false
+ },
+ "91150008": {
+  "adresse": "50 Rue des Lys",
+  "ville": "Étampes",
+  "cp": "91150",
+  "latitude": 48.441,
+  "longitude": 2.138,
+  "autoroute": false
+ },
+ "91150010": {
+  "adresse": "32 Boulevard Saint-Michel",
+  "ville": "Étampes",
+  "cp": "91150",
+  "latitude": 48.44176,
+  "longitude": 2.17016,
+  "autoroute": false
+ },
+ "91150012": {
+  "adresse": "RN 191 / AV COQUERIVE",
+  "ville": "Étampes",
+  "cp": "91150",
+  "latitude": 48.434,
+  "longitude": 2.172,
+  "autoroute": false
+ },
+ "91150013": {
+  "adresse": "94 BLD ST MICHEL",
+  "ville": "Morigny-Champigny",
+  "cp": "91150",
+  "latitude": 48.452,
+  "longitude": 2.173,
+  "autoroute": false
+ },
+ "91150014": {
+  "adresse": "Avenue de Bonnevaux",
+  "ville": "Étampes",
+  "cp": "91150",
+  "latitude": 48.42907,
+  "longitude": 2.15983,
+  "autoroute": false
+ },
+ "91160006": {
+  "adresse": "Avenue de la Division Leclerc N20",
+  "ville": "Ballainvilliers",
+  "cp": "91160",
+  "latitude": 48.669,
+  "longitude": 2.28,
+  "autoroute": false
+ },
+ "91160009": {
+  "adresse": "31 ROUTE D'ORLEANS",
+  "ville": "Ballainvilliers",
+  "cp": "91160",
+  "latitude": 48.677,
+  "longitude": 2.282,
+  "autoroute": false
+ },
+ "91160010": {
+  "adresse": "1 rue du pont neuf",
+  "ville": "Saulx-les-Chartreux",
+  "cp": "91160",
+  "latitude": 48.69407,
+  "longitude": 2.28195,
+  "autoroute": false
+ },
+ "91170003": {
+  "adresse": "Route de Fleury",
+  "ville": "Viry-Châtillon",
+  "cp": "91170",
+  "latitude": 48.662,
+  "longitude": 2.375,
+  "autoroute": false
+ },
+ "91170006": {
+  "adresse": "RN 445 / 29 ROUTE DE FLEURY",
+  "ville": "Viry-Châtillon",
+  "cp": "91170",
+  "latitude": 48.653,
+  "longitude": 2.369,
+  "autoroute": false
+ },
+ "91170007": {
+  "adresse": "158 RN 7",
+  "ville": "Juvisy-sur-Orge",
+  "cp": "91170",
+  "latitude": 48.684,
+  "longitude": 2.376,
+  "autoroute": false
+ },
+ "91180001": {
+  "adresse": "RN 20",
+  "ville": "Saint-Germain-lès-Arpajon",
+  "cp": "91180",
+  "latitude": 48.603,
+  "longitude": 2.248,
+  "autoroute": false
+ },
+ "91180002": {
+  "adresse": "Rue de Chanteloup",
+  "ville": "Saint-Germain-lès-Arpajon",
+  "cp": "91180",
+  "latitude": 48.596,
+  "longitude": 2.254,
+  "autoroute": false
+ },
+ "91180007": {
+  "adresse": "RN 20",
+  "ville": "Saint-Germain-lès-Arpajon",
+  "cp": "91180",
+  "latitude": 48.60945,
+  "longitude": 2.25264,
+  "autoroute": false
+ },
+ "91190001": {
+  "adresse": "CHEVRY BELLEVILLE",
+  "ville": "Gometz-la-Ville",
+  "cp": "91190",
+  "latitude": 48.69112,
+  "longitude": 2.11512,
+  "autoroute": false
+ },
+ "91190009": {
+  "adresse": "2 Route de Gometz",
+  "ville": "Gif-sur-Yvette",
+  "cp": "91190",
+  "latitude": 48.685,
+  "longitude": 2.124,
+  "autoroute": false
+ },
+ "91190011": {
+  "adresse": "155 AVENUE DU GENERAL LECLERC",
+  "ville": "Gif-sur-Yvette",
+  "cp": "91190",
+  "latitude": 48.70346,
+  "longitude": 2.10705,
+  "autoroute": false
+ },
+ "91190012": {
+  "adresse": "27 AV DU GENERAL LECLERC",
+  "ville": "Gif-sur-Yvette",
+  "cp": "91190",
+  "latitude": 48.703,
+  "longitude": 2.128,
+  "autoroute": false
+ },
+ "91200001": {
+  "adresse": "180 ROUTE NATIONALE 7",
+  "ville": "Athis-Mons",
+  "cp": "91200",
+  "latitude": 48.71101,
+  "longitude": 2.37215,
+  "autoroute": false
+ },
+ "91200006": {
+  "adresse": "38 AV DE MORANGIS",
+  "ville": "Athis-Mons",
+  "cp": "91200",
+  "latitude": 48.706,
+  "longitude": 2.369,
+  "autoroute": false
+ },
+ "91210007": {
+  "adresse": "70 BLD HENRI BARBUSSE",
+  "ville": "Draveil",
+  "cp": "91210",
+  "latitude": 48.676,
+  "longitude": 2.411,
+  "autoroute": false
+ },
+ "91210008": {
+  "adresse": "108 AV DU GENERAL DE GAULLE",
+  "ville": "Draveil",
+  "cp": "91210",
+  "latitude": 48.687,
+  "longitude": 2.401,
+  "autoroute": false
+ },
+ "91210009": {
+  "adresse": "6 AVENUE DE L'EUROPE",
+  "ville": "Draveil",
+  "cp": "91210",
+  "latitude": 48.681,
+  "longitude": 2.429,
+  "autoroute": false
+ },
+ "91220001": {
+  "adresse": "CCIAL MAISON NEUVE",
+  "ville": "Brétigny-sur-Orge",
+  "cp": "91220",
+  "latitude": 48.587,
+  "longitude": 2.304,
+  "autoroute": false
+ },
+ "91220005": {
+  "adresse": "CHEMIN DEPARTEMENTAL 19",
+  "ville": "Le Plessis-Pâté",
+  "cp": "91220",
+  "latitude": 48.608,
+  "longitude": 2.331,
+  "autoroute": false
+ },
+ "91230001": {
+  "adresse": "105 Avenue de la République",
+  "ville": "Montgeron",
+  "cp": "91230",
+  "latitude": 48.703,
+  "longitude": 2.463,
+  "autoroute": false
+ },
+ "91230003": {
+  "adresse": "72 Avenue Jean Jaurès",
+  "ville": "Montgeron",
+  "cp": "91230",
+  "latitude": 48.716,
+  "longitude": 2.446,
+  "autoroute": false
+ },
+ "91230005": {
+  "adresse": "RN 6",
+  "ville": "Montgeron",
+  "cp": "91230",
+  "latitude": 48.691,
+  "longitude": 2.454,
+  "autoroute": false
+ },
+ "91240003": {
+  "adresse": "ROUTE DE LA BOELE",
+  "ville": "Saint-Michel-sur-Orge",
+  "cp": "91240",
+  "latitude": 48.63,
+  "longitude": 2.297,
+  "autoroute": false
+ },
+ "91250001": {
+  "adresse": "3 Pl. de l'Europe",
+  "ville": "Saint-Germain-lès-Corbeil",
+  "cp": "91250",
+  "latitude": 48.619592874506004,
+  "longitude": 2.49278393248,
+  "autoroute": false
+ },
+ "91250004": {
+  "adresse": "183 Route de Melun",
+  "ville": "Saintry-sur-Seine",
+  "cp": "91250",
+  "latitude": 48.594,
+  "longitude": 2.503,
+  "autoroute": false
+ },
+ "91250010": {
+  "adresse": "7 AVENUE DU GENERAL LECLERC",
+  "ville": "Saint-Germain-lès-Corbeil",
+  "cp": "91250",
+  "latitude": 48.62613,
+  "longitude": 2.49147,
+  "autoroute": false
+ },
+ "91250011": {
+  "adresse": "LIEUDIT BUTTE DE GRAVOIS RN104",
+  "ville": "Saint-Germain-lès-Corbeil",
+  "cp": "91250",
+  "latitude": 48.631,
+  "longitude": 2.486,
+  "autoroute": true
+ },
+ "91250012": {
+  "adresse": "C.C La Croix Verte, place de l'Europe",
+  "ville": "Saint-Germain-lès-Corbeil",
+  "cp": "91250",
+  "latitude": 48.62,
+  "longitude": 2.493,
+  "autoroute": false
+ },
+ "91260001": {
+  "adresse": "8 Rue de la Longueraie",
+  "ville": "Montgeron",
+  "cp": "91270",
+  "latitude": 48.72,
+  "longitude": 2.442,
+  "autoroute": false
+ },
+ "91260002": {
+  "adresse": "Avenue Camille Desmoulins",
+  "ville": "Juvisy-sur-Orge",
+  "cp": "91260",
+  "latitude": 48.695,
+  "longitude": 2.356,
+  "autoroute": false
+ },
+ "91270002": {
+  "adresse": "5 Avenue Henri Barbusse",
+  "ville": "VIGNEUX-SUR-SEINE",
+  "cp": "91270",
+  "latitude": 48.697,
+  "longitude": 2.415,
+  "autoroute": false
+ },
+ "91270003": {
+  "adresse": "54 Avenue Henri Barbusse",
+  "ville": "Vigneux-sur-Seine",
+  "cp": "91270",
+  "latitude": 48.7,
+  "longitude": 2.42,
+  "autoroute": false
+ },
+ "91280001": {
+  "adresse": "rue Marguerite Yourcenar",
+  "ville": "Saint-Pierre-du-Perray",
+  "cp": "91280",
+  "latitude": 48.614,
+  "longitude": 2.506,
+  "autoroute": false
+ },
+ "91290005": {
+  "adresse": "4 Route de Marolles",
+  "ville": "La Norville",
+  "cp": "91290",
+  "latitude": 48.578,
+  "longitude": 2.258,
+  "autoroute": false
+ },
+ "91290006": {
+  "adresse": "ROUTE DE LIMOURS",
+  "ville": "Arpajon",
+  "cp": "91290",
+  "latitude": 48.6,
+  "longitude": 2.24,
+  "autoroute": false
+ },
+ "91290007": {
+  "adresse": "25 ROUTE D'ORLEANS RN 20",
+  "ville": "Saint-Germain-lès-Arpajon",
+  "cp": "91180",
+  "latitude": 48.603201054200994,
+  "longitude": 2.2478151377558,
+  "autoroute": false
+ },
+ "91300006": {
+  "adresse": "Route de Palaiseau",
+  "ville": "Massy",
+  "cp": "91300",
+  "latitude": 48.729,
+  "longitude": 2.245,
+  "autoroute": false
+ },
+ "91300007": {
+  "adresse": "Avenue de l'Europe",
+  "ville": "Massy",
+  "cp": "91300",
+  "latitude": 48.72615,
+  "longitude": 2.27916,
+  "autoroute": false
+ },
+ "91300019": {
+  "adresse": "190 AVENUE DU MARÉCHAL LECLERC",
+  "ville": "Massy",
+  "cp": "91300",
+  "latitude": 48.739,
+  "longitude": 2.302,
+  "autoroute": false
+ },
+ "91300020": {
+  "adresse": "40 ROUTE DE PALAISEAU",
+  "ville": "Massy",
+  "cp": "91300",
+  "latitude": 48.72852,
+  "longitude": 2.24518,
+  "autoroute": false
+ },
+ "91300022": {
+  "adresse": "VOIE EXPRESS CD 117",
+  "ville": "Massy",
+  "cp": "91300",
+  "latitude": 48.731,
+  "longitude": 2.242,
+  "autoroute": false
+ },
+ "91310002": {
+  "adresse": "Chemin des Échassons",
+  "ville": "Longpont-sur-Orge",
+  "cp": "91310",
+  "latitude": 48.653,
+  "longitude": 2.274,
+  "autoroute": false
+ },
+ "91310004": {
+  "adresse": "3 rue du 8 mai 1945",
+  "ville": "Leuville-sur-Orge",
+  "cp": "91310",
+  "latitude": 48.623,
+  "longitude": 2.267,
+  "autoroute": false
+ },
+ "91350002": {
+  "adresse": "17 ROUTE DE CORBEIL",
+  "ville": "Grigny",
+  "cp": "91350",
+  "latitude": 48.657,
+  "longitude": 2.384,
+  "autoroute": false
+ },
+ "91360003": {
+  "adresse": "ROUTE de Corbeil",
+  "ville": "Épinay-sur-Orge",
+  "cp": "91360",
+  "latitude": 48.66807,
+  "longitude": 2.33793,
+  "autoroute": false
+ },
+ "91360004": {
+  "adresse": "LIAISON CD 25 A CD 17",
+  "ville": "Épinay-sur-Orge",
+  "cp": "91360",
+  "latitude": 48.668495636387995,
+  "longitude": 2.3385703993892997,
+  "autoroute": false
+ },
+ "91370001": {
+  "adresse": "BD DU MARECHAL JUIN",
+  "ville": "Verrières-le-Buisson",
+  "cp": "91370",
+  "latitude": 48.753,
+  "longitude": 2.273,
+  "autoroute": false
+ },
+ "91380004": {
+  "adresse": "7 Avenue Pierre Brossolette",
+  "ville": "Chilly-Mazarin",
+  "cp": "91380",
+  "latitude": 48.701,
+  "longitude": 2.319,
+  "autoroute": false
+ },
+ "91380007": {
+  "adresse": "118 Rue de la Passerelle",
+  "ville": "Chilly-Mazarin",
+  "cp": "91380",
+  "latitude": 48.70076,
+  "longitude": 2.31914,
+  "autoroute": false
+ },
+ "91380009": {
+  "adresse": "10 Rue Pierre Brossolette",
+  "ville": "Chilly-Mazarin",
+  "cp": "91380",
+  "latitude": 48.699,
+  "longitude": 2.303,
+  "autoroute": false
+ },
+ "91380010": {
+  "adresse": "32 AV. PIERRE BROSSOLETTE",
+  "ville": "Chilly-Mazarin",
+  "cp": "91380",
+  "latitude": 48.702,
+  "longitude": 2.32,
+  "autoroute": false
+ },
+ "91380011": {
+  "adresse": "RUE DE LONGJUMEAU RUE AMPERE",
+  "ville": "Chilly-Mazarin",
+  "cp": "91380",
+  "latitude": 48.713,
+  "longitude": 2.298,
+  "autoroute": false
+ },
+ "91380012": {
+  "adresse": "38 ROUTE DE LONGJUMEAU",
+  "ville": "Chilly-Mazarin",
+  "cp": "91380",
+  "latitude": 48.705629088765,
+  "longitude": 2.2962892758557,
+  "autoroute": false
+ },
+ "91390003": {
+  "adresse": "INTERMARCHE FLOTIN",
+  "ville": "Morsang-sur-Orge",
+  "cp": "91390",
+  "latitude": 48.662381537766,
+  "longitude": 2.3592727991082003,
+  "autoroute": false
+ },
+ "91400005": {
+  "adresse": "4 Espace trois quartiers",
+  "ville": "Gometz-la-Ville",
+  "cp": "91400",
+  "latitude": 48.67,
+  "longitude": 2.12,
+  "autoroute": false
+ },
+ "91400008": {
+  "adresse": "17 RUE ARCHANGE",
+  "ville": "Orsay",
+  "cp": "91400",
+  "latitude": 48.69762,
+  "longitude": 2.18628,
+  "autoroute": false
+ },
+ "91410001": {
+  "adresse": "101 Avenue de Paris",
+  "ville": "Dourdan",
+  "cp": "91410",
+  "latitude": 48.531,
+  "longitude": 2.029,
+  "autoroute": false
+ },
+ "91410003": {
+  "adresse": "48 rue Raymond Laubier",
+  "ville": "Dourdan",
+  "cp": "91410",
+  "latitude": 48.528,
+  "longitude": 2.023,
+  "autoroute": false
+ },
+ "91410004": {
+  "adresse": "69 Avenue Charles de Gaulle",
+  "ville": "Morangis",
+  "cp": "91420",
+  "latitude": 48.706,
+  "longitude": 2.343,
+  "autoroute": false
+ },
+ "91420002": {
+  "adresse": "RUE DE SAVIGNY",
+  "ville": "Morangis",
+  "cp": "91420",
+  "latitude": 48.693,
+  "longitude": 2.337,
+  "autoroute": false
+ },
+ "91420004": {
+  "adresse": "avenue blaise pascal",
+  "ville": "Morangis",
+  "cp": "91420",
+  "latitude": 48.69639,
+  "longitude": 2.33401,
+  "autoroute": false
+ },
+ "91430003": {
+  "adresse": "ROUTE NATIONALE 444",
+  "ville": "Igny",
+  "cp": "91430",
+  "latitude": 48.735,
+  "longitude": 2.225,
+  "autoroute": false
+ },
+ "91450001": {
+  "adresse": "Rond Point des Coudray",
+  "ville": "Étiolles",
+  "cp": "91450",
+  "latitude": 48.63882,
+  "longitude": 2.45842,
+  "autoroute": false
+ },
+ "91460008": {
+  "adresse": "ZAC DE LA CROIX DE BELLEJAME",
+  "ville": "Marcoussis",
+  "cp": "91460",
+  "latitude": 48.64065,
+  "longitude": 2.24877,
+  "autoroute": false
+ },
+ "91460013": {
+  "adresse": "N104 LIEUDIT BEAUVERT",
+  "ville": "Marcoussis",
+  "cp": "91460",
+  "latitude": 48.648,
+  "longitude": 2.189,
+  "autoroute": false
+ },
+ "91460014": {
+  "adresse": "F6 VOIE EXPRESS FONDS PRES",
+  "ville": "Marcoussis",
+  "cp": "91460",
+  "latitude": 48.638,
+  "longitude": 2.202,
+  "autoroute": true
+ },
+ "91460016": {
+  "adresse": "ZAC de la Croix de Bellejame",
+  "ville": "Marcoussis",
+  "cp": "91460",
+  "latitude": 48.639753031944,
+  "longitude": 2.2520615469545002,
+  "autoroute": false
+ },
+ "91470007": {
+  "adresse": "20 RUE DE CHARTRES",
+  "ville": "Limours",
+  "cp": "91470",
+  "latitude": 48.6416709,
+  "longitude": 2.0651417000000003,
+  "autoroute": false
+ },
+ "91470008": {
+  "adresse": "RN 152, Route d'Arpajon",
+  "ville": "Limours",
+  "cp": "91470",
+  "latitude": 48.64262,
+  "longitude": 2.09141,
+  "autoroute": false
+ },
+ "91480002": {
+  "adresse": "61 Rue de Brunoy",
+  "ville": "Quincy-sous-Sénart",
+  "cp": "91480",
+  "latitude": 48.677,
+  "longitude": 2.527,
+  "autoroute": false
+ },
+ "91490003": {
+  "adresse": "Grande Rue",
+  "ville": "Oncy-sur-École",
+  "cp": "91490",
+  "latitude": 48.39317,
+  "longitude": 2.46614,
+  "autoroute": false
+ },
+ "91490004": {
+  "adresse": "ZA LE CHENET",
+  "ville": "Milly-la-Forêt",
+  "cp": "91490",
+  "latitude": 48.39666,
+  "longitude": 2.41908,
+  "autoroute": false
+ },
+ "91490005": {
+  "adresse": "AV DE GANAY - RN 148",
+  "ville": "Milly-la-Forêt",
+  "cp": "91490",
+  "latitude": 48.4073707208,
+  "longitude": 2.46799022236,
+  "autoroute": false
+ },
+ "91510002": {
+  "adresse": "10 Rue jacques Cartier",
+  "ville": "Lardy",
+  "cp": "91510",
+  "latitude": 48.531,
+  "longitude": 2.294,
+  "autoroute": false
+ },
+ "91520001": {
+  "adresse": "22 Avenue d'Arpajon",
+  "ville": "Égly",
+  "cp": "91520",
+  "latitude": 48.582,
+  "longitude": 2.231,
+  "autoroute": false
+ },
+ "91540003": {
+  "adresse": "17 rue Faraday",
+  "ville": "MENNECY",
+  "cp": "91540",
+  "latitude": 48.565,
+  "longitude": 2.447,
+  "autoroute": false
+ },
+ "91540004": {
+  "adresse": "Rue Jean Cocteau",
+  "ville": "Mennecy",
+  "cp": "91540",
+  "latitude": 48.566388654797,
+  "longitude": 2.4507039061738,
+  "autoroute": false
+ },
+ "91570003": {
+  "adresse": "ROUTE NATIONALE 118",
+  "ville": "Bièvres",
+  "cp": "91570",
+  "latitude": 48.748,
+  "longitude": 2.197,
+  "autoroute": true
+ },
+ "91570004": {
+  "adresse": "RN118",
+  "ville": "Bièvres",
+  "cp": "91570",
+  "latitude": 48.746,
+  "longitude": 2.197,
+  "autoroute": false
+ },
+ "91580001": {
+  "adresse": "8 avenue d'Orléans",
+  "ville": "Étréchy",
+  "cp": "91580",
+  "latitude": 48.486,
+  "longitude": 2.19,
+  "autoroute": false
+ },
+ "91590001": {
+  "adresse": "26 rue Eugène Millet",
+  "ville": "La Ferté-Alais",
+  "cp": "91590",
+  "latitude": 48.48512,
+  "longitude": 2.34594,
+  "autoroute": false
+ },
+ "91590009": {
+  "adresse": "RN191 - ROUTE DE CORBEIL",
+  "ville": "Baulne",
+  "cp": "91590",
+  "latitude": 48.507,
+  "longitude": 2.37442,
+  "autoroute": false
+ },
+ "91600005": {
+  "adresse": "35/37 RUE HENRI DUNANT",
+  "ville": "Savigny-sur-Orge",
+  "cp": "91600",
+  "latitude": 48.68,
+  "longitude": 2.342,
+  "autoroute": false
+ },
+ "91610001": {
+  "adresse": "Z.A.C. de l'Aunaye",
+  "ville": "Ballancourt-sur-Essonne",
+  "cp": "91610",
+  "latitude": 48.531,
+  "longitude": 2.38862,
+  "autoroute": false
+ },
+ "91620001": {
+  "adresse": "5 RUE DE LA CROIX SAINT JACQUES",
+  "ville": "La Ville-du-Bois",
+  "cp": "91620",
+  "latitude": 48.66983,
+  "longitude": 2.27718,
+  "autoroute": false
+ },
+ "91630001": {
+  "adresse": "Rue de la gare",
+  "ville": "Marolles-en-Hurepoix",
+  "cp": "91630",
+  "latitude": 48.56496,
+  "longitude": 2.29164,
+  "autoroute": false
+ },
+ "91630007": {
+  "adresse": "RN 20 DIRECTION PARIS",
+  "ville": "Avrainville",
+  "cp": "91630",
+  "latitude": 48.562,
+  "longitude": 2.227,
+  "autoroute": false
+ },
+ "91630008": {
+  "adresse": "Route Nationale 20",
+  "ville": "AVRAINVILLE",
+  "cp": "91630",
+  "latitude": 48.568,
+  "longitude": 2.232,
+  "autoroute": false
+ },
+ "91640003": {
+  "adresse": "AUTOROUTE A10 - AIRE DE LIMOURS BRIIS SOUS FORGES",
+  "ville": "Briis-sous-Forges",
+  "cp": "91640",
+  "latitude": 48.635,
+  "longitude": 2.148,
+  "autoroute": true
+ },
+ "91640004": {
+  "adresse": "A10 AIRE DE LIMOURS JANVRY",
+  "ville": "Janvry",
+  "cp": "91640",
+  "latitude": 48.636809050000004,
+  "longitude": 2.1475289600000003,
+  "autoroute": true
+ },
+ "91650001": {
+  "adresse": "LE BUISSON RONDEAU",
+  "ville": "Breuillet",
+  "cp": "91650",
+  "latitude": 48.56886,
+  "longitude": 2.16286,
+  "autoroute": false
+ },
+ "91660001": {
+  "adresse": "Route d'Angerville",
+  "ville": "Le Mérévillois",
+  "cp": "91660",
+  "latitude": 48.313,
+  "longitude": 2.076,
+  "autoroute": false
+ },
+ "91670001": {
+  "adresse": "14 Rue du Pont Lafleur",
+  "ville": "Angerville",
+  "cp": "91670",
+  "latitude": 48.32,
+  "longitude": 2.003,
+  "autoroute": false
+ },
+ "91700003": {
+  "adresse": "139 Route de Corbeil",
+  "ville": "Sainte-Geneviève-des-Bois",
+  "cp": "91700",
+  "latitude": 48.63959,
+  "longitude": 2.3341,
+  "autoroute": false
+ },
+ "91700005": {
+  "adresse": "RN 104 ZI DES CIROLIERS",
+  "ville": "Fleury-Mérogis",
+  "cp": "91700",
+  "latitude": 48.624,
+  "longitude": 2.37,
+  "autoroute": false
+ },
+ "91700006": {
+  "adresse": "70 ROUTE DE CORBEIL",
+  "ville": "Sainte-Geneviève-des-Bois",
+  "cp": "91700",
+  "latitude": 48.642180599999996,
+  "longitude": 2.3286010999999998,
+  "autoroute": false
+ },
+ "91710001": {
+  "adresse": "8, rue Berthollet",
+  "ville": "Vert-le-Petit",
+  "cp": "91710",
+  "latitude": 48.53969,
+  "longitude": 2.36564,
+  "autoroute": false
+ },
+ "91760001": {
+  "adresse": "Route de la Ferté-Alais",
+  "ville": "Itteville",
+  "cp": "91760",
+  "latitude": 48.50264,
+  "longitude": 2.34774,
+  "autoroute": false
+ },
+ "91800005": {
+  "adresse": "Centre Commercial Val d'Yerres 2",
+  "ville": "Quincy-sous-Sénart",
+  "cp": "91800",
+  "latitude": 48.68006,
+  "longitude": 2.53741,
+  "autoroute": false
+ },
+ "91800009": {
+  "adresse": "5 BD CHARLES DE GAULLE",
+  "ville": "Brunoy",
+  "cp": "91800",
+  "latitude": 48.695,
+  "longitude": 2.505,
+  "autoroute": false
+ },
+ "91800010": {
+  "adresse": "01 HAMEAU LACHAMBAUDIE",
+  "ville": "Brunoy",
+  "cp": "91800",
+  "latitude": 48.697546041114,
+  "longitude": 2.5067217962489,
+  "autoroute": false
+ },
+ "91814001": {
+  "adresse": "ROUTE DE VILLOISON",
+  "ville": "Villabé",
+  "cp": "91100",
+  "latitude": 48.58575,
+  "longitude": 2.4504,
+  "autoroute": false
+ },
+ "91940007": {
+  "adresse": "Avenue des Cévennes",
+  "ville": "Les Ulis",
+  "cp": "91940",
+  "latitude": 48.682,
+  "longitude": 2.173,
+  "autoroute": false
+ },
+ "91940008": {
+  "adresse": "1 AV DE L OCEANIE ZAC COURTABOEU",
+  "ville": "Les Ulis",
+  "cp": "91940",
+  "latitude": 48.678,
+  "longitude": 2.199,
+  "autoroute": false
+ },
+ "91940009": {
+  "adresse": "4 AV DE L'OCEANIE - ZAC COURTAB",
+  "ville": "Les Ulis",
+  "cp": "91940",
+  "latitude": 48.678,
+  "longitude": 2.199,
+  "autoroute": false
+ },
+ "91942001": {
+  "adresse": "Centre Commercial Ulis 2",
+  "ville": "Les Ulis",
+  "cp": "91940",
+  "latitude": 48.67512,
+  "longitude": 2.17473,
+  "autoroute": false
+ },
+ "92000015": {
+  "adresse": "93 Avenue Vladimir Illitch Lénine",
+  "ville": "Nanterre",
+  "cp": "92000",
+  "latitude": 48.888,
+  "longitude": 2.188,
+  "autoroute": false
+ },
+ "92000017": {
+  "adresse": "84-90 AVENUE LENINE",
+  "ville": "Nanterre",
+  "cp": "92000",
+  "latitude": 48.887798608721,
+  "longitude": 2.1893396219249,
+  "autoroute": false
+ },
+ "92000018": {
+  "adresse": "47 BLD DU HAVRE",
+  "ville": "Colombes",
+  "cp": "92000",
+  "latitude": 48.919,
+  "longitude": 2.223,
+  "autoroute": false
+ },
+ "92000019": {
+  "adresse": "77, AVENUE LENINE",
+  "ville": "Nanterre",
+  "cp": "92000",
+  "latitude": 48.888,
+  "longitude": 2.19,
+  "autoroute": false
+ },
  "92000020": {
   "adresse": "141 RUE PV COUTURIER",
   "ville": "Nanterre",
@@ -441,7 +4177,7 @@
  },
  "92120002": {
   "adresse": "91 Avenue Aristide Briand",
-  "ville": "Montrouge",
+  "ville": "MONTROUGE",
   "cp": "92120",
   "latitude": 48.81468,
   "longitude": 2.32592,
@@ -471,12 +4207,28 @@
   "longitude": 2.2713364300000003,
   "autoroute": false
  },
+ "92140005": {
+  "adresse": "448 AV GENERAL DE GAULLE",
+  "ville": "Clamart",
+  "cp": "92140",
+  "latitude": 48.78,
+  "longitude": 2.238,
+  "autoroute": false
+ },
  "92140009": {
   "adresse": "5 Rue de Vanves",
   "ville": "Clamart",
   "cp": "92140",
   "latitude": 48.812,
   "longitude": 2.271,
+  "autoroute": false
+ },
+ "92140014": {
+  "adresse": "320 AV DU GENERAL DE GAULLE",
+  "ville": "Clamart",
+  "cp": "92140",
+  "latitude": 48.785,
+  "longitude": 2.251,
   "autoroute": false
  },
  "92140015": {
@@ -511,12 +4263,44 @@
   "longitude": 2.216,
   "autoroute": false
  },
+ "92160001": {
+  "adresse": "134 Rue Pascal",
+  "ville": "Antony",
+  "cp": "92160",
+  "latitude": 48.74,
+  "longitude": 2.315,
+  "autoroute": false
+ },
+ "92160003": {
+  "adresse": "18 Rue Jean Moulin",
+  "ville": "Antony",
+  "cp": "92160",
+  "latitude": 48.753,
+  "longitude": 2.308,
+  "autoroute": false
+ },
+ "92160006": {
+  "adresse": "100 AV DU PRESIDENT KENNEDY",
+  "ville": "Antony",
+  "cp": "92160",
+  "latitude": 48.738,
+  "longitude": 2.295,
+  "autoroute": false
+ },
  "92170002": {
   "adresse": "59 RUE JEAN BLEUZEN",
   "ville": "Vanves",
   "cp": "92170",
   "latitude": 48.82274,
   "longitude": 2.29497,
+  "autoroute": false
+ },
+ "92190003": {
+  "adresse": "97 TER ROUTE DU PAVE DES GARDES",
+  "ville": "Meudon",
+  "cp": "92190",
+  "latitude": 48.813200300000005,
+  "longitude": 2.21690094,
   "autoroute": false
  },
  "92200005": {
@@ -533,6 +4317,14 @@
   "cp": "92200",
   "latitude": 48.882,
   "longitude": 2.28,
+  "autoroute": false
+ },
+ "92210003": {
+  "adresse": "24 Rue Pasteur",
+  "ville": "Saint-Cloud",
+  "cp": "92210",
+  "latitude": 48.842,
+  "longitude": 2.202,
   "autoroute": false
  },
  "92210008": {
@@ -631,9 +4423,17 @@
   "longitude": 2.29,
   "autoroute": false
  },
+ "92290007": {
+  "adresse": "151 AVENUE DIVISION LECLERC",
+  "ville": "Châtenay-Malabry",
+  "cp": "92290",
+  "latitude": 48.763,
+  "longitude": 2.278,
+  "autoroute": false
+ },
  "92300004": {
   "adresse": "2/10 BLD FORT DE VAUX",
-  "ville": "PARIS",
+  "ville": "Paris",
   "cp": "75017",
   "latitude": 48.893,
   "longitude": 2.302,
@@ -663,12 +4463,28 @@
   "longitude": 2.286,
   "autoroute": false
  },
+ "92330002": {
+  "adresse": "77 Avenue Ãdouard Depreux",
+  "ville": "Châtenay-Malabry",
+  "cp": "92330",
+  "latitude": 48.774,
+  "longitude": 2.28,
+  "autoroute": false
+ },
  "92340002": {
   "adresse": "18 BD MARECHAL JOFFRE",
   "ville": "Bourg-la-Reine",
   "cp": "92340",
   "latitude": 48.786,
   "longitude": 2.317,
+  "autoroute": false
+ },
+ "92360005": {
+  "adresse": "38, AVENUE DU DELATTRE DE TASSIGNY",
+  "ville": "Meudon-la-Forêt",
+  "cp": "92360",
+  "latitude": 48.785,
+  "longitude": 2.226,
   "autoroute": false
  },
  "92380007": {
@@ -727,6 +4543,62 @@
   "longitude": 2.261,
   "autoroute": false
  },
+ "92410001": {
+  "adresse": "191 Rue de Versailles",
+  "ville": "Ville-d'Avray",
+  "cp": "92410",
+  "latitude": 48.819,
+  "longitude": 2.168,
+  "autoroute": false
+ },
+ "92420002": {
+  "adresse": "18 Boulevard de la République",
+  "ville": "Vaucresson",
+  "cp": "92420",
+  "latitude": 48.839,
+  "longitude": 2.166,
+  "autoroute": false
+ },
+ "92420003": {
+  "adresse": "BD REPUBLIQUE ZAC PEPINIERE",
+  "ville": "VAUCRESSON",
+  "cp": "92420",
+  "latitude": 48.838,
+  "longitude": 2.166,
+  "autoroute": false
+ },
+ "92500012": {
+  "adresse": "119 AVENUE DU PDT POMPIDOU",
+  "ville": "Rueil-Malmaison",
+  "cp": "92500",
+  "latitude": 48.86843,
+  "longitude": 2.19878,
+  "autoroute": false
+ },
+ "92500013": {
+  "adresse": "32-40 AVENUE DU 18 JUIN 1940",
+  "ville": "Rueil-Malmaison",
+  "cp": "92500",
+  "latitude": 48.868,
+  "longitude": 2.191,
+  "autoroute": false
+ },
+ "92500015": {
+  "adresse": "246 ROUTE DE L'EMPEREUR",
+  "ville": "Rueil-Malmaison",
+  "cp": "92500",
+  "latitude": 48.862,
+  "longitude": 2.184,
+  "autoroute": false
+ },
+ "92500017": {
+  "adresse": "155 AVENUE PAUL DOUMER",
+  "ville": "Rueil-Malmaison",
+  "cp": "92500",
+  "latitude": 48.8706222,
+  "longitude": 2.1804532,
+  "autoroute": false
+ },
  "92600007": {
   "adresse": "96 Avenue d'Argenteuil",
   "ville": "Asnières-sur-Seine",
@@ -773,6 +4645,14 @@
   "cp": "92800",
   "latitude": 48.883,
   "longitude": 2.248,
+  "autoroute": false
+ },
+ "93000001": {
+  "adresse": "300 Avenue Paul Vaillant-Couturier",
+  "ville": "Bobigny",
+  "cp": "93000",
+  "latitude": 48.906,
+  "longitude": 2.456,
   "autoroute": false
  },
  "93000010": {
@@ -823,6 +4703,22 @@
   "longitude": 2.464,
   "autoroute": false
  },
+ "93110005": {
+  "adresse": "12/14 BD.GABRIEL PERI - TOTAL",
+  "ville": "Rosny-sous-Bois",
+  "cp": "93110",
+  "latitude": 48.878,
+  "longitude": 2.482,
+  "autoroute": false
+ },
+ "93110006": {
+  "adresse": "116 AVENUE DU PRESIDENT JOHN KENNEDY",
+  "ville": "Rosny-sous-Bois",
+  "cp": "93110",
+  "latitude": 48.879980999999994,
+  "longitude": 2.4927479999999997,
+  "autoroute": false
+ },
  "93120004": {
   "adresse": "AUTOROUTE A1 - AIRE DE LA COURNEUVE EST",
   "ville": "La Courneuve",
@@ -838,6 +4734,14 @@
   "latitude": 48.935,
   "longitude": 2.394,
   "autoroute": true
+ },
+ "93130006": {
+  "adresse": "140 Rue de Paris",
+  "ville": "Noisy-le-Sec",
+  "cp": "93130",
+  "latitude": 48.902,
+  "longitude": 2.462,
+  "autoroute": false
  },
  "93130007": {
   "adresse": "Rue de la Chasse",
@@ -863,12 +4767,164 @@
   "longitude": 2.46,
   "autoroute": false
  },
+ "93140002": {
+  "adresse": "108 Avenue Gallieni",
+  "ville": "Bondy",
+  "cp": "93140",
+  "latitude": 48.906,
+  "longitude": 2.481,
+  "autoroute": false
+ },
+ "93140003": {
+  "adresse": "205 Avenue Gallieni",
+  "ville": "Bondy",
+  "cp": "93140",
+  "latitude": 48.907,
+  "longitude": 2.489,
+  "autoroute": false
+ },
+ "93140004": {
+  "adresse": "175 AV MAL GALLIENI",
+  "ville": "Bondy",
+  "cp": "93140",
+  "latitude": 48.907,
+  "longitude": 2.485,
+  "autoroute": false
+ },
+ "93150007": {
+  "adresse": "2 AV DU 8 MAI 1945",
+  "ville": "Le Blanc-Mesnil",
+  "cp": "93150",
+  "latitude": 48.948,
+  "longitude": 2.438,
+  "autoroute": false
+ },
+ "93150008": {
+  "adresse": "1 Avenue Armand Esders",
+  "ville": "Le Blanc-Mesnil",
+  "cp": "93150",
+  "latitude": 48.948,
+  "longitude": 2.467,
+  "autoroute": false
+ },
+ "93150009": {
+  "adresse": "140 AVENUE DE LA REPUBLIQUE",
+  "ville": "Le Blanc-Mesnil",
+  "cp": "93150",
+  "latitude": 48.935,
+  "longitude": 2.473,
+  "autoroute": false
+ },
+ "93150011": {
+  "adresse": "192 Avenue Charles Floquet",
+  "ville": "Le Blanc-Mesnil",
+  "cp": "93150",
+  "latitude": 48.940912442423006,
+  "longitude": 2.4458337339048,
+  "autoroute": false
+ },
+ "93150012": {
+  "adresse": "60 - 68 PAUL VAILLANT COUTURIER",
+  "ville": "Le Blanc-Mesnil",
+  "cp": "93150",
+  "latitude": 48.928,
+  "longitude": 2.474,
+  "autoroute": false
+ },
+ "93160001": {
+  "adresse": "33 Avenue Médéric",
+  "ville": "Noisy-le-Grand",
+  "cp": "93160",
+  "latitude": 48.83,
+  "longitude": 2.561,
+  "autoroute": false
+ },
+ "93160004": {
+  "adresse": "2 Rue des Hauts-Châteaux",
+  "ville": "Noisy-le-Grand",
+  "cp": "93160",
+  "latitude": 48.843,
+  "longitude": 2.577,
+  "autoroute": false
+ },
+ "93160005": {
+  "adresse": "22 Route de Neuilly",
+  "ville": "Noisy-le-Grand",
+  "cp": "93160",
+  "latitude": 48.851,
+  "longitude": 2.535,
+  "autoroute": false
+ },
+ "93160006": {
+  "adresse": "4 Boulevard du Maréchal Foch",
+  "ville": "Noisy-le-Grand",
+  "cp": "93160",
+  "latitude": 48.845,
+  "longitude": 2.528,
+  "autoroute": false
+ },
+ "93160008": {
+  "adresse": "Rue du Centre Centre Reg Mont D'Est",
+  "ville": "Noisy-le-Grand",
+  "cp": "93160",
+  "latitude": 48.838,
+  "longitude": 2.548,
+  "autoroute": false
+ },
+ "93160009": {
+  "adresse": "104/106 AV MEDERIC",
+  "ville": "Noisy-le-Grand",
+  "cp": "93160",
+  "latitude": 48.829,
+  "longitude": 2.569,
+  "autoroute": false
+ },
  "93170002": {
   "adresse": "44-48 AVENUE DE LA REPUBLIQUE",
   "ville": "Bagnolet",
   "cp": "93170",
   "latitude": 48.86205,
   "longitude": 2.4165,
+  "autoroute": false
+ },
+ "93190001": {
+  "adresse": "2 allée de l est",
+  "ville": "Livry-Gargan",
+  "cp": "93190",
+  "latitude": 48.92903,
+  "longitude": 2.55451,
+  "autoroute": false
+ },
+ "93190002": {
+  "adresse": "70 Boulevard Marx Dormoy",
+  "ville": "LIVRY-GARGAN",
+  "cp": "93190",
+  "latitude": 48.90516,
+  "longitude": 2.52228,
+  "autoroute": false
+ },
+ "93190004": {
+  "adresse": "137 Avenue Aristide Briand",
+  "ville": "Livry-Gargan",
+  "cp": "93190",
+  "latitude": 48.914,
+  "longitude": 2.526,
+  "autoroute": false
+ },
+ "93190006": {
+  "adresse": "69, AVENUE ARISTIDE BRIAND",
+  "ville": "Livry-Gargan",
+  "cp": "93190",
+  "latitude": 48.912,
+  "longitude": 2.519,
+  "autoroute": false
+ },
+ "93190007": {
+  "adresse": "41/45 BOULEVARD ROBERT SCHUMAN",
+  "ville": "Livry-Gargan",
+  "cp": "93190",
+  "latitude": 48.928,
+  "longitude": 2.549,
   "autoroute": false
  },
  "93200008": {
@@ -895,12 +4951,100 @@
   "longitude": 2.43,
   "autoroute": false
  },
+ "93240001": {
+  "adresse": "80 BOULEVARD MAXIME GORKI",
+  "ville": "Stains",
+  "cp": "93240",
+  "latitude": 48.94867,
+  "longitude": 2.38559,
+  "autoroute": false
+ },
+ "93240007": {
+  "adresse": "21 AV.DE STALINGRAD - COURS ST L",
+  "ville": "Stains",
+  "cp": "93240",
+  "latitude": 48.9487499536,
+  "longitude": 2.3798807028,
+  "autoroute": false
+ },
+ "93240008": {
+  "adresse": "17 AVENUE MARCEL CACHIN",
+  "ville": "Stains",
+  "cp": "93240",
+  "latitude": 48.95763,
+  "longitude": 2.38253,
+  "autoroute": false
+ },
+ "93240009": {
+  "adresse": "201-203 avenue de Stalingrad, 93240 Stains",
+  "ville": "Stains",
+  "cp": "93240",
+  "latitude": 48.959,
+  "longitude": 2.398,
+  "autoroute": false
+ },
+ "93250009": {
+  "adresse": "32 AV DE ROSNY",
+  "ville": "Villemomble",
+  "cp": "93250",
+  "latitude": 48.885,
+  "longitude": 2.505,
+  "autoroute": false
+ },
  "93260007": {
   "adresse": "238 RUE DE PARIS",
   "ville": "Les Lilas",
   "cp": "93260",
   "latitude": 48.88021,
   "longitude": 2.41759,
+  "autoroute": false
+ },
+ "93270001": {
+  "adresse": "ROUTE DES PETITS PONTS",
+  "ville": "Sevran",
+  "cp": "93270",
+  "latitude": 48.9513,
+  "longitude": 2.52796,
+  "autoroute": false
+ },
+ "93270006": {
+  "adresse": "29 Avenue du Général Leclerc",
+  "ville": "Sevran",
+  "cp": "93270",
+  "latitude": 48.939,
+  "longitude": 2.527,
+  "autoroute": false
+ },
+ "93270008": {
+  "adresse": "50 avenue john fitzgerald kennedy",
+  "ville": "Sevran",
+  "cp": "93270",
+  "latitude": 48.936,
+  "longitude": 2.515,
+  "autoroute": false
+ },
+ "93290003": {
+  "adresse": "AV GILBERT BERGER",
+  "ville": "Tremblay-en-France",
+  "cp": "93290",
+  "latitude": 48.94704,
+  "longitude": 2.57187,
+  "autoroute": false
+ },
+ "93290005": {
+  "adresse": "DEVIATION CD 88 - 1 ROUTE DE ROI",
+  "ville": "Tremblay-en-France",
+  "cp": "93290",
+  "latitude": 48.984,
+  "longitude": 2.55,
+  "autoroute": false
+ },
+ "93290006": {
+  "adresse": "62-68 ROUTE DES PETITS PONTS",
+  "ville": "Tremblay-en-France",
+  "cp": "93290",
+  "latitude": 48.964,
+  "longitude": 2.564,
   "autoroute": false
  },
  "93300001": {
@@ -951,6 +5095,94 @@
   "longitude": 2.379786,
   "autoroute": false
  },
+ "93320002": {
+  "adresse": "262 AVENUE ARISTIDE BRIAND",
+  "ville": "Les Pavillons-sous-Bois",
+  "cp": "93320",
+  "latitude": 48.91,
+  "longitude": 2.51,
+  "autoroute": false
+ },
+ "93330004": {
+  "adresse": "AVENUE JEAN JAURES",
+  "ville": "Neuilly-sur-Marne",
+  "cp": "93330",
+  "latitude": 48.865836168664,
+  "longitude": 2.56269534165,
+  "autoroute": false
+ },
+ "93330005": {
+  "adresse": "9 TER BD MARECHAL FOCH",
+  "ville": "Neuilly-sur-Marne",
+  "cp": "93330",
+  "latitude": 48.85427,
+  "longitude": 2.52019,
+  "autoroute": false
+ },
+ "93330006": {
+  "adresse": "29-33 BLD DU MARECHAL FOCH",
+  "ville": "Neuilly-sur-Marne",
+  "cp": "93330",
+  "latitude": 48.855521586507,
+  "longitude": 2.5253154972287,
+  "autoroute": false
+ },
+ "93350003": {
+  "adresse": "7/9 AV DU 8 MAI 1945",
+  "ville": "Le Bourget",
+  "cp": "93350",
+  "latitude": 48.942,
+  "longitude": 2.432,
+  "autoroute": false
+ },
+ "93360002": {
+  "adresse": "3 CHEMIN DE MEAUX",
+  "ville": "Neuilly-Plaisance",
+  "cp": "93360",
+  "latitude": 48.862,
+  "longitude": 2.51,
+  "autoroute": false
+ },
+ "93370001": {
+  "adresse": "186, avenue jean-jaurès",
+  "ville": "MONTFERMEIL",
+  "cp": "93370",
+  "latitude": 48.899,
+  "longitude": 2.549,
+  "autoroute": false
+ },
+ "93370004": {
+  "adresse": "186 Avenue Jean Jaurès",
+  "ville": "Montfermeil",
+  "cp": "93370",
+  "latitude": 48.898998,
+  "longitude": 2.549,
+  "autoroute": false
+ },
+ "93380009": {
+  "adresse": "42, BOULEVARD JEAN MERMOZ",
+  "ville": "Saint-Denis",
+  "cp": "93380",
+  "latitude": 48.9660970452,
+  "longitude": 2.36413094302,
+  "autoroute": false
+ },
+ "93380010": {
+  "adresse": "185 BD JEAN MERMOZ",
+  "ville": "Saint-Denis",
+  "cp": "93380",
+  "latitude": 48.973,
+  "longitude": 2.366,
+  "autoroute": false
+ },
+ "93390001": {
+  "adresse": "12 Allée de la Fosse-Maussoin",
+  "ville": "Clichy-sous-Bois",
+  "cp": "93390",
+  "latitude": 48.907,
+  "longitude": 2.532,
+  "autoroute": false
+ },
  "93400010": {
   "adresse": "56-74 AVENUE MICHELET",
   "ville": "Saint-Ouen",
@@ -959,12 +5191,116 @@
   "longitude": 2.344,
   "autoroute": false
  },
+ "93410002": {
+  "adresse": "64 Rue de Meaux",
+  "ville": "Vaujours",
+  "cp": "93410",
+  "latitude": 48.935,
+  "longitude": 2.567,
+  "autoroute": false
+ },
+ "93420001": {
+  "adresse": "Boulevard Robert Ballanger",
+  "ville": "VILLEPINTE",
+  "cp": "93420",
+  "latitude": 48.96009900000001,
+  "longitude": 2.553483,
+  "autoroute": false
+ },
+ "93420004": {
+  "adresse": "Rue des Buttes",
+  "ville": "Villepinte",
+  "cp": "93420",
+  "latitude": 48.975,
+  "longitude": 2.496,
+  "autoroute": false
+ },
+ "93420007": {
+  "adresse": "BD ROBERT BALLANGER D115",
+  "ville": "Villepinte",
+  "cp": "93420",
+  "latitude": 48.953965389285,
+  "longitude": 2.533686306402,
+  "autoroute": false
+ },
+ "93420008": {
+  "adresse": "AVENUE G CLEMENCEAU CD 40",
+  "ville": "Villepinte",
+  "cp": "93420",
+  "latitude": 48.957,
+  "longitude": 2.56,
+  "autoroute": false
+ },
+ "93420009": {
+  "adresse": "Boulevard Roger Ballanger",
+  "ville": "Villepinte",
+  "cp": "93420",
+  "latitude": 48.960079,
+  "longitude": 2.553484,
+  "autoroute": false
+ },
+ "93470002": {
+  "adresse": "ZAC DES PRES CD N° 136",
+  "ville": "Coubron",
+  "cp": "93470",
+  "latitude": 48.915,
+  "longitude": 2.589,
+  "autoroute": false
+ },
  "93500008": {
   "adresse": "130-132 AVENUE DU GENERAL LECLERC",
   "ville": "Pantin",
   "cp": "93500",
   "latitude": 48.9,
   "longitude": 2.411,
+  "autoroute": false
+ },
+ "93600006": {
+  "adresse": "Rue Isaac Newton",
+  "ville": "Aulnay-sous-Bois",
+  "cp": "93600",
+  "latitude": 48.93022,
+  "longitude": 2.51132,
+  "autoroute": false
+ },
+ "93600016": {
+  "adresse": "BLD MARC CHAGALL",
+  "ville": "Aulnay-sous-Bois",
+  "cp": "93600",
+  "latitude": 48.951444,
+  "longitude": 2.48951,
+  "autoroute": false
+ },
+ "93600018": {
+  "adresse": "RUE MICHEL ANGE ROUTE N 370",
+  "ville": "Aulnay-sous-Bois",
+  "cp": "93600",
+  "latitude": 48.953,
+  "longitude": 2.486,
+  "autoroute": false
+ },
+ "93600019": {
+  "adresse": "32 RUE JACQUES DUCLOS",
+  "ville": "Aulnay-sous-Bois",
+  "cp": "93600",
+  "latitude": 48.94482,
+  "longitude": 2.49526,
+  "autoroute": false
+ },
+ "93600020": {
+  "adresse": "110 BD DE STRASBOURG",
+  "ville": "Aulnay-sous-Bois",
+  "cp": "93600",
+  "latitude": 48.924,
+  "longitude": 2.486,
+  "autoroute": false
+ },
+ "93606001": {
+  "adresse": "ZONE DE PARINOR SECTEUR N°2",
+  "ville": "Aulnay-sous-Bois",
+  "cp": "93600",
+  "latitude": 48.95466,
+  "longitude": 2.47631,
   "autoroute": false
  },
  "93700003": {
@@ -983,12 +5319,132 @@
   "longitude": 2.444,
   "autoroute": false
  },
+ "93700006": {
+  "adresse": "274 avenue Jean-Jaures",
+  "ville": "DRANCY",
+  "cp": "93700",
+  "latitude": 48.913,
+  "longitude": 2.463,
+  "autoroute": false
+ },
+ "93800003": {
+  "adresse": "86 Avenue de Lattre de Tassigny",
+  "ville": "Épinay-sur-Seine",
+  "cp": "93800",
+  "latitude": 48.96,
+  "longitude": 2.304,
+  "autoroute": false
+ },
+ "93800005": {
+  "adresse": "159 Route de Saint-Leu",
+  "ville": "Épinay-sur-Seine",
+  "cp": "93800",
+  "latitude": 48.954,
+  "longitude": 2.335,
+  "autoroute": false
+ },
  "93800006": {
   "adresse": "53 ROUTE DE SAINT LEU",
   "ville": "Villetaneuse",
   "cp": "93800",
   "latitude": 48.949,
   "longitude": 2.343,
+  "autoroute": false
+ },
+ "94000004": {
+  "adresse": "22 Avenue Pierre Brossolette",
+  "ville": "Créteil",
+  "cp": "94000",
+  "latitude": 48.791,
+  "longitude": 2.462,
+  "autoroute": false
+ },
+ "94000006": {
+  "adresse": "69 Avenue Pierre Brossolette",
+  "ville": "Créteil",
+  "cp": "94000",
+  "latitude": 48.79,
+  "longitude": 2.464,
+  "autoroute": false
+ },
+ "94000009": {
+  "adresse": "63 Avenue du Général de Gaulle",
+  "ville": "Créteil",
+  "cp": "94000",
+  "latitude": 48.790388298253,
+  "longitude": 2.4451740423071002,
+  "autoroute": false
+ },
+ "94000010": {
+  "adresse": "AUTOROUTE A86 CARRE.POMPADOUR",
+  "ville": "Créteil",
+  "cp": "94000",
+  "latitude": 48.777365166952,
+  "longitude": 2.4409142048333,
+  "autoroute": true
+ },
+ "94000011": {
+  "adresse": "ROUTE DE CHOISY RN 186",
+  "ville": "Créteil",
+  "cp": "94000",
+  "latitude": 48.78292,
+  "longitude": 2.4467,
+  "autoroute": false
+ },
+ "94000012": {
+  "adresse": "ROUTE DE CHOISY - RN186",
+  "ville": "Rungis",
+  "cp": "94000",
+  "latitude": 48.753,
+  "longitude": 2.361,
+  "autoroute": false
+ },
+ "94003002": {
+  "adresse": "AUTOROUTE A86 AIRE DE CARREFOUR POMPADOUR",
+  "ville": "Créteil",
+  "cp": "94000",
+  "latitude": 48.77982431969,
+  "longitude": 2.4408683431092,
+  "autoroute": true
+ },
+ "94012001": {
+  "adresse": "119 Avenue du Général de Gaulle",
+  "ville": "Créteil",
+  "cp": "94000",
+  "latitude": 48.78195,
+  "longitude": 2.45789,
+  "autoroute": false
+ },
+ "94100005": {
+  "adresse": "57, Rue Delerue",
+  "ville": "Saint-Maur-des-Fossés",
+  "cp": "94100",
+  "latitude": 48.79626,
+  "longitude": 2.49298,
+  "autoroute": false
+ },
+ "94100006": {
+  "adresse": "99/101 Avenue Foch",
+  "ville": "Saint-Maur-des-Fossés",
+  "cp": "94100",
+  "latitude": 48.799,
+  "longitude": 2.5,
+  "autoroute": false
+ },
+ "94100011": {
+  "adresse": "57 BD DE CRETEIL",
+  "ville": "Saint-Maur-des-Fossés",
+  "cp": "94100",
+  "latitude": 48.798,
+  "longitude": 2.481,
+  "autoroute": false
+ },
+ "94100013": {
+  "adresse": "64 AVENUE FOCH",
+  "ville": "SAINT-MAUR-DES-FOSSÉS",
+  "cp": "94100",
+  "latitude": 48.8005783,
+  "longitude": 2.4949924,
   "autoroute": false
  },
  "94110003": {
@@ -1023,6 +5479,22 @@
   "longitude": 2.466,
   "autoroute": false
  },
+ "94120010": {
+  "adresse": "RUE PT GAL DE GAULLE",
+  "ville": "Fontenay-sous-Bois",
+  "cp": "94120",
+  "latitude": 48.853,
+  "longitude": 2.485,
+  "autoroute": false
+ },
+ "94130003": {
+  "adresse": "128, BOULEVARD DE STRASBOURG",
+  "ville": "Nogent-sur-Marne",
+  "cp": "94130",
+  "latitude": 48.843,
+  "longitude": 2.486,
+  "autoroute": false
+ },
  "94140004": {
   "adresse": "43 QUAI AUGUSTE BLANQUI",
   "ville": "Alfortville",
@@ -1031,12 +5503,68 @@
   "longitude": 2.41212,
   "autoroute": false
  },
+ "94150005": {
+  "adresse": "AUTOROUTE A106 - AIRE DE RUNGIS DELTA PONDO",
+  "ville": "Rungis",
+  "cp": "94150",
+  "latitude": 48.7575828377,
+  "longitude": 2.3483460055500003,
+  "autoroute": true
+ },
+ "94150008": {
+  "adresse": "ROUTE NATIONALE 186",
+  "ville": "Rungis",
+  "cp": "94150",
+  "latitude": 48.754,
+  "longitude": 2.362,
+  "autoroute": false
+ },
+ "94150009": {
+  "adresse": "ROUTE NATIONALE 186",
+  "ville": "Rungis",
+  "cp": "94150",
+  "latitude": 48.753,
+  "longitude": 2.361,
+  "autoroute": false
+ },
  "94160001": {
   "adresse": "186 Avenue Gallieni",
-  "ville": "Paris",
+  "ville": "SAINT-MANDé",
   "cp": "94160",
   "latitude": 48.847,
   "longitude": 2.416,
+  "autoroute": false
+ },
+ "94170002": {
+  "adresse": "264 Avenue du Général de Gaulle",
+  "ville": "Le Perreux-sur-Marne",
+  "cp": "94170",
+  "latitude": 48.851,
+  "longitude": 2.495,
+  "autoroute": false
+ },
+ "94170004": {
+  "adresse": "44-46 Avenue de BRY",
+  "ville": "Le Perreux-sur-Marne",
+  "cp": "94170",
+  "latitude": 48.835,
+  "longitude": 2.497,
+  "autoroute": false
+ },
+ "94190002": {
+  "adresse": "20 Rue Winston Churchill",
+  "ville": "Villeneuve-Saint-Georges",
+  "cp": "94190",
+  "latitude": 48.754,
+  "longitude": 2.45,
+  "autoroute": false
+ },
+ "94190007": {
+  "adresse": "232 RUE DE PARIS",
+  "ville": "Villeneuve-Saint-Georges",
+  "cp": "94190",
+  "latitude": 48.742052731851004,
+  "longitude": 2.446910938728,
   "autoroute": false
  },
  "94200008": {
@@ -1103,6 +5631,110 @@
   "longitude": 2.3626414755006997,
   "autoroute": false
  },
+ "94290003": {
+  "adresse": "32 Avenue le Foll",
+  "ville": "VILLENEUVE-LE-ROI",
+  "cp": "94290",
+  "latitude": 48.728739311157995,
+  "longitude": 2.4318446308188,
+  "autoroute": false
+ },
+ "94310002": {
+  "adresse": "8 Place Gaston Viens",
+  "ville": "Orly",
+  "cp": "94310",
+  "latitude": 48.743,
+  "longitude": 2.408,
+  "autoroute": false
+ },
+ "94310004": {
+  "adresse": "106 AVENUE LA VICTOIRE",
+  "ville": "Orly",
+  "cp": "94310",
+  "latitude": 48.74588,
+  "longitude": 2.38308,
+  "autoroute": false
+ },
+ "94340007": {
+  "adresse": "39 RUE CHAPSAL",
+  "ville": "Joinville-le-Pont",
+  "cp": "94340",
+  "latitude": 48.822,
+  "longitude": 2.465,
+  "autoroute": false
+ },
+ "94340008": {
+  "adresse": "17/19 BD DE L'EUROPE",
+  "ville": "Joinville-le-Pont",
+  "cp": "94340",
+  "latitude": 48.814,
+  "longitude": 2.466,
+  "autoroute": false
+ },
+ "94350003": {
+  "adresse": "75 RUE DE NOISY",
+  "ville": "Villiers-sur-Marne",
+  "cp": "94350",
+  "latitude": 48.834,
+  "longitude": 2.547,
+  "autoroute": false
+ },
+ "94370003": {
+  "adresse": "1 Rue de Paris",
+  "ville": "Sucy-en-Brie",
+  "cp": "94370",
+  "latitude": 48.773,
+  "longitude": 2.5,
+  "autoroute": false
+ },
+ "94370005": {
+  "adresse": "69 Route de la Queue en Brie",
+  "ville": "Sucy-en-Brie",
+  "cp": "94370",
+  "latitude": 48.761,
+  "longitude": 2.533,
+  "autoroute": false
+ },
+ "94370007": {
+  "adresse": "13 Rue Maurice Berteaux",
+  "ville": "SUCY-EN-BRIE",
+  "cp": "94370",
+  "latitude": 48.773,
+  "longitude": 2.517,
+  "autoroute": false
+ },
+ "94370008": {
+  "adresse": "63/71 AV DU GENERAL LECLERC",
+  "ville": "Sucy-en-Brie",
+  "cp": "94370",
+  "latitude": 48.777,
+  "longitude": 2.511,
+  "autoroute": false
+ },
+ "94380002": {
+  "adresse": "ROUTE DE LA POMPADOUR",
+  "ville": "Bonneuil-sur-Marne",
+  "cp": "94380",
+  "latitude": 48.765,
+  "longitude": 2.478,
+  "autoroute": false
+ },
+ "94380003": {
+  "adresse": "5 AVENUE DES ROSES",
+  "ville": "Bonneuil-sur-Marne",
+  "cp": "94380",
+  "latitude": 48.766693142122996,
+  "longitude": 2.4901101735978,
+  "autoroute": false
+ },
+ "94380004": {
+  "adresse": "AVENUE JEAN ROSTAND",
+  "ville": "Bonneuil-sur-Marne",
+  "cp": "94380",
+  "latitude": 48.76736,
+  "longitude": 2.48537,
+  "autoroute": false
+ },
  "94400003": {
   "adresse": "159 Avenue Rouget de l'Isle",
   "ville": "Vitry-sur-Seine",
@@ -1127,12 +5759,196 @@
   "longitude": 2.39,
   "autoroute": false
  },
+ "94420001": {
+  "adresse": "63 avenue Maurice Berteaux",
+  "ville": "Le Plessis-Trévise",
+  "cp": "94420",
+  "latitude": 48.813,
+  "longitude": 2.566,
+  "autoroute": false
+ },
+ "94420005": {
+  "adresse": "26 AVENUE ARDOUIN",
+  "ville": "Le Plessis-Trévise",
+  "cp": "94420",
+  "latitude": 48.81,
+  "longitude": 2.572,
+  "autoroute": false
+ },
+ "94430003": {
+  "adresse": "85 Route de Provins Cc Pincevent",
+  "ville": "Ormesson-sur-Marne",
+  "cp": "94490",
+  "latitude": 48.79331,
+  "longitude": 2.55424,
+  "autoroute": false
+ },
+ "94430007": {
+  "adresse": "79 RUE DES FUSILLES DE CHATEAUBR",
+  "ville": "Chennevières-sur-Marne",
+  "cp": "94430",
+  "latitude": 48.799,
+  "longitude": 2.543,
+  "autoroute": false
+ },
+ "94440001": {
+  "adresse": "Rue d'Yerres",
+  "ville": "Villecresnes",
+  "cp": "94440",
+  "latitude": 48.721,
+  "longitude": 2.525,
+  "autoroute": false
+ },
+ "94450004": {
+  "adresse": "1 BIS AV GABRIEL PERI",
+  "ville": "Limeil-Brévannes",
+  "cp": "94450",
+  "latitude": 48.755,
+  "longitude": 2.484,
+  "autoroute": false
+ },
+ "94460001": {
+  "adresse": "44 rue Sablonnière",
+  "ville": "Valenton",
+  "cp": "94460",
+  "latitude": 48.74913,
+  "longitude": 2.45444,
+  "autoroute": false
+ },
+ "94470002": {
+  "adresse": "36 Avenue du Général Leclerc",
+  "ville": "Boissy-Saint-Léger",
+  "cp": "94470",
+  "latitude": 48.749,
+  "longitude": 2.509,
+  "autoroute": false
+ },
+ "94470006": {
+  "adresse": "55 Av du général Leclerc",
+  "ville": "Boissy-Saint-Léger",
+  "cp": "94470",
+  "latitude": 48.748,
+  "longitude": 2.51,
+  "autoroute": false
+ },
+ "94500007": {
+  "adresse": "156 Rue Alexandre Fourny",
+  "ville": "Champigny-sur-Marne",
+  "cp": "94500",
+  "latitude": 48.82,
+  "longitude": 2.531,
+  "autoroute": false
+ },
+ "94500010": {
+  "adresse": "247 AV CHARLES DE GAULLE",
+  "ville": "Champigny-sur-Marne",
+  "cp": "94500",
+  "latitude": 48.828,
+  "longitude": 2.513,
+  "autoroute": false
+ },
+ "94500011": {
+  "adresse": "114 AV. DU GENERAL DE GAULLE",
+  "ville": "Champigny-sur-Marne",
+  "cp": "94500",
+  "latitude": 48.823,
+  "longitude": 2.495,
+  "autoroute": false
+ },
+ "94500014": {
+  "adresse": "97 AVENUE GENERAL DE GAULLE",
+  "ville": "Champigny-sur-Marne",
+  "cp": "94500",
+  "latitude": 48.823,
+  "longitude": 2.494,
+  "autoroute": false
+ },
+ "94510001": {
+  "adresse": "2 Rue du Général de Gaulle",
+  "ville": "La Queue-en-Brie",
+  "cp": "94510",
+  "latitude": 48.789,
+  "longitude": 2.576,
+  "autoroute": false
+ },
+ "94537002": {
+  "adresse": "1 RUE DES LANCES",
+  "ville": "Thiais",
+  "cp": "94537",
+  "latitude": 48.75,
+  "longitude": 2.389,
+  "autoroute": false
+ },
+ "94542003": {
+  "adresse": "SARL Jaby, ORLY Ouest 453",
+  "ville": "ORLY",
+  "cp": "94542",
+  "latitude": 48.732,
+  "longitude": 2.366,
+  "autoroute": false
+ },
+ "94550001": {
+  "adresse": "264 Avenue de Stalingrad",
+  "ville": "Chevilly-Larue",
+  "cp": "94550",
+  "latitude": 48.767,
+  "longitude": 2.368,
+  "autoroute": false
+ },
  "94550002": {
   "adresse": "14 AV DU GENERAL DE GAULLE",
   "ville": "Chevilly-Larue",
   "cp": "94550",
   "latitude": 48.77313,
   "longitude": 2.3378,
+  "autoroute": false
+ },
+ "94594002": {
+  "adresse": "103 Boulevard Circulaire E Fruileg",
+  "ville": "Chevilly-Larue",
+  "cp": "94594",
+  "latitude": 48.765,
+  "longitude": 2.357,
+  "autoroute": false
+ },
+ "94594003": {
+  "adresse": "RUE DU VIADUC",
+  "ville": "Chevilly-Larue",
+  "cp": "94594",
+  "latitude": 48.760473268084006,
+  "longitude": 2.348661444053,
+  "autoroute": false
+ },
+ "94600003": {
+  "adresse": "14 Boulevard de Stalingrad",
+  "ville": "Thiais",
+  "cp": "94600",
+  "latitude": 48.768,
+  "longitude": 2.403,
+  "autoroute": false
+ },
+ "94600005": {
+  "adresse": "36 Avenue de Lugo",
+  "ville": "Choisy-le-Roi",
+  "cp": "94600",
+  "latitude": 48.772,
+  "longitude": 2.409,
+  "autoroute": false
+ },
+ "94600007": {
+  "adresse": "33 AV.DE LUGO",
+  "ville": "Choisy-le-Roi",
+  "cp": "94600",
+  "latitude": 48.771,
+  "longitude": 2.409,
+  "autoroute": false
+ },
+ "94651002": {
+  "adresse": "334 THAIS SUD C.C Belle Epine",
+  "ville": "Thiais",
+  "cp": "94651",
+  "latitude": 48.755,
+  "longitude": 2.375,
   "autoroute": false
  },
  "94700005": {
@@ -1145,7 +5961,7 @@
  },
  "94700007": {
   "adresse": "99 AVENUE DU GL LECLERC",
-  "ville": "Maisons-Alfort",
+  "ville": "MAISONS-ALFORT",
   "cp": "94700",
   "latitude": 48.80694774210001,
   "longitude": 2.43827166369,
@@ -1173,6 +5989,910 @@
   "cp": "94800",
   "latitude": 48.785,
   "longitude": 2.367,
+  "autoroute": false
+ },
+ "94880001": {
+  "adresse": "1 Rue Sadi Carnot",
+  "ville": "Noiseau",
+  "cp": "94880",
+  "latitude": 48.77667,
+  "longitude": 2.55134,
+  "autoroute": false
+ },
+ "95000011": {
+  "adresse": "ANGLE AV GROUETTES BLD L'HAUTIL",
+  "ville": "Cergy",
+  "cp": "95000",
+  "latitude": 49.032,
+  "longitude": 2.069,
+  "autoroute": false
+ },
+ "95100006": {
+  "adresse": "239 Route d'Enghien",
+  "ville": "Argenteuil",
+  "cp": "95100",
+  "latitude": 48.957,
+  "longitude": 2.284,
+  "autoroute": false
+ },
+ "95100007": {
+  "adresse": "RN 311 QUAI ST DENIS",
+  "ville": "Argenteuil",
+  "cp": "95100",
+  "latitude": 48.945,
+  "longitude": 2.263,
+  "autoroute": false
+ },
+ "95100011": {
+  "adresse": "2 Avenue Gabriel Péri",
+  "ville": "Argenteuil",
+  "cp": "95100",
+  "latitude": 48.943,
+  "longitude": 2.253,
+  "autoroute": false
+ },
+ "95100021": {
+  "adresse": "63 Avenue Jean Jaurès",
+  "ville": "Argenteuil",
+  "cp": "95100",
+  "latitude": 48.94,
+  "longitude": 2.233,
+  "autoroute": false
+ },
+ "95100029": {
+  "adresse": "141 Av. de la Division Leclerc",
+  "ville": "Sarcelles",
+  "cp": "95200",
+  "latitude": 48.983615089971,
+  "longitude": 2.36997124557,
+  "autoroute": false
+ },
+ "95100030": {
+  "adresse": "RUE JACQUES BREL",
+  "ville": "Argenteuil",
+  "cp": "95100",
+  "latitude": 48.95763,
+  "longitude": 2.27971,
+  "autoroute": false
+ },
+ "95100032": {
+  "adresse": "Rue des Grives Zac Fosse Aux Loups",
+  "ville": "Argenteuil",
+  "cp": "95100",
+  "latitude": 48.945,
+  "longitude": 2.207,
+  "autoroute": false
+ },
+ "95100033": {
+  "adresse": "193 AVENUE HENRI BARBUSSE",
+  "ville": "Argenteuil",
+  "cp": "95100",
+  "latitude": 48.933,
+  "longitude": 2.233,
+  "autoroute": false
+ },
+ "95100034": {
+  "adresse": "176 AVE STALINGRAD",
+  "ville": "Argenteuil",
+  "cp": "95100",
+  "latitude": 48.955,
+  "longitude": 2.273,
+  "autoroute": false
+ },
+ "95100035": {
+  "adresse": "8 R DES MARTYRS CHATEAUBRIANT",
+  "ville": "Argenteuil",
+  "cp": "95100",
+  "latitude": 48.952,
+  "longitude": 2.213,
+  "autoroute": false
+ },
+ "95100037": {
+  "adresse": "5-7 BLD DES MARTYRS DE CHATEAUBRIAND",
+  "ville": "Argenteuil",
+  "cp": "95100",
+  "latitude": 48.951634109562,
+  "longitude": 2.2122929705522,
+  "autoroute": false
+ },
+ "95110006": {
+  "adresse": "38-42 BOULEVARD GABRIEL PERI",
+  "ville": "Sannois",
+  "cp": "95110",
+  "latitude": 48.967,
+  "longitude": 2.262,
+  "autoroute": false
+ },
+ "95110007": {
+  "adresse": "82 BLD GABRIEL PERI",
+  "ville": "Argenteuil",
+  "cp": "95110",
+  "latitude": 48.963,
+  "longitude": 2.26,
+  "autoroute": false
+ },
+ "95120001": {
+  "adresse": "Avenue du Président Georges Pompidou",
+  "ville": "Ermont",
+  "cp": "95120",
+  "latitude": 48.98661,
+  "longitude": 2.24688,
+  "autoroute": false
+ },
+ "95120002": {
+  "adresse": "16 Rue du 18 Juin",
+  "ville": "Ermont",
+  "cp": "95120",
+  "latitude": 48.99,
+  "longitude": 2.257,
+  "autoroute": false
+ },
+ "95130001": {
+  "adresse": "9 Boulevard du Bel Air",
+  "ville": "Franconville",
+  "cp": "95130",
+  "latitude": 48.986,
+  "longitude": 2.238,
+  "autoroute": false
+ },
+ "95137001": {
+  "adresse": "362 Rue du Général Leclerc",
+  "ville": "Franconville",
+  "cp": "95130",
+  "latitude": 48.989285938081,
+  "longitude": 2.2065467998684,
+  "autoroute": false
+ },
+ "95140001": {
+  "adresse": "Boulevard de la MUETTE",
+  "ville": "Garges-lès-Gonesse",
+  "cp": "95140",
+  "latitude": 48.97561,
+  "longitude": 2.416,
+  "autoroute": false
+ },
+ "95150001": {
+  "adresse": "CENTRE COMMERCIAL LES PORTES DE TAVERNY",
+  "ville": "Taverny",
+  "cp": "95150",
+  "latitude": 49.0146669398,
+  "longitude": 2.22190168155,
+  "autoroute": false
+ },
+ "95150002": {
+  "adresse": "180 Rue d'Herblay",
+  "ville": "Taverny",
+  "cp": "95150",
+  "latitude": 49.01599,
+  "longitude": 2.20855,
+  "autoroute": false
+ },
+ "95150005": {
+  "adresse": "AVENUE DE LA DIVISION LECLERC",
+  "ville": "Taverny",
+  "cp": "95150",
+  "latitude": 49.018,
+  "longitude": 2.22,
+  "autoroute": false
+ },
+ "95160003": {
+  "adresse": "Avenue de Domont",
+  "ville": "Montmorency",
+  "cp": "95160",
+  "latitude": 49.01,
+  "longitude": 2.313,
+  "autoroute": false
+ },
+ "95170001": {
+  "adresse": "28 Avenue de la Division Leclerc",
+  "ville": "Deuil-la-Barre",
+  "cp": "95170",
+  "latitude": 48.968,
+  "longitude": 2.316,
+  "autoroute": false
+ },
+ "95170002": {
+  "adresse": "17 Route de Saint-Denis",
+  "ville": "Deuil-la-Barre",
+  "cp": "95170",
+  "latitude": 48.961,
+  "longitude": 2.326,
+  "autoroute": false
+ },
+ "95180001": {
+  "adresse": "1 Côte des Auges",
+  "ville": "Menucourt",
+  "cp": "95180",
+  "latitude": 49.02924,
+  "longitude": 1.99062,
+  "autoroute": false
+ },
+ "95190003": {
+  "adresse": "1 rue Jacques Anquetil",
+  "ville": "Goussainville",
+  "cp": "95190",
+  "latitude": 49.0222,
+  "longitude": 2.45701,
+  "autoroute": false
+ },
+ "95190005": {
+  "adresse": "32/38 AV DE LA GARE",
+  "ville": "Goussainville",
+  "cp": "95190",
+  "latitude": 49.015625843572,
+  "longitude": 2.4702620933139,
+  "autoroute": false
+ },
+ "95190006": {
+  "adresse": "182, RUE ALBERT SARRAUT",
+  "ville": "Goussainville",
+  "cp": "95190",
+  "latitude": 49.038,
+  "longitude": 2.455,
+  "autoroute": false
+ },
+ "95220003": {
+  "adresse": "61 Boulevard DU HAVRE",
+  "ville": "Herblay-sur-Seine",
+  "cp": "95220",
+  "latitude": 49.006,
+  "longitude": 2.172,
+  "autoroute": false
+ },
+ "95220005": {
+  "adresse": "421 Route de Conflans",
+  "ville": "Herblay",
+  "cp": "95220",
+  "latitude": 49.00469,
+  "longitude": 2.12666,
+  "autoroute": false
+ },
+ "95220006": {
+  "adresse": "34, AV. DE LA LIBERATION",
+  "ville": "Herblay-sur-Seine",
+  "cp": "95220",
+  "latitude": 49.00291,
+  "longitude": 2.18698,
+  "autoroute": false
+ },
+ "95230006": {
+  "adresse": "59 Avenue Kellermann",
+  "ville": "Soisy-sous-Montmorency",
+  "cp": "95230",
+  "latitude": 48.978,
+  "longitude": 2.292,
+  "autoroute": false
+ },
+ "95230008": {
+  "adresse": "20 AV.DE PARIS",
+  "ville": "Soisy-sous-Montmorency",
+  "cp": "95230",
+  "latitude": 48.9869,
+  "longitude": 2.29595,
+  "autoroute": false
+ },
+ "95230010": {
+  "adresse": "63 AVENUE DE PARIS",
+  "ville": "Soisy-sous-Montmorency",
+  "cp": "95230",
+  "latitude": 48.990753655031,
+  "longitude": 2.2892381272629,
+  "autoroute": false
+ },
+ "95240003": {
+  "adresse": "27, 29, 31, Boulevard Clemenceau",
+  "ville": "Cormeilles-en-Parisis",
+  "cp": "95240",
+  "latitude": 48.971,
+  "longitude": 2.192,
+  "autoroute": false
+ },
+ "95260003": {
+  "adresse": "48 RUE DE L'ISLE ADAM - RN322",
+  "ville": "Beaumont-sur-Oise",
+  "cp": "95260",
+  "latitude": 49.138,
+  "longitude": 2.275,
+  "autoroute": false
+ },
+ "95270001": {
+  "adresse": "LE CLOS PONTCEL D 316",
+  "ville": "Luzarches",
+  "cp": "95270",
+  "latitude": 49.11868,
+  "longitude": 2.4269,
+  "autoroute": false
+ },
+ "95270002": {
+  "adresse": "ROUTE DE ROYAUMONT",
+  "ville": "Viarmes",
+  "cp": "95270",
+  "latitude": 49.13674,
+  "longitude": 2.37337,
+  "autoroute": false
+ },
+ "95270004": {
+  "adresse": "RN 16",
+  "ville": "ÉPINAY-CHAMPLâTREUX",
+  "cp": "95270",
+  "latitude": 49.085,
+  "longitude": 2.416,
+  "autoroute": false
+ },
+ "95270006": {
+  "adresse": "RN 16",
+  "ville": "Chaumontel",
+  "cp": "95270",
+  "latitude": 49.123,
+  "longitude": 2.427,
+  "autoroute": false
+ },
+ "95280001": {
+  "adresse": "Les versants de l'Hautil",
+  "ville": "Jouy-le-Moutier",
+  "cp": "95280",
+  "latitude": 49.01085,
+  "longitude": 2.02983,
+  "autoroute": false
+ },
+ "95290001": {
+  "adresse": "BOULEVARD TILSIT",
+  "ville": "L'Isle-Adam",
+  "cp": "95290",
+  "latitude": 49.12349,
+  "longitude": 2.24815,
+  "autoroute": false
+ },
+ "95290003": {
+  "adresse": "44 AVENUE DE PARIS",
+  "ville": "L'Isle-Adam",
+  "cp": "95290",
+  "latitude": 49.110450964099996,
+  "longitude": 2.22459192177,
+  "autoroute": false
+ },
+ "95300004": {
+  "adresse": "11, AV DU GENERAL GABRIEL DELARUE",
+  "ville": "Pontoise",
+  "cp": "95300",
+  "latitude": 49.045,
+  "longitude": 2.096,
+  "autoroute": false
+ },
+ "95300005": {
+  "adresse": "11 Avenue du Général Gabriel Delarue",
+  "ville": "Pontoise",
+  "cp": "95300",
+  "latitude": 49.044710903715,
+  "longitude": 2.0951303068307,
+  "autoroute": false
+ },
+ "95310003": {
+  "adresse": "27 Rue d'Épluches",
+  "ville": "Saint-Ouen-l'Aumône",
+  "cp": "95310",
+  "latitude": 49.057,
+  "longitude": 2.124,
+  "autoroute": false
+ },
+ "95310010": {
+  "adresse": "52 RUE DE PARIS",
+  "ville": "Saint-Ouen-l'Aumône",
+  "cp": "95310",
+  "latitude": 49.04,
+  "longitude": 2.116,
+  "autoroute": false
+ },
+ "95310011": {
+  "adresse": "RN 184 - ZI VERT GALANT",
+  "ville": "Saint-Ouen-l'Aumône",
+  "cp": "95310",
+  "latitude": 49.047756660000005,
+  "longitude": 2.13195072,
+  "autoroute": false
+ },
+ "95320005": {
+  "adresse": "Boulevard André Brémond",
+  "ville": "Saint-Leu-la-Forêt",
+  "cp": "95320",
+  "latitude": 49.008,
+  "longitude": 2.242,
+  "autoroute": false
+ },
+ "95320006": {
+  "adresse": "AV JEAN ROSTAND",
+  "ville": "Saint-Leu-la-Forêt",
+  "cp": "95320",
+  "latitude": 49.013,
+  "longitude": 2.249,
+  "autoroute": false
+ },
+ "95330010": {
+  "adresse": "2 avenue du lycée",
+  "ville": "Domont",
+  "cp": "95330",
+  "latitude": 49.028,
+  "longitude": 2.339,
+  "autoroute": false
+ },
+ "95331002": {
+  "adresse": "RN 1 - BP4",
+  "ville": "Domont",
+  "cp": "95331",
+  "latitude": 49.028,
+  "longitude": 2.347,
+  "autoroute": false
+ },
+ "95340003": {
+  "adresse": "Rue du 8 Mai 1945",
+  "ville": "Persan",
+  "cp": "95340",
+  "latitude": 49.146,
+  "longitude": 2.282,
+  "autoroute": false
+ },
+ "95340004": {
+  "adresse": "5 A 11 Avenue JEAN-JAURES",
+  "ville": "Persan",
+  "cp": "95340",
+  "latitude": 49.146667120000004,
+  "longitude": 2.2837288200000003,
+  "autoroute": false
+ },
+ "95350002": {
+  "adresse": "20 avenue robert schumann",
+  "ville": "Saint-Brice-sous-Forêt",
+  "cp": "95350",
+  "latitude": 49.01182,
+  "longitude": 2.35132,
+  "autoroute": false
+ },
+ "95350004": {
+  "adresse": "47 AVENUE DU GENERAL DE GAULLE",
+  "ville": "Saint-Brice-sous-Forêt",
+  "cp": "95350",
+  "latitude": 48.993,
+  "longitude": 2.359,
+  "autoroute": false
+ },
+ "95360001": {
+  "adresse": "136 Rue Jules Ferry",
+  "ville": "Montmagny",
+  "cp": "95360",
+  "latitude": 48.963,
+  "longitude": 2.339,
+  "autoroute": false
+ },
+ "95370001": {
+  "adresse": "66 Boulevard Victor Bordier",
+  "ville": "Montigny-lès-Cormeilles",
+  "cp": "95370",
+  "latitude": 48.99314,
+  "longitude": 2.19817,
+  "autoroute": false
+ },
+ "95370003": {
+  "adresse": "211 Boulevard de Pontoise",
+  "ville": "Montigny-lès-Cormeilles",
+  "cp": "95370",
+  "latitude": 48.992,
+  "longitude": 2.182,
+  "autoroute": false
+ },
+ "95370007": {
+  "adresse": "175 BOULEVARD DE PONTOISE",
+  "ville": "Montigny-lès-Cormeilles",
+  "cp": "95370",
+  "latitude": 48.985054207800005,
+  "longitude": 2.18181283895,
+  "autoroute": false
+ },
+ "95370008": {
+  "adresse": "177 BD VICTOR BORDIER",
+  "ville": "Montigny-lès-Cormeilles",
+  "cp": "95370",
+  "latitude": 48.99694,
+  "longitude": 2.18922,
+  "autoroute": false
+ },
+ "95380001": {
+  "adresse": "zi de la briquetterie",
+  "ville": "LOUVRES",
+  "cp": "95380",
+  "latitude": 49.049,
+  "longitude": 2.498,
+  "autoroute": false
+ },
+ "95380002": {
+  "adresse": "145 Rue de Paris",
+  "ville": "Louvres",
+  "cp": "95380",
+  "latitude": 49.04806137,
+  "longitude": 2.50257752,
+  "autoroute": false
+ },
+ "95380003": {
+  "adresse": "ZI de La Briquetterie",
+  "ville": "Louvres",
+  "cp": "95380",
+  "latitude": 49.049819518446995,
+  "longitude": 2.5006749580972003,
+  "autoroute": false
+ },
+ "95390001": {
+  "adresse": "41 Avenue du Général Leclerc",
+  "ville": "Saint-Prix",
+  "cp": "95390",
+  "latitude": 49.003352,
+  "longitude": 2.260898,
+  "autoroute": false
+ },
+ "95400003": {
+  "adresse": "100 Avenue de la République",
+  "ville": "Arnouville",
+  "cp": "95400",
+  "latitude": 48.982,
+  "longitude": 2.431,
+  "autoroute": false
+ },
+ "95400004": {
+  "adresse": "59 Avenue Charles Vaillant",
+  "ville": "ARNOUVILLE",
+  "cp": "95400",
+  "latitude": 48.986,
+  "longitude": 2.413,
+  "autoroute": false
+ },
+ "95400008": {
+  "adresse": "AVENUE DES ERABLES",
+  "ville": "Villiers-le-Bel",
+  "cp": "95400",
+  "latitude": 49.00053,
+  "longitude": 2.39389,
+  "autoroute": false
+ },
+ "95400011": {
+  "adresse": "59 Avenue Charles Vaillant",
+  "ville": "Arnouville",
+  "cp": "95400",
+  "latitude": 48.986098,
+  "longitude": 2.412914,
+  "autoroute": false
+ },
+ "95420002": {
+  "adresse": "Route de rouen",
+  "ville": "Magny-en-Vexin",
+  "cp": "95420",
+  "latitude": 49.15809,
+  "longitude": 1.78398,
+  "autoroute": false
+ },
+ "95420003": {
+  "adresse": "Route de Mantes",
+  "ville": "Magny-en-Vexin",
+  "cp": "95420",
+  "latitude": 49.147,
+  "longitude": 1.787,
+  "autoroute": false
+ },
+ "95420005": {
+  "adresse": "RN 14",
+  "ville": "Charmont",
+  "cp": "95420",
+  "latitude": 49.13514,
+  "longitude": 1.78964,
+  "autoroute": false
+ },
+ "95440001": {
+  "adresse": "56 Rue de la Libération",
+  "ville": "Écouen",
+  "cp": "95440",
+  "latitude": 49.027,
+  "longitude": 2.369,
+  "autoroute": false
+ },
+ "95440002": {
+  "adresse": "Route Départementale 316",
+  "ville": "ÉCOUEN",
+  "cp": "95440",
+  "latitude": 49.03,
+  "longitude": 2.39,
+  "autoroute": false
+ },
+ "95450006": {
+  "adresse": "RN 14 LIEUDIT LA MARLIERE",
+  "ville": "Sagy",
+  "cp": "95450",
+  "latitude": 49.064610342954,
+  "longitude": 1.9789464314269,
+  "autoroute": false
+ },
+ "95450007": {
+  "adresse": "RN14 - LIEU DIT LA MARLIERE",
+  "ville": "Sagy",
+  "cp": "95450",
+  "latitude": 49.064195539574,
+  "longitude": 1.9827089208983002,
+  "autoroute": false
+ },
+ "95460003": {
+  "adresse": "ROUTE D'ECOUEN RN 370",
+  "ville": "Ézanville",
+  "cp": "95460",
+  "latitude": 49.028241057696,
+  "longitude": 2.3655005925033,
+  "autoroute": false
+ },
+ "95470004": {
+  "adresse": "Autoroute A1 - Aire de vémars Est",
+  "ville": "VEMARS",
+  "cp": "95470",
+  "latitude": 49.072,
+  "longitude": 2.553,
+  "autoroute": true
+ },
+ "95470006": {
+  "adresse": "2 AVENUE HENRI BARBUSSE",
+  "ville": "Fosses",
+  "cp": "95470",
+  "latitude": 49.10021,
+  "longitude": 2.52395,
+  "autoroute": false
+ },
+ "95470008": {
+  "adresse": "AUT A1 Aire de Vémars Ouest",
+  "ville": "Vémars",
+  "cp": "95470",
+  "latitude": 49.071,
+  "longitude": 2.551,
+  "autoroute": true
+ },
+ "95470009": {
+  "adresse": "Autoroute A1 - Aire de vémars Est",
+  "ville": "Vémars",
+  "cp": "95470",
+  "latitude": 49.072,
+  "longitude": 2.553,
+  "autoroute": true
+ },
+ "95480002": {
+  "adresse": "AUTOROUTE A 15",
+  "ville": "Pierrelaye",
+  "cp": "95480",
+  "latitude": 49.015,
+  "longitude": 2.146,
+  "autoroute": true
+ },
+ "95480003": {
+  "adresse": "AUTOROUTE A15 - AIRE DE PIERRELAYE",
+  "ville": "Pierrelaye",
+  "cp": "95480",
+  "latitude": 49.013,
+  "longitude": 2.149,
+  "autoroute": true
+ },
+ "95500006": {
+  "adresse": "1 Rue Georges Pompidou",
+  "ville": "Gonesse",
+  "cp": "95500",
+  "latitude": 48.98940867009,
+  "longitude": 2.433548852432,
+  "autoroute": false
+ },
+ "95500010": {
+  "adresse": "RN 370",
+  "ville": "Gonesse",
+  "cp": "95500",
+  "latitude": 48.967,
+  "longitude": 2.465,
+  "autoroute": false
+ },
+ "95500011": {
+  "adresse": "RD 370 RUE NUNGESSER ET COLI",
+  "ville": "GONESSE",
+  "cp": "95500",
+  "latitude": 48.9811274725,
+  "longitude": 2.4450748025399998,
+  "autoroute": false
+ },
+ "95500012": {
+  "adresse": "19 RUE GABRIEL PERI",
+  "ville": "Gonesse",
+  "cp": "95500",
+  "latitude": 48.99401,
+  "longitude": 2.42407,
+  "autoroute": false
+ },
+ "95520001": {
+  "adresse": "chemin du Poirier Charles Guérin",
+  "ville": "Osny",
+  "cp": "95520",
+  "latitude": 49.077,
+  "longitude": 2.077,
+  "autoroute": false
+ },
+ "95520002": {
+  "adresse": "4 Chaussée Jules César",
+  "ville": "Osny",
+  "cp": "95520",
+  "latitude": 49.05,
+  "longitude": 2.075,
+  "autoroute": false
+ },
+ "95520004": {
+  "adresse": "Chemin des Hayettes",
+  "ville": "Osny",
+  "cp": "95520",
+  "latitude": 49.068,
+  "longitude": 2.088,
+  "autoroute": false
+ },
+ "95520005": {
+  "adresse": "LIEUDIT LE CHAMP POURRI CD 915",
+  "ville": "Osny",
+  "cp": "95520",
+  "latitude": 49.061,
+  "longitude": 2.084,
+  "autoroute": false
+ },
+ "95540002": {
+  "adresse": "Route de Pontoise",
+  "ville": "Méry-sur-Oise",
+  "cp": "95540",
+  "latitude": 49.061,
+  "longitude": 2.17,
+  "autoroute": false
+ },
+ "95540005": {
+  "adresse": "LIEUDIT LES 4 CHEMINS-RN1",
+  "ville": "Méry-sur-Oise",
+  "cp": "95540",
+  "latitude": 49.054,
+  "longitude": 2.175,
+  "autoroute": false
+ },
+ "95550002": {
+  "adresse": "ZAC DES MEUNIERS - 7 RUE STEPHANE HESSEL",
+  "ville": "Bessancourt",
+  "cp": "95550",
+  "latitude": 49.033,
+  "longitude": 2.205,
+  "autoroute": false
+ },
+ "95570003": {
+  "adresse": "Route Nationale 1",
+  "ville": "Moisselles",
+  "cp": "95570",
+  "latitude": 49.041,
+  "longitude": 2.342,
+  "autoroute": false
+ },
+ "95570007": {
+  "adresse": "RN1",
+  "ville": "Moisselles",
+  "cp": "95570",
+  "latitude": 49.041,
+  "longitude": 2.343,
+  "autoroute": false
+ },
+ "95570009": {
+  "adresse": "9 RD 104",
+  "ville": "Attainville",
+  "cp": "95570",
+  "latitude": 49.06,
+  "longitude": 2.348,
+  "autoroute": true
+ },
+ "95600001": {
+  "adresse": "48 AVENUE KELLERMANN",
+  "ville": "Eaubonne",
+  "cp": "95600",
+  "latitude": 48.978,
+  "longitude": 2.291,
+  "autoroute": false
+ },
+ "95600002": {
+  "adresse": "5 Avenue Voltaire",
+  "ville": "Eaubonne",
+  "cp": "95600",
+  "latitude": 48.994,
+  "longitude": 2.28,
+  "autoroute": false
+ },
+ "95610007": {
+  "adresse": "RN184, direction St germain",
+  "ville": "Éragny",
+  "cp": "95610",
+  "latitude": 49.026,
+  "longitude": 2.103,
+  "autoroute": false
+ },
+ "95610008": {
+  "adresse": "ROUTE NATIONALE 184",
+  "ville": "Éragny",
+  "cp": "95610",
+  "latitude": 49.026,
+  "longitude": 2.104,
+  "autoroute": false
+ },
+ "95640002": {
+  "adresse": "Boulevard Gambetta",
+  "ville": "Marines",
+  "cp": "95640",
+  "latitude": 49.14658,
+  "longitude": 1.97477,
+  "autoroute": false
+ },
+ "95650002": {
+  "adresse": "CD 916 - ROUTE DE GISORS",
+  "ville": "Osny",
+  "cp": "95650",
+  "latitude": 49.082,
+  "longitude": 2.069,
+  "autoroute": false
+ },
+ "95712003": {
+  "adresse": "VOIE P5 ET F2 BP 20212",
+  "ville": "Roissy-en-France",
+  "cp": "95700",
+  "latitude": 49,
+  "longitude": 2.523,
+  "autoroute": false
+ },
+ "95712004": {
+  "adresse": "1 RUE DE L'OR - BP.20212",
+  "ville": "Roissy-en-France",
+  "cp": "95700",
+  "latitude": 49.0091,
+  "longitude": 2.53736,
+  "autoroute": false
+ },
+ "95740005": {
+  "adresse": "14 AVENUE DU GENERAL DE GAULLE",
+  "ville": "Frépillon",
+  "cp": "95740",
+  "latitude": 49.048,
+  "longitude": 2.201,
+  "autoroute": false
+ },
+ "95800001": {
+  "adresse": "RUE NEUVE",
+  "ville": "Puiseux-Pontoise",
+  "cp": "95650",
+  "latitude": 49.05507,
+  "longitude": 2.01896,
+  "autoroute": false
+ },
+ "95800003": {
+  "adresse": "Boulevard d'Osny",
+  "ville": "Cergy",
+  "cp": "95800",
+  "latitude": 49.053,
+  "longitude": 2.046,
+  "autoroute": false
+ },
+ "95800007": {
+  "adresse": "ROND POINT DES CHENES (BD DE LOISE)",
+  "ville": "CERGY",
+  "cp": "95800",
+  "latitude": 49.046639627446,
+  "longitude": 2.0244197188916,
+  "autoroute": false
+ },
+ "95870009": {
+  "adresse": "151 Avenue Gabriel Péri",
+  "ville": "Bezons",
+  "cp": "95870",
+  "latitude": 48.936,
+  "longitude": 2.208,
+  "autoroute": false
+ },
+ "95870010": {
+  "adresse": "179 avenue Gabriel Péri",
+  "ville": "Bezons",
+  "cp": "95870",
+  "latitude": 48.936888607759,
+  "longitude": 2.2069830018219,
   "autoroute": false
  }
 }

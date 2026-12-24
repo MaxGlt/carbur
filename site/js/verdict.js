@@ -1,9 +1,25 @@
-import { decalerJour } from './dates.js';
+// Calculs partagés par le site et les tests : tout part de { date: { idStation: prix } }.
 
 export const FENETRE_JOURS = 30;
 export const MINIMUM_JOURS = 14;
 /** Écart à la médiane, en €/L, sous lequel la différence est jugée négligeable. */
 export const ECART_NEGLIGEABLE = 0.01;
+
+/** Décale un jour « AAAA-MM-JJ » de n jours. */
+export function decalerJour(jour, n) {
+  const d = new Date(`${jour}T00:00:00Z`);
+  d.setUTCDate(d.getUTCDate() + n);
+  return d.toISOString().slice(0, 10);
+}
+
+const moyenne = (valeurs) => valeurs.reduce((s, v) => s + v, 0) / valeurs.length;
+
+/** Prix moyen par jour, trié par date. */
+export const serieMoyenne = (jours) =>
+  Object.keys(jours).sort().map((date) => {
+    const prix = Object.values(jours[date]);
+    return { date, moyenne: moyenne(prix), stations: prix.length };
+  });
 
 /** Quantile avec interpolation linéaire. */
 export function quantile(valeurs, q) {
@@ -21,14 +37,13 @@ export function quantile(valeurs, q) {
  * moyenne sans vraie hausse. On sépare donc le niveau propre à chaque station de l'effet du
  * jour (prix = niveau de la station + effet du jour), puis on cale la série sur le prix moyen
  * réel du dernier jour.
- * @param jours { date: { idStation: { prix } } }
  */
 export function serieComparable(jours) {
   const dernier = Object.keys(jours).sort().at(-1);
   if (!dernier) return [];
   const debut = decalerJour(dernier, -FENETRE_JOURS);
   const dates = Object.keys(jours).filter((d) => d >= debut).sort();
-  const releves = dates.flatMap((date, d) => Object.entries(jours[date]).map(([id, r]) => ({ d, id, prix: r.prix })));
+  const releves = dates.flatMap((date, d) => Object.entries(jours[date]).map(([id, prix]) => ({ d, id, prix })));
 
   const effets = dates.map(() => 0);
   const niveaux = new Map();
@@ -41,8 +56,7 @@ export function serieComparable(jours) {
     });
     if (ecart < 1e-7) break;
   }
-  const duJour = Object.values(jours[dernier]).map((r) => r.prix);
-  const calage = duJour.reduce((s, p) => s + p, 0) / duJour.length - effets.at(-1);
+  const calage = moyenne(Object.values(jours[dernier])) - effets.at(-1);
   // Arrondi : le calcul est itératif, et des prix stables doivent donner une série plate.
   return dates.map((date, d) => ({ date, moyenne: Number((effets[d] + calage).toFixed(5)) }));
 }

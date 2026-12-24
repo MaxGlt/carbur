@@ -1,5 +1,5 @@
 import { calculerEconomie, meilleureStation } from './calcul.js';
-import { distanceKm, situerStations } from './geo.js';
+import { analyserZone } from './zone.js';
 /* global L, Chart */
 
 const $ = (id) => document.getElementById(id);
@@ -21,13 +21,14 @@ function el(balise, attributs = {}, ...enfants) {
   return e;
 }
 
-function afficherVerdict({ verdict, moyenne, releves }) {
-  const icones = { plein: '✓', attends: '✕', normal: '=', insuffisant: '?' };
+function afficherVerdict(vue, rayon) {
+  const { verdict, moyenne, stations } = vue ?? { verdict: { code: 'vide', libelle: 'Aucune station' }, stations: [] };
+  const icones = { plein: '✓', attends: '✕', normal: '=', insuffisant: '?', vide: '?' };
   $('verdict').dataset.code = verdict.code;
   $('verdict-icone').textContent = icones[verdict.code];
   $('verdict-titre').textContent = verdict.libelle;
-  $('moyenne').textContent = prix(moyenne);
-  $('effectif').textContent = `Prix moyen du jour (${releves.length} station${releves.length > 1 ? 's' : ''})`;
+  $('moyenne').textContent = vue ? prix(moyenne) : '–';
+  $('effectif').textContent = `Prix moyen du jour (${stations.length} station${stations.length > 1 ? 's' : ''})`;
 
   const { seuilBas, seuilHaut, joursCompares } = verdict;
   const phrases = {
@@ -37,14 +38,13 @@ function afficherVerdict({ verdict, moyenne, releves }) {
       ? 'Le prix moyen est à moins d’un centime du niveau médian des 30 derniers jours : la différence est négligeable.'
       : `Le prix moyen est dans la fourchette habituelle des 30 derniers jours : ${nombre(seuilBas, 3)} à ${prix(seuilHaut)}.`,
     insuffisant: () => `Il faut au moins 14 jours de prix pour comparer ; il y en a ${joursCompares}.`,
+    vide: () => `Aucun prix récent ${rayon.texte}. Élargis le rayon ou change de carburant.`,
   };
   $('verdict-detail').textContent = phrases[verdict.code]();
 }
 
-function afficherContexte({ jour, config }) {
+function afficherDate({ jour }) {
   $('date').textContent = jourLong(jour);
-  $('zone').textContent =
-    `À moins de ${nombre(config.rayonKm, 0)} km de ${config.coordonnees.commune} (${config.codePostal})`;
   const age = Math.floor((Date.now() - Date.parse(`${jour}T00:00:00Z`)) / 86_400_000);
   if (age >= 2) {
     $('ancien').textContent = `Ces prix datent d’il y a ${age} jours : la mise à jour automatique est peut-être arrêtée.`;
@@ -70,7 +70,7 @@ function creerCarte() {
     stations.map((s, i) => [s, i]).reverse().forEach(([s, i]) => {
       const tiers = Math.min(2, Math.floor((3 * i) / stations.length));
       const marqueur = L.circleMarker([s.latitude, s.longitude], {
-        radius: tiers === 0 ? 8 : 6, fillOpacity: 1, className: `station rang-${tiers}`,
+        radius: (tiers === 0 ? 8 : 6) - (stations.length > 200 ? 3 : 0), fillOpacity: 1, className: `station rang-${tiers}`,
       });
       marqueur.bindPopup(
         el('div', {}, el('strong', {}, prix(s.prix)), el('br'), s.adresse, el('br'), `${s.cp} ${s.ville}`,
@@ -82,6 +82,7 @@ function creerCarte() {
 
   let repere;
   const cadrer = (stations, depart) => {
+    carte.invalidateSize();
     const point = [depart.latitude, depart.longitude];
     carte.fitBounds(L.latLngBounds([point, ...stations.map((s) => [s.latitude, s.longitude])]).pad(0.05));
     repere?.remove();
@@ -153,10 +154,11 @@ const reperes = {
 };
 
 function creerCourbe({ jour }) {
-  let vue;
+  let vue = null;
   let graphique;
   let periode = 30;
   const dessiner = () => {
+    if (!vue) return;
     const { serie, verdict } = vue;
     const depuis = Date.parse(jour) - periode * 86_400_000;
     const points = serie.filter((p) => Date.parse(p.date) > depuis);
@@ -293,7 +295,7 @@ function creerCalculateur({ config }) {
 
 /** La position n'est demandée qu'au clic. Elle reste dans la page : ni envoyée, ni enregistrée. */
 function gererPosition({ config }, situer) {
-  const { coordonnees, rayonKm } = config;
+  const { coordonnees } = config;
   const centre = { ...coordonnees, nom: `le centre de ${coordonnees.commune}` };
   const bouton = $('position');
   const etat = $('position-etat');
@@ -302,24 +304,21 @@ function gererPosition({ config }, situer) {
   const revenir = () => {
     localise = false;
     bouton.textContent = 'Utiliser ma position';
-    etat.textContent = `Distances depuis ${centre.nom}. Ta position reste dans ton navigateur.`;
+    etat.textContent = `Prix, verdict et distances autour du point de départ : ${centre.nom}. Ta position reste dans ton navigateur.`;
     situer(centre);
   };
   const reussite = ({ coords: { latitude, longitude } }) => {
     localise = true;
     bouton.disabled = false;
     bouton.textContent = 'Ne plus utiliser ma position';
-    const ecart = distanceKm(centre, { latitude, longitude });
-    etat.textContent = ecart > rayonKm
-      ? `Tu es à ${nombre(ecart, 0)} km du centre de la zone suivie : les stations proches de toi n’y figurent pas forcément.`
-      : 'Distances depuis ta position. Le prix moyen et le verdict restent ceux de toute la zone.';
+    etat.textContent = `Prix, verdict et distances autour de ta position. Le site couvre ${config.region}.`;
     situer({ latitude, longitude, nom: 'ta position' });
   };
   const echec = ({ code }) => {
     bouton.disabled = false;
     etat.textContent = code === 1
-      ? `Position non autorisée. Distances depuis ${centre.nom}.`
-      : `Position introuvable pour le moment. Distances depuis ${centre.nom}.`;
+      ? `Position non autorisée. Le point de départ reste ${centre.nom}.`
+      : `Position introuvable pour le moment. Le point de départ reste ${centre.nom}.`;
   };
 
   bouton.hidden = !navigator.geolocation;
@@ -332,16 +331,17 @@ function gererPosition({ config }, situer) {
   revenir();
 }
 
-/** Carburants suivis ; le choix du visiteur est retenu d'une visite à l'autre. */
-function gererCarburant({ carburants, config }, changer) {
-  const liste = $('carburant');
-  liste.append(...Object.keys(carburants).map((c) => el('option', { value: c }, c)));
+/** Remplit une liste de réglage ; le choix du visiteur est retenu d'une visite à l'autre. */
+function gererListe(id, options, defaut, changer) {
+  const liste = $(id);
+  liste.append(...options.map(([valeur, texte]) => el('option', { value: valeur }, texte)));
   let choix;
-  try { choix = localStorage.getItem('carburant'); } catch { /* stockage indisponible */ }
-  liste.value = [choix, config.carburant].find((c) => Object.hasOwn(carburants, c ?? '')) ?? Object.keys(carburants)[0];
+  try { choix = localStorage.getItem(id); } catch { /* stockage indisponible */ }
+  const valeurs = options.map(([valeur]) => valeur);
+  liste.value = [choix, defaut].find((v) => valeurs.includes(v)) ?? valeurs[0];
   liste.disabled = false;
   liste.addEventListener('change', () => {
-    try { localStorage.setItem('carburant', liste.value); } catch { /* stockage indisponible */ }
+    try { localStorage.setItem(id, liste.value); } catch { /* stockage indisponible */ }
     changer();
   });
 }
@@ -363,36 +363,67 @@ function gererTheme(redessiner) {
   actualiser();
 }
 
-try {
-  const reponse = await fetch('data.json', { cache: 'no-cache' });
+async function charger(chemin) {
+  const reponse = await fetch(chemin, { cache: 'no-cache' });
   if (!reponse.ok) throw new Error(`HTTP ${reponse.status}`);
-  const donnees = await reponse.json();
+  return reponse.json();
+}
+
+function signalerErreur(e) {
+  console.error(e);
+  $('erreur').textContent = 'Impossible de charger les prix. Recharge la page dans un instant.';
+  $('erreur').hidden = false;
+}
+
+try {
+  const donnees = await charger('data.json');
+  const { config, jour } = donnees;
   $('page').hidden = false;
-  afficherContexte(donnees);
+  afficherDate(donnees);
   const carte = creerCarte();
   const classer = creerClassement(carte.montrer);
   const recalculer = creerCalculateur(donnees);
   const tracer = creerCourbe(donnees);
 
   let depart;
-  const actualiser = () => {
-    const vue = donnees.carburants[$('carburant').value];
-    const stations = situerStations(vue.releves.map((r) => ({ ...donnees.stations[r.id], ...r })), depart);
-    afficherVerdict(vue);
-    carte.cadrer(stations, depart);
-    carte.afficher(stations);
-    classer(stations);
-    recalculer(stations, depart);
+  const historiques = new Map();
+  const actualiser = async () => {
+    const carburant = $('carburant').value;
+    try {
+      if (!historiques.has(carburant)) historiques.set(carburant, await charger(`prix/${carburant}.json`));
+    } catch (e) {
+      signalerErreur(e);
+      return;
+    }
+    if (carburant !== $('carburant').value) return; // autre choix fait pendant le chargement
+    $('erreur').hidden = true;
+
+    const rayonKm = Number($('rayon').value) || Infinity;
+    const rayon = { texte: rayonKm === Infinity ? `dans ${config.region}` : `à moins de ${nombre(rayonKm, 0)} km` };
+    const vue = analyserZone({
+      fiches: donnees.stations, historique: historiques.get(carburant), jour, depart, rayonKm,
+    });
+    $('zone').textContent = rayonKm === Infinity
+      ? `Toutes les stations : ${config.region}` : `À moins de ${nombre(rayonKm, 0)} km : ${depart.nom}`;
+    afficherVerdict(vue, rayon);
+    $('resultats').hidden = !vue;
     tracer(vue);
+    if (!vue) return;
+    carte.cadrer(vue.stations, depart);
+    carte.afficher(vue.stations);
+    classer(vue.stations);
+    recalculer(vue.stations, depart);
   };
-  gererCarburant(donnees, actualiser);
+
+  const rayons = [...new Set([5, 10, 20, config.rayonKm])].sort((a, b) => a - b);
+  gererListe('carburant', donnees.carburants.map((c) => [c, c]), config.carburant, actualiser);
+  gererListe('rayon', [...rayons.map((r) => [String(r), `${nombre(r, r % 1 ? 1 : 0)} km`]), ['tout', 'Toute la zone']],
+    String(config.rayonKm), actualiser);
   gererPosition(donnees, (point) => {
     depart = point;
     actualiser();
   });
   gererTheme(() => tracer());
 } catch (e) {
-  console.error(e);
-  $('erreur').textContent = 'Impossible de charger les prix. Recharge la page dans un instant.';
-  $('erreur').hidden = false;
+  signalerErreur(e);
 }
