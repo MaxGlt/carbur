@@ -4,7 +4,11 @@ on:
   push:
     branches: [main]
   schedule:
-    - cron: '7 5 * * *' # vers 5 h UTC ; minute décalée, car l'heure pile est souvent retardée
+    # Minutes décalées, car l'heure pile est souvent retardée.
+    - cron: '7 5 * * *' # collecte du jour, vers 5 h UTC
+    # Secours : GitHub peut sauter un lancement. Sans effet si le jour est déjà enregistré.
+    - cron: '37 7 * * *'
+    - cron: '7 11 * * *'
   workflow_dispatch:
     inputs:
       importer:
@@ -51,7 +55,7 @@ jobs:
         if: inputs.importer
         run: npm run import
       - name: Collecte du jour
-        run: npm run collecte
+        run: npm run collecte -- ${{ github.event_name == 'schedule' && '--si-absente' || '' }}
       - name: Enregistrement des données
         run: |
           git add data config.json

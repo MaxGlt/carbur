@@ -75,6 +75,10 @@ Modifie `config.json` :
 - Les distances sont à vol d'oiseau, depuis le centre du code postal ou, si le visiteur l'accepte, depuis sa position. Celle-ci reste dans son navigateur : elle n'est ni envoyée ni enregistrée. Elle sert aussi à choisir les stations comparées.
 - Les dates du flux instantané portent un décalage `+00:00` erroné : elles sont à l'heure de Paris, et lues ainsi.
 
+### Planification
+
+La collecte est prévue chaque jour vers 5 h UTC, avec deux créneaux de secours (7 h 37 et 11 h 07 UTC) qui ne servent que si la journée manque. GitHub peut retarder ces lancements.
+
 ### Si les mises à jour s'arrêtent
 
 GitHub peut suspendre les lancements planifiés d'un dépôt public après 60 jours sans activité. Réactive alors le workflow dans l'onglet **Actions**. Le site affiche un avertissement quand ses prix ont deux jours ou plus.
