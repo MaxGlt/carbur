@@ -3105,7 +3105,7 @@
  },
  "91100021": {
   "adresse": "18 Boulevard Jean jaures",
-  "ville": "CORBEIL ESSONNES",
+  "ville": "Corbeil-Essonnes",
   "cp": "91100",
   "latitude": 48.606,
   "longitude": 2.466,
@@ -3465,7 +3465,7 @@
  },
  "91270002": {
   "adresse": "5 Avenue Henri Barbusse",
-  "ville": "VIGNEUX-SUR-SEINE",
+  "ville": "Vigneux-sur-Seine",
   "cp": "91270",
   "latitude": 48.697,
   "longitude": 2.415,
@@ -5633,7 +5633,7 @@
  },
  "94290003": {
   "adresse": "32 Avenue le Foll",
-  "ville": "VILLENEUVE-LE-ROI",
+  "ville": "Villeneuve-le-Roi",
   "cp": "94290",
   "latitude": 48.728739311157995,
   "longitude": 2.4318446308188,
