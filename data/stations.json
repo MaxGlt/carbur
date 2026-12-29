@@ -921,7 +921,7 @@
  },
  "77220004": {
   "adresse": "Boulevard Victor Hugo",
-  "ville": "GRETZ-ARMAINVILLIERS",
+  "ville": "Gretz-Armainvilliers",
   "cp": "77220",
   "latitude": 48.73913,
   "longitude": 2.72084,
@@ -1553,7 +1553,7 @@
  },
  "77570001": {
   "adresse": "Rue de Nisceville",
-  "ville": "CHâTEAU-LANDON",
+  "ville": "Château-Landon",
   "cp": "77570",
   "latitude": 48.14513,
   "longitude": 2.69491,
@@ -1705,7 +1705,7 @@
  },
  "77710001": {
   "adresse": "Chemin du Berceau",
-  "ville": "Lorrez-le-Bocage-Préaux",
+  "ville": "Paley",
   "cp": "77710",
   "latitude": 48.251,
   "longitude": 2.874,
@@ -2201,7 +2201,7 @@
  },
  "78260001": {
   "adresse": "3 avenue Wolfgang Amadeus Mozart",
-  "ville": "ACHERES",
+  "ville": "Achères",
   "cp": "78260",
   "latitude": 48.961637,
   "longitude": 2.058439,
@@ -2257,7 +2257,7 @@
  },
  "78300011": {
   "adresse": "45 AV DE LA MALADRERIE",
-  "ville": "POISSY",
+  "ville": "Poissy",
   "cp": "78300",
   "latitude": 48.921,
   "longitude": 2.034,
@@ -2609,7 +2609,7 @@
  },
  "78570005": {
   "adresse": "RUE DE TRIEL",
-  "ville": "ANDRESY",
+  "ville": "Andrésy",
   "cp": "78570",
   "latitude": 48.976091,
   "longitude": 2.046134,
@@ -4897,7 +4897,7 @@
  },
  "93190002": {
   "adresse": "70 Boulevard Marx Dormoy",
-  "ville": "LIVRY-GARGAN",
+  "ville": "Livry-Gargan",
   "cp": "93190",
   "latitude": 48.90516,
   "longitude": 2.52228,
