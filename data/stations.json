@@ -569,7 +569,7 @@
  },
  "77130005": {
   "adresse": "Avenue du 8 Mai 1945",
-  "ville": "VARENNES-SUR-SEINE",
+  "ville": "Varennes-sur-Seine",
   "cp": "77130",
   "latitude": 48.37,
   "longitude": 2.939,
@@ -2809,7 +2809,7 @@
  },
  "78702001": {
   "adresse": "Rue des Belles Hâtes",
-  "ville": "CONFLANS-SAINTE-HONORINE",
+  "ville": "Conflans-Sainte-Honorine",
   "cp": "78700",
   "latitude": 49.009,
   "longitude": 2.086,
@@ -6241,7 +6241,7 @@
  },
  "95220005": {
   "adresse": "421 Route de Conflans",
-  "ville": "Herblay",
+  "ville": "Herblay-sur-Seine",
   "cp": "95220",
   "latitude": 49.00469,
   "longitude": 2.12666,
