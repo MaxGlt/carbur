@@ -2513,7 +2513,7 @@
  },
  "78500001": {
   "adresse": "AVENUE ROBERT SHUMANN",
-  "ville": "SARTROUVILLE",
+  "ville": "Sartrouville",
   "cp": "78500",
   "latitude": 48.94808,
   "longitude": 2.19823,
@@ -4385,7 +4385,7 @@
  },
  "92240001": {
   "adresse": "22 Boulevard Gabriel Péri",
-  "ville": "MALAKOFF",
+  "ville": "Malakoff",
   "cp": "92240",
   "latitude": 48.81915,
   "longitude": 2.29591,
@@ -4681,7 +4681,7 @@
  },
  "93100014": {
   "adresse": "48-54 BOULEVARD THEOPHILE SUEUR",
-  "ville": "MONTREUIL",
+  "ville": "Montreuil",
   "cp": "93100",
   "latitude": 48.86885,
   "longitude": 2.47055,
